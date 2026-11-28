@@ -1,26 +1,6 @@
 {
-  "lastCategoryIndex": 18,
+  "lastCategoryIndex": 21,
   "processedPageIds": [
-    70590656,
-    6584824,
-    19667085,
-    82875,
-    54095909,
-    9428034,
-    23684527,
-    15430903,
-    6517556,
-    56756868,
-    1417746,
-    35013793,
-    381862,
-    39846415,
-    51225031,
-    2186017,
-    2485662,
-    2896017,
-    1089431,
-    3130685,
     56500120,
     29311617,
     4918664,
@@ -8000,7 +7980,27 @@
     296712,
     1361370,
     431363,
-    135103
+    135103,
+    111663,
+    137019,
+    449323,
+    215468,
+    294651,
+    21907,
+    224674,
+    1606819,
+    4538,
+    788719,
+    8340,
+    2789108,
+    2779,
+    139731,
+    2930220,
+    1375702,
+    2681934,
+    4216841,
+    2551635,
+    3312599
   ],
   "discoveredCategories": [
     {
@@ -26306,10 +26306,74 @@
       "label": "웨일스의 전설의 생물",
       "discoveredFrom": "와일드 헌트",
       "discoveredAt": 729
+    },
+    {
+      "lang": "ko",
+      "cat": "분류:그리스 신화의 왕녀",
+      "iso": "_MULTI",
+      "label": "그리스 신화의 왕녀",
+      "discoveredFrom": "나우시카",
+      "discoveredAt": 730
+    },
+    {
+      "lang": "ko",
+      "cat": "분류:케르키라 신화",
+      "iso": "_MULTI",
+      "label": "케르키라 신화",
+      "discoveredFrom": "나우시카",
+      "discoveredAt": 730
+    },
+    {
+      "lang": "ko",
+      "cat": "분류:그리스 신화의 마녀",
+      "iso": "_MULTI",
+      "label": "그리스 신화의 마녀",
+      "discoveredFrom": "메데이아",
+      "discoveredAt": 730
+    },
+    {
+      "lang": "ko",
+      "cat": "분류:그리스 신화의 여사제",
+      "iso": "_MULTI",
+      "label": "그리스 신화의 여사제",
+      "discoveredFrom": "메데이아",
+      "discoveredAt": 730
+    },
+    {
+      "lang": "ko",
+      "cat": "분류:그리스 신화의 궁수",
+      "iso": "_MULTI",
+      "label": "그리스 신화의 궁수",
+      "discoveredFrom": "아탈란테",
+      "discoveredAt": 730
+    },
+    {
+      "lang": "ko",
+      "cat": "분류:그리스 신화의 영웅",
+      "iso": "_MULTI",
+      "label": "그리스 신화의 영웅",
+      "discoveredFrom": "아탈란테",
+      "discoveredAt": 730
+    },
+    {
+      "lang": "ko",
+      "cat": "분류:보이오티아 신화",
+      "iso": "_MULTI",
+      "label": "보이오티아 신화",
+      "discoveredFrom": "아탈란테",
+      "discoveredAt": 730
+    },
+    {
+      "lang": "ko",
+      "cat": "분류:유럽의 신화",
+      "iso": "_MULTI",
+      "label": "유럽의 신화",
+      "discoveredFrom": "노르드 신화",
+      "discoveredAt": 730
     }
   ],
-  "totalAdded": 4522,
-  "runs": 730,
-  "lastRun": "2026-11-28T14:47:04.690Z",
-  "lastDiscoveredIndex": 945
+  "totalAdded": 4523,
+  "runs": 731,
+  "lastRun": "2026-11-28T23:08:31.910Z",
+  "lastDiscoveredIndex": 948
 }
