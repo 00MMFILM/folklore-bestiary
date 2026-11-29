@@ -23,6 +23,18 @@
    "n": "The Twins (folktale)"
   }
  ],
+ "al-vater": [
+  {
+   "id": "al-nena-e-vatres",
+   "n": "Nëna e Vatrës"
+  }
+ ],
+ "al-nena-e-vatres": [
+  {
+   "id": "al-vater",
+   "n": "Vatër"
+  }
+ ],
  "bo-anchancho": [
   {
    "id": "bo-ekeko",
@@ -139,6 +151,18 @@
    "n": "Gradlon"
   }
  ],
+ "gb-bedivere": [
+  {
+   "id": "gb-엑스칼리버",
+   "n": "엑스칼리버"
+  }
+ ],
+ "gb-엑스칼리버": [
+  {
+   "id": "gb-bedivere",
+   "n": "Bedivere"
+  }
+ ],
  "gb-beheading-game": [
   {
    "id": "gb-green-knight",
@@ -203,6 +227,32 @@
   {
    "id": "gb-simonside-dwarfs",
    "n": "Simonside Dwarfs"
+  }
+ ],
+ "gr-aegyptus": [
+  {
+   "id": "gr-danaides",
+   "n": "Danaïdes"
+  },
+  {
+   "id": "gr-danaus",
+   "n": "Danaus"
+  },
+  {
+   "id": "gr-lampus",
+   "n": "Lampus"
+  }
+ ],
+ "gr-danaides": [
+  {
+   "id": "gr-aegyptus",
+   "n": "Aegyptus"
+  }
+ ],
+ "gr-danaus": [
+  {
+   "id": "gr-aegyptus",
+   "n": "Aegyptus"
   }
  ],
  "gr-aerope": [
@@ -311,6 +361,32 @@
    "n": "Lampus"
   }
  ],
+ "gr-cercopes": [
+  {
+   "id": "gr-hera",
+   "n": "Hera"
+  },
+  {
+   "id": "gr-theia",
+   "n": "Theia"
+  }
+ ],
+ "gr-hera": [
+  {
+   "id": "gr-cercopes",
+   "n": "Cercopes"
+  },
+  {
+   "id": "gr-eurytus-and-cteatus",
+   "n": "Eurytus and Cteatus"
+  }
+ ],
+ "gr-theia": [
+  {
+   "id": "gr-cercopes",
+   "n": "Cercopes"
+  }
+ ],
  "gr-charybdis": [
   {
    "id": "gr-scylla",
@@ -379,12 +455,6 @@
    "n": "Orestes (mythology)"
   }
  ],
- "gr-hera": [
-  {
-   "id": "gr-eurytus-and-cteatus",
-   "n": "Eurytus and Cteatus"
-  }
- ],
  "gr-augeas": [
   {
    "id": "gr-eurytus-and-cteatus",
@@ -422,12 +492,6 @@
   }
  ],
  "gr-helios": [
-  {
-   "id": "gr-lampus",
-   "n": "Lampus"
-  }
- ],
- "gr-aegyptus": [
   {
    "id": "gr-lampus",
    "n": "Lampus"
@@ -539,6 +603,18 @@
    "n": "발로르"
   }
  ],
+ "in-atharvan": [
+  {
+   "id": "in-manasa",
+   "n": "Manasa"
+  }
+ ],
+ "in-manasa": [
+  {
+   "id": "in-atharvan",
+   "n": "Atharvan"
+  }
+ ],
  "in-bhasmasura": [
   {
    "id": "in-ravana",
@@ -585,16 +661,20 @@
    "n": "Sharabha"
   }
  ],
- "iq-lamashtu": [
+ "iq-ereshkigal": [
   {
-   "id": "iq-anzu",
-   "n": "Anzû"
+   "id": "iq-inanna",
+   "n": "Inanna"
+  },
+  {
+   "id": "iq-nergal",
+   "n": "Nergal"
   }
  ],
- "iq-anzu": [
+ "iq-inanna": [
   {
-   "id": "iq-lamashtu",
-   "n": "Lamashtu"
+   "id": "iq-ereshkigal",
+   "n": "Ereshkigal"
   }
  ],
  "iq-nergal": [
@@ -607,10 +687,16 @@
    "n": "Ereshkigal"
   }
  ],
- "iq-ereshkigal": [
+ "iq-lamashtu": [
   {
-   "id": "iq-nergal",
-   "n": "Nergal"
+   "id": "iq-anzu",
+   "n": "Anzû"
+  }
+ ],
+ "iq-anzu": [
+  {
+   "id": "iq-lamashtu",
+   "n": "Lamashtu"
   }
  ],
  "iq-enlil": [
@@ -1373,6 +1459,18 @@
    "n": "Xiuhtecuhtli"
   }
  ],
+ "my-kuntilanak": [
+  {
+   "id": "my-langsuyar",
+   "n": "랑수야르"
+  }
+ ],
+ "my-langsuyar": [
+  {
+   "id": "my-kuntilanak",
+   "n": "쿤틸라낙"
+  }
+ ],
  "ng-sopona": [
   {
    "id": "ng-babalu-aye",
@@ -1383,6 +1481,18 @@
   {
    "id": "ng-sopona",
    "n": "Sopona"
+  }
+ ],
+ "no-gullveig": [
+  {
+   "id": "no-heiðr",
+   "n": "Heiðr"
+  }
+ ],
+ "no-heiðr": [
+  {
+   "id": "no-gullveig",
+   "n": "Gullveig"
   }
  ],
  "no-nidhogg": [

@@ -1,16 +1,6 @@
 {
-  "lastCategoryIndex": 24,
+  "lastCategoryIndex": 27,
   "processedPageIds": [
-    25865302,
-    75930604,
-    1551858,
-    1888283,
-    5436016,
-    71895223,
-    40322194,
-    748312,
-    4297964,
-    19614230,
     10146998,
     701912,
     1008323,
@@ -8000,7 +7990,17 @@
     42673891,
     90342,
     313449,
-    3561309
+    3561309,
+    4203813,
+    4260724,
+    4203775,
+    83421160,
+    38152666,
+    905771,
+    2679341,
+    63366,
+    102727,
+    2848620
   ],
   "discoveredCategories": [
     {
@@ -26378,10 +26378,18 @@
       "label": "Mythical figures associated with cardinal directions",
       "discoveredFrom": "Xipe Totec",
       "discoveredAt": 731
+    },
+    {
+      "lang": "ko",
+      "cat": "분류:과학적 민속",
+      "iso": "_MULTI",
+      "label": "과학적 민속",
+      "discoveredFrom": "MMR 백신과 자폐증",
+      "discoveredAt": 732
     }
   ],
-  "totalAdded": 4528,
-  "runs": 732,
-  "lastRun": "2026-11-29T04:44:52.224Z",
-  "lastDiscoveredIndex": 951
+  "totalAdded": 4533,
+  "runs": 733,
+  "lastRun": "2026-11-29T14:47:35.496Z",
+  "lastDiscoveredIndex": 954
 }
