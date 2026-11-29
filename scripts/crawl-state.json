@@ -1,12 +1,6 @@
 {
-  "lastCategoryIndex": 21,
+  "lastCategoryIndex": 24,
   "processedPageIds": [
-    56500120,
-    29311617,
-    4918664,
-    550203,
-    58015117,
-    53358373,
     25865302,
     75930604,
     1551858,
@@ -8000,7 +7994,13 @@
     2681934,
     4216841,
     2551635,
-    3312599
+    3312599,
+    68958749,
+    775246,
+    42673891,
+    90342,
+    313449,
+    3561309
   ],
   "discoveredCategories": [
     {
@@ -26370,10 +26370,18 @@
       "label": "유럽의 신화",
       "discoveredFrom": "노르드 신화",
       "discoveredAt": 730
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Mythical figures associated with cardinal directions",
+      "iso": "_MULTI",
+      "label": "Mythical figures associated with cardinal directions",
+      "discoveredFrom": "Xipe Totec",
+      "discoveredAt": 731
     }
   ],
-  "totalAdded": 4523,
-  "runs": 731,
-  "lastRun": "2026-11-28T23:08:31.910Z",
-  "lastDiscoveredIndex": 948
+  "totalAdded": 4528,
+  "runs": 732,
+  "lastRun": "2026-11-29T04:44:52.224Z",
+  "lastDiscoveredIndex": 951
 }
