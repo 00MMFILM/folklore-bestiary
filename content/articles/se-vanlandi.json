@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Vanlandi",
+ "sourceLang": "en",
+ "sourceChars": 1778,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Vanlandi",
+ "generatedAt": "2026-11-29T14:29:40.556Z",
+ "locales": {
+  "ko": {
+   "origin": "Vanlandi는 스웨덴의 왕으로, Uppsala에서 Yngling 가문의 일원으로 통치하였으며, 그의 아버지 Sveigðir의 뒤를 이어 왕위에 올랐다.",
+   "legend": "Vanlandi는 핀란드 출신의 여성 Drífa와 결혼했으나, 나중에 그녀를 버렸다. 이에 대한 보복으로 Drífa는 마녀를 고용하여 그에게 저주를 내리게 하였고, 결국 Vanlandi는 마녀의 저주로 죽게 되었다. 그의 뒤를 이어 아들 Visbur가 왕위에 올랐다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Vanlandi is a king of Sweden, who ruled in Uppsala as a member of the Yngling clan, succeeding his father Sveigðir to the throne.",
+   "legend": "Vanlandi married a woman from Finland named Drífa, but later abandoned her. In retaliation, Drífa hired a witch to cast a curse on him, and ultimately Vanlandi died due to the witch's curse. His son Visbur succeeded him to the throne.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "Vanlandi是瑞典的国王，统治于Uppsala，属于Yngling家族，继承了他的父亲Sveigðir的王位。",
+   "legend": "Vanlandi与来自芬兰的女性Drífa结婚，但后来抛弃了她。为了报复，Drífa雇佣了女巫对他施下了诅咒，最终Vanlandi因女巫的诅咒而死去。他的儿子Visbur继承了王位。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "Vanlandiはスウェーデンの王で、UppsalaでYngling家の一員として統治し、彼の父Sveigðirの後を継いで王位に就いた。",
+   "legend": "Vanlandiはフィンランド出身の女性Drífaと結婚したが、後に彼女を捨てた。それに対する復讐として、Drífaは魔女を雇い、彼に呪いをかけさせ、最終的にVanlandiは魔女の呪いによって死ぬことになった。彼の後を継いで息子Visburが王位に就いた。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}
