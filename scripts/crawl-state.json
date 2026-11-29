@@ -1,15 +1,6 @@
 {
-  "lastCategoryIndex": 27,
+  "lastCategoryIndex": 30,
   "processedPageIds": [
-    10146998,
-    701912,
-    1008323,
-    205136,
-    1436676,
-    1319032,
-    1019574,
-    1640918,
-    10725072,
     26104426,
     4441704,
     7003662,
@@ -8000,7 +7991,16 @@
     2679341,
     63366,
     102727,
-    2848620
+    2848620,
+    2485662,
+    4297048,
+    4294198,
+    4297193,
+    77280,
+    43680127,
+    53404443,
+    73520846,
+    1035365
   ],
   "discoveredCategories": [
     {
@@ -26386,10 +26386,18 @@
       "label": "과학적 민속",
       "discoveredFrom": "MMR 백신과 자폐증",
       "discoveredAt": 732
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Mythological Cypriots",
+      "iso": "_MULTI",
+      "label": "Mythological Cypriots",
+      "discoveredFrom": "Amaracus",
+      "discoveredAt": 733
     }
   ],
-  "totalAdded": 4533,
-  "runs": 733,
-  "lastRun": "2026-11-29T14:47:35.496Z",
-  "lastDiscoveredIndex": 954
+  "totalAdded": 4538,
+  "runs": 734,
+  "lastRun": "2026-11-29T23:31:54.863Z",
+  "lastDiscoveredIndex": 957
 }
