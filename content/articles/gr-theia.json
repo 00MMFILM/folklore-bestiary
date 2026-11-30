@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Theia",
+ "sourceLang": "en",
+ "sourceChars": 5890,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Theia",
+ "generatedAt": "2026-11-30T17:17:57.970Z",
+ "locales": {
+  "ko": {
+   "origin": "그리스 신화에서, 테이아(Theia)는 우라노스(하늘)와 가이아(지구)의 자녀인 타이탄 중 하나로, 고대 그리스어로 '신성한'을 의미하는 이름을 가지고 있다. 그녀는 하이페리온(Hyperion)과 결혼하여 헬리오스(태양), 셀레네(달), 에오스(여명)의 부모가 되었다. 초기 기록에 따르면, 그녀는 가이아와 우라노스의 첫째 딸로, 타이탄들, 키클롭스, 헤카톤케이레스, 거인들, 멜리아, 에리니에스와 같은 여러 존재들의 자매로 묘사된다.",
+   "legend": "테이아는 '눈이 부신' 여신으로, 헬리오스, 셀레네, 에오스의 어머니로 알려져 있다. 그녀는 고대 문헌에서 '멀리 빛나는' 존재로 묘사되며, 그녀의 자녀들은 하늘의 빛을 상징한다. 또한, 그녀는 금과 관련된 신성한 존재로 여겨져, 금속의 가치와 관련된 여러 신화에서 언급된다. 플루타르크는 그녀의 딸 셀레네가 어머니에게 옷을 짜달라고 요청하는 이야기를 기록했으며, 이는 테이아가 변하는 딸의 모습에 맞는 옷을 만들 수 없다는 내용이다.",
+   "variants": "디오도로스의 설명에 따르면, 테이아는 바실레이아(Basileia)라는 이름으로도 알려져 있으며, 그녀는 우라노스의 첫째 딸로서 왕국의 여왕으로 묘사된다. 이 이야기에서는 그녀가 하이페리온과 결혼하여 헬리오스와 셀레네를 낳고, 그들의 행복을 질투한 다른 형제들에 의해 비극적인 운명을 맞이하게 된다.",
+   "culture": "테이아는 현대 과학에서도 언급되며, 그녀의 이름은 지구와 충돌하여 달을 형성한 가상의 행성을 지칭하는 데 사용된다. 또한, 그녀의 다른 이름인 유리파에사(Euryphaessa)는 호주에 서식하는 한 종류의 잎매미의 이름으로 채택되었다."
+  },
+  "en": {
+   "origin": "In Greek mythology, Theia is one of the Titans, the children of Uranus (the sky) and Gaia (the earth), and her name means 'divine' in ancient Greek. She married Hyperion and became the mother of Helios (the sun), Selene (the moon), and Eos (the dawn). According to early records, she is described as the eldest daughter of Gaia and Uranus, and as a sister to various beings such as the Titans, Cyclopes, Hecatoncheires, giants, Meliae, and Erinyes.",
+   "legend": "Theia is known as the 'shining' goddess and is recognized as the mother of Helios, Selene, and Eos. She is depicted in ancient texts as a 'far shining' being, and her children symbolize the light of the sky. Additionally, she is considered a divine entity associated with gold, mentioned in various myths related to the value of metals. Plutarch recorded a story in which her daughter Selene asks her mother to weave a garment, which reflects Theia's inability to create a garment suitable for her transforming daughter.",
+   "variants": "According to Diodorus, Theia is also known by the name Basileia and is depicted as the queen of the kingdom as Uranus's eldest daughter. In this tale, she marries Hyperion and gives birth to Helios and Selene, only to meet a tragic fate due to the jealousy of her other brothers.",
+   "culture": "Theia is mentioned in modern science, where her name is used to refer to a hypothetical planet that collided with Earth to form the moon. Additionally, her other name Euryphaessa has been adopted as the name of a species of leafhopper found in Australia."
+  },
+  "zh": {
+   "origin": "在希腊神话中，泰亚（Theia）是乌拉诺斯（天空）和盖亚（地球）的孩子之一，属于泰坦族，她的名字在古希腊语中意为“神圣的”。她与海佩里翁（Hyperion）结婚，成为赫利俄斯（太阳）、塞勒涅（月亮）和厄俄斯（黎明）的母亲。根据早期记录，她被描述为盖亚和乌拉诺斯的长女，是泰坦、独眼巨人、百臂巨人、巨人、梅利亚、复仇女神等多种存在的姐妹。",
+   "legend": "泰亚被称为“耀眼的”女神，是赫利俄斯、塞勒涅和厄俄斯的母亲。她在古代文献中被描绘为“远光闪烁”的存在，她的孩子象征着天空的光辉。此外，她被视为与黄金相关的神圣存在，在与金属价值相关的多个神话中被提及。普鲁塔克记录了她的女儿塞勒涅请求母亲为她织衣服的故事，这表明泰亚无法制作出适合变身女儿的衣服。",
+   "variants": "根据狄奥多罗斯的描述，泰亚也被称为巴西莱亚（Basileia），她被描绘为乌拉诺斯的长女，王国的女王。在这个故事中，她与海佩里翁结婚，生下赫利俄斯和塞勒涅，最终因其他兄弟对他们幸福的嫉妒而遭遇悲惨的命运。",
+   "culture": "泰亚在现代科学中也被提及，她的名字用于指代与地球碰撞形成月球的假想行星。此外，她的另一个名字尤里法埃萨（Euryphaessa）被用作一种栖息在澳大利亚的叶蝉的名称。"
+  },
+  "ja": {
+   "origin": "ギリシャ神話において、テイア（Theia）はウラノス（天空）とガイア（地球）の子供であるタイタンの一人で、古代ギリシャ語で「神聖な」を意味する名前を持っています。彼女はハイペリオン（Hyperion）と結婚し、ヘリオス（太陽）、セレーネ（月）、エオス（夜明け）の親となりました。初期の記録によれば、彼女はガイアとウラノスの最初の娘であり、タイタンたち、キクロプス、ヘカトンケイレス、巨人たち、メリア、エリニエスなどのさまざまな存在の姉妹として描かれています。",
+   "legend": "テイアは「まばゆい」女神として知られ、ヘリオス、セレーネ、エオスの母です。彼女は古代文献で「遠く輝く」存在として描かれ、彼女の子供たちは空の光を象徴しています。また、彼女は金に関連する神聖な存在と見なされ、金属の価値に関連するさまざまな神話で言及されています。プルタルコスは彼女の娘セレーネが母に衣服を織ってほしいと頼む話を記録しており、これはテイアが変わる娘の姿に合った衣服を作れないという内容です。",
+   "variants": "ディオドロスの説明によれば、テイアはバシレイア（Basileia）という名前でも知られ、彼女はウラノスの最初の娘として王国の女王として描かれています。この物語では、彼女がハイペリオンと結婚し、ヘリオスとセレーネを産み、彼らの幸せを嫉妬した他の兄弟たちによって悲劇的な運命を迎えることになります。",
+   "culture": "テイアは現代科学でも言及され、彼女の名前は地球と衝突して月を形成した仮想の惑星を指すのに使われます。また、彼女の別の名前であるユリファエッサ（Euryphaessa）はオーストラリアに生息する一種の葉蝉の名前として採用されました。"
+  }
+ }
+}

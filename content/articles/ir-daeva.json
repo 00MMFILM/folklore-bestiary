@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Daeva",
+ "sourceLang": "en",
+ "sourceChars": 30630,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Daeva",
+ "generatedAt": "2026-11-30T17:18:33.647Z",
+ "locales": {
+  "ko": {
+   "origin": "Daeva(대바)는 고대 이란어 *daiva에서 유래하며, 이는 인도-이란어 *daivá- '신'에서 파생된 것으로, 프로토-인도유럽어 *deywós와 같은 의미를 지닌다. 이란어의 모든 동의어는 긍정적인 의미를 가지고 있지만, '대바'라는 용어가 부정적인 의미를 가지게 된 경위에 대한 학문적 논의가 19세기와 20세기에 활발히 이루어졌다. 고대 페르시아의 대바는 기원전 5세기 초의 크세르크세스의 대바 비문에서 두 번 등장하며, 이 비문에서는 대바를 숭배하지 말라는 내용이 포함되어 있다.",
+   "legend": "대바는 이란 민속과 종교에서 괴물 같은 존재로 묘사되며, 조로아스터교의 초자연적 존재로서 불쾌한 특성을 지닌다. 그들은 혼돈과 무질서를 조장하는 신들로 여겨지며, 전설에서는 인간과 유사한 거대한 몸체를 가지고 두 개의 뿔과 멧돼지의 송곳니를 지닌 것으로 묘사된다. 그들은 인간의 살을 즐겨 먹으며, 마법의 능력을 지닌 경우도 많다. '샤나메'에서는 영웅 로스타므의 주요 적으로 등장한다.",
+   "variants": "",
+   "culture": "대바는 이슬람 세계로 전파된 후, 조상 신앙의 악마 및 괴물과 융합되었다. 이슬람 저자들은 대바를 그들의 신앙 체계에서 악마와 악령으로 동일시하였다. 현대의 대중문화에서도 대바는 악의 상징으로 여겨지며, 다양한 문헌과 전통에서 그들의 존재가 언급된다."
+  },
+  "en": {
+   "origin": "Daeva (대바) originates from the ancient Iranian word *daiva, which is derived from the Indo-Iranian *daivá- meaning 'god', similar to the Proto-Indo-European *deywós. All synonyms in Iranian languages have positive meanings, but scholarly discussions about how the term 'Daeva' acquired a negative connotation were actively conducted in the 19th and 20th centuries. The ancient Persian Daeva appears twice in the Daeva inscription of Xerxes from the early 5th century BCE, which includes a message not to worship the Daeva.",
+   "legend": "Daeva is depicted as a monstrous entity in Iranian folklore and religion, possessing unpleasant characteristics as a supernatural being in Zoroastrianism. They are considered gods that promote chaos and disorder, and in legends, they are described as having a massive body similar to humans, with two horns and boar tusks. They enjoy consuming human flesh and often possess magical abilities. In the 'Shahnameh', they appear as the main adversaries of the hero Rostam.",
+   "variants": "",
+   "culture": "After spreading into the Islamic world, Daeva merged with the demons and monsters of ancestor worship. Islamic authors equated Daeva with demons and evil spirits within their belief system. In modern popular culture, Daeva is also regarded as a symbol of evil, with references to their existence found in various literature and traditions."
+  },
+  "zh": {
+   "origin": "Daeva(大巴)源于古代伊朗语*daiva，这一词源自印度-伊朗语*daivá- '神'，与原始印欧语*deywós具有相同的含义。伊朗语的所有同义词都具有积极的意义，但关于'大巴'这一术语为何会具有消极意义的学术讨论在19世纪和20世纪得到了广泛的进行。古波斯的Daeva在公元前5世纪初的克塞尔克塞斯的Daeva铭文中出现了两次，该铭文中包含了不应崇拜Daeva的内容。",
+   "legend": "Daeva在伊朗民俗和宗教中被描绘为怪物般的存在，作为琐罗亚斯德教的超自然存在，具有令人不快的特性。它们被视为煽动混乱和无序的神灵，传说中被描述为拥有与人类相似的巨大身体，长有两个角和野猪的獠牙。它们喜欢吃人肉，许多情况下还具备魔法能力。在《沙纳梅》中，它们作为英雄罗斯塔姆的主要敌人出现。",
+   "variants": "",
+   "culture": "Daeva在传播到伊斯兰世界后，与祖先信仰中的恶魔和怪物融合。伊斯兰作者将Daeva与他们的信仰体系中的恶魔和邪灵等同起来。在现代大众文化中，Daeva也被视为邪恶的象征，其存在在各种文献和传统中被提及。"
+  },
+  "ja": {
+   "origin": "Daeva(デーヴァ)は古代イラン語の*daivaに由来し、これはインド・イラン語の*daivá-「神」から派生したもので、プロト・インド・ヨーロッパ語の*deywósと同じ意味を持つ。イラン語のすべての同義語は肯定的な意味を持っているが、「デーヴァ」という用語が否定的な意味を持つようになった経緯についての学術的議論は19世紀と20世紀に活発に行われた。古代ペルシャのデーヴァは紀元前5世紀初頭のクセルクセスのデーヴァ碑文に二度登場し、この碑文ではデーヴァを崇拝してはいけないという内容が含まれている。",
+   "legend": "デーヴァはイランの民俗と宗教において怪物のような存在として描かれ、ゾロアスター教の超自然的存在として不快な特性を持つとされる。彼らは混沌と無秩序を助長する神々と見なされ、伝説では人間に似た巨大な体を持ち、二本の角とイノシシの牙を持つと描かれる。彼らは人間の肉を好んで食べ、魔法の能力を持つ場合も多い。「シャーナーメ」では英雄ロスタムの主要な敵として登場する。",
+   "variants": "",
+   "culture": "デーヴァはイスラム世界に伝播した後、祖先信仰の悪魔や怪物と融合した。イスラムの著者たちはデーヴァを彼らの信仰体系において悪魔と悪霊として同一視した。現代の大衆文化においてもデーヴァは悪の象徴と見なされ、さまざまな文献や伝統でその存在が言及される。"
+  }
+ }
+}
