@@ -1,19 +1,6 @@
 {
-  "lastCategoryIndex": 30,
+  "lastCategoryIndex": 33,
   "processedPageIds": [
-    26104426,
-    4441704,
-    7003662,
-    11063784,
-    13027,
-    19714702,
-    17478438,
-    237685,
-    2748816,
-    889473,
-    46848047,
-    1184487,
-    1484129,
     6968511,
     4243000,
     5724711,
@@ -8000,7 +7987,20 @@
     43680127,
     53404443,
     73520846,
-    1035365
+    1035365,
+    9566692,
+    10300612,
+    84196493,
+    43976203,
+    84153631,
+    60186346,
+    5375108,
+    69631549,
+    70461684,
+    70461685,
+    68749896,
+    54161461,
+    31783331
   ],
   "discoveredCategories": [
     {
@@ -26394,10 +26394,26 @@
       "label": "Mythological Cypriots",
       "discoveredFrom": "Amaracus",
       "discoveredAt": 733
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Mandaean mythology",
+      "iso": "_MULTI",
+      "label": "Mandaean mythology",
+      "discoveredFrom": "Ram and Rud",
+      "discoveredAt": 734
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Troezenian mythology",
+      "iso": "_MULTI",
+      "label": "Troezenian mythology",
+      "discoveredFrom": "Aethra (mother of Theseus)",
+      "discoveredAt": 734
     }
   ],
-  "totalAdded": 4538,
-  "runs": 734,
-  "lastRun": "2026-11-29T23:31:54.863Z",
-  "lastDiscoveredIndex": 957
+  "totalAdded": 4543,
+  "runs": 735,
+  "lastRun": "2026-11-30T05:17:47.805Z",
+  "lastDiscoveredIndex": 960
 }
