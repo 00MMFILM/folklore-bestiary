@@ -115,6 +115,18 @@
    "n": "Chang'e"
   }
  ],
+ "de-the-brave-little-tailor": [
+  {
+   "id": "de-goblin",
+   "n": "Goblin"
+  }
+ ],
+ "de-goblin": [
+  {
+   "id": "de-the-brave-little-tailor",
+   "n": "The Brave Little Tailor"
+  }
+ ],
  "de-treuer-eckart": [
   {
    "id": "de-frau-holle",
@@ -125,6 +137,18 @@
   {
    "id": "de-treuer-eckart",
    "n": "Treuer Eckart"
+  }
+ ],
+ "eg-renenutet": [
+  {
+   "id": "eg-sobek",
+   "n": "소베크"
+  }
+ ],
+ "eg-sobek": [
+  {
+   "id": "eg-renenutet",
+   "n": "Renenutet"
   }
  ],
  "eg-sekhmet": [
@@ -331,6 +355,38 @@
   {
    "id": "gr-aetolus-son-of-endymion",
    "n": "Aetolus (son of Endymion)"
+  }
+ ],
+ "gr-agrius-and-oreius-mythology": [
+  {
+   "id": "gr-ares",
+   "n": "Ares"
+  },
+  {
+   "id": "gr-artemis",
+   "n": "Artemis"
+  },
+  {
+   "id": "gr-hermes",
+   "n": "Hermes"
+  }
+ ],
+ "gr-hermes": [
+  {
+   "id": "gr-agrius-and-oreius-mythology",
+   "n": "Agrius and Oreius (mythology)"
+  }
+ ],
+ "gr-ares": [
+  {
+   "id": "gr-agrius-and-oreius-mythology",
+   "n": "Agrius and Oreius (mythology)"
+  }
+ ],
+ "gr-artemis": [
+  {
+   "id": "gr-agrius-and-oreius-mythology",
+   "n": "Agrius and Oreius (mythology)"
   }
  ],
  "gr-alcyoneus-mythology": [
@@ -629,6 +685,28 @@
   {
    "id": "in-asura",
    "n": "아수라"
+  }
+ ],
+ "in-champavati": [
+  {
+   "id": "in-chandra",
+   "n": "Chandra"
+  },
+  {
+   "id": "in-lakshmi",
+   "n": "Lakshmi"
+  }
+ ],
+ "in-lakshmi": [
+  {
+   "id": "in-champavati",
+   "n": "Champavati"
+  }
+ ],
+ "in-chandra": [
+  {
+   "id": "in-champavati",
+   "n": "Champavati"
   }
  ],
  "in-kabandha": [
@@ -1403,6 +1481,18 @@
   {
    "id": "lt-kalvis",
    "n": "칼비스"
+  }
+ ],
+ "mx-oxomoco": [
+  {
+   "id": "mx-piltzintecuhtli",
+   "n": "Piltzintecuhtli"
+  }
+ ],
+ "mx-piltzintecuhtli": [
+  {
+   "id": "mx-oxomoco",
+   "n": "Oxomoco"
   }
  ],
  "mx-tzitzimitl": [
