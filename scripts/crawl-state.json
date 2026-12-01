@@ -1,17 +1,6 @@
 {
-  "lastCategoryIndex": 36,
+  "lastCategoryIndex": 39,
   "processedPageIds": [
-    265432,
-    77750980,
-    77750856,
-    70282593,
-    70277000,
-    70277866,
-    264602,
-    47431554,
-    2281131,
-    4343913,
-    155222,
     7952,
     3823163,
     119438,
@@ -8000,7 +7989,18 @@
     80888505,
     31259058,
     2182672,
-    2355925
+    2355925,
+    13399409,
+    5152521,
+    1490553,
+    3098314,
+    84014997,
+    30250348,
+    4108178,
+    1490510,
+    421801,
+    27619960,
+    78553125
   ],
   "discoveredCategories": [
     {
@@ -26410,10 +26410,26 @@
       "label": "Troezenian mythology",
       "discoveredFrom": "Aethra (mother of Theseus)",
       "discoveredAt": 734
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Legendary Romanian people",
+      "iso": "RO",
+      "label": "Legendary Romanian people",
+      "discoveredFrom": "Bucur (legendary shepherd)",
+      "discoveredAt": 736
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Romanian legends",
+      "iso": "RO",
+      "label": "Romanian legends",
+      "discoveredFrom": "Bucur (legendary shepherd)",
+      "discoveredAt": 736
     }
   ],
-  "totalAdded": 4548,
-  "runs": 736,
-  "lastRun": "2026-11-30T17:52:03.618Z",
-  "lastDiscoveredIndex": 963
+  "totalAdded": 4553,
+  "runs": 737,
+  "lastRun": "2026-12-01T08:10:30.910Z",
+  "lastDiscoveredIndex": 966
 }
