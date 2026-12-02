@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Aëdon",
+ "sourceLang": "en",
+ "sourceChars": 12709,
+ "sourceUrl": "https://en.wikipedia.org/wiki/A%C3%ABdon",
+ "generatedAt": "2026-12-02T00:10:17.963Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Aëdon은 그리스 신화에서 에페소스의 판다레우스의 딸로 등장한다. 호메로스에 따르면, 그녀는 제우스의 아들 제투스의 아내이며, 이틸루스의 어머니이다. Aëdon의 이야기는 두 가지로 나뉘며, 하나는 테베에서, 다른 하나는 소아시아 서부에서 발생한다. 두 이야기 모두 자식 살해를 포함하고 있으며, 슬픔에 잠긴 새인 나이팅게일의 기원을 설명한다. Aëdon은 일부 전승에서 아테네의 공주인 프로크네의 이중적 존재로 여겨지기도 한다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Aëdon appears in Greek mythology as the daughter of Pandareus of Ephesus. According to Homer, she is the wife of Zeus's son Zethus and the mother of Itylus. The story of Aëdon is divided into two parts, one occurring in Thebes and the other in western Asia Minor. Both tales involve the murder of children and explain the origin of the sorrowful bird, the nightingale. In some traditions, Aëdon is also considered a dual existence of Procne, a princess of Athens.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Aëdon在希腊神话中是埃菲索斯的潘达雷乌斯的女儿。根据荷马的说法，她是宙斯之子捷图斯的妻子，也是伊提卢斯的母亲。Aëdon的故事分为两个部分，一个发生在底比斯，另一个发生在小亚细亚西部。这两个故事都涉及到杀子，并解释了悲伤的鸟儿夜莺的起源。在某些传说中，Aëdon被视为雅典公主普罗克涅的双重存在。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "Aëdon（アエドン）は、ギリシャ神話においてエフェソスのパンダレウスの娘として登場する。ホメロスによれば、彼女はゼウスの息子ゼトスの妻であり、イティルスの母である。Aëdonの物語は二つに分かれ、一つはテーベで、もう一つは小アジア西部で起こる。二つの物語はどちらも子供の殺害を含んでおり、悲しみに沈んだ鳥ナイチンゲールの起源を説明している。Aëdonは一部の伝承ではアテネの王女プロクネの二重の存在と見なされることもある。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

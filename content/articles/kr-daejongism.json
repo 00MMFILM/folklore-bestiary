@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Daejongism",
+ "sourceLang": "en",
+ "sourceChars": 8566,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Daejongism",
+ "generatedAt": "2026-12-02T00:10:51.613Z",
+ "locales": {
+  "ko": {
+   "origin": "대종교(大宗敎)는 1909년 나철에 의해 서울에서 설립된 종교 운동으로, 단군(檀君)을 숭배하는 여러 종교 단체의 이름이다. 대종교는 고신도(古神道)로 알려진 한국의 원주율적 종교를 부활시킨 것으로 여겨지며, 일본의 식민지 지배가 시작되기 전부터 존재해왔다고 주장한다. 대종교는 일본의 통치 기간 동안 억압을 받았다.",
+   "legend": "대종교의 신앙은 하늘림(Haneullim)이라는 삼위일체의 신을 중심으로 하며, 이 신은 창조자(하님/Hwanin), 교사(하늘/Hwanung), 통치자(단군/Hanbaegŏm)로 구성된다. 단군은 약 5000년 전 한국 제국을 통치한 전설적인 왕으로, 그의 어머니는 곰이 변한 여자 우녀(熊女)이다. 단군은 지상에서의 통치 후 하늘로 올라갔다고 전해진다.",
+   "variants": "",
+   "culture": "대종교는 20세기 초에 한국의 독립 운동과 관련하여 큰 인기를 끌었으며, 1910년대에는 약 40만 명의 신도를 보유한 것으로 추정된다. 그러나 독립이 이루어진 후 신도 수는 감소하였고, 대종교는 교육 및 학술 기관으로서의 명성을 얻었다. 1995년 인구 조사에서는 1만 명 미만의 한국인이 대종교를 따르고 있다고 응답했으나, 새로운 종교에 대한 신도 수는 종종 과소평가되는 경향이 있다."
+  },
+  "en": {
+   "origin": "Daejonggyo (대종교) is a religious movement founded in 1909 by Na Cheol in Seoul, and it is the name of various religious groups that worship Dangun (단군). Daejonggyo is considered to have revived Korea's original shamanistic religion known as Goshindo (고신도), claiming to have existed before the onset of Japanese colonial rule. Daejonggyo faced oppression during the period of Japanese governance.",
+   "legend": "The faith of Daejonggyo centers around a trinity god known as Haneullim (하늘림), which consists of the Creator (Hanim/Hwanin, 하님), the Teacher (Haneul/Hwanung, 하늘), and the Ruler (Dangun/Hanbaegŏm, 단군). Dangun is a legendary king who ruled the Korean Empire about 5000 years ago, and his mother is a woman who transformed from a bear, known as Unyeo (우녀). It is said that Dangun ascended to heaven after his reign on earth.",
+   "variants": "",
+   "culture": "Daejonggyo gained significant popularity in relation to Korea's independence movement in the early 20th century, with an estimated 400,000 followers in the 1910s. However, after independence, the number of followers decreased, and Daejonggyo gained a reputation as an educational and scholarly institution. In the 1995 census, fewer than 10,000 Koreans reported following Daejonggyo, but the number of followers of new religions tends to be often underestimated."
+  },
+  "zh": {
+   "origin": "大宗教（Dàzōngjiào）是由罗哲（Na Cheol）于1909年在首尔成立的宗教运动，是崇拜檀君（Dánjūn）的多个宗教团体的名称。大宗教被认为是复兴了被称为古神道（Gǔshéndào）的韩国原始宗教，并声称在日本殖民统治开始之前就已经存在。大宗教在日本统治期间遭受压迫。",
+   "legend": "大宗教的信仰以三位一体的神哈天林（Haneullim）为中心，这位神由创造者（哈宁/Hwanin）、教师（哈努/Hwanung）和统治者（檀君/Hanbaegŏm）组成。檀君是约5000年前统治韩国帝国的传奇王者，他的母亲是变成女人的熊女（Xióngnǚ）。檀君在地上的统治后被传说升天。",
+   "variants": "",
+   "culture": "大宗教在20世纪初与韩国的独立运动相关，曾获得很大的人气，1910年代估计拥有约40万信徒。然而，独立后信徒人数减少，大宗教获得了作为教育和学术机构的声誉。1995年的人口调查显示不到1万的韩国人表示信奉大宗教，但对新宗教的信徒人数往往被低估。"
+  },
+  "ja": {
+   "origin": "大宗教（だいそうきょう、Daisōkyō）は、1909年にナチョル（나철）によってソウルで設立された宗教運動で、檀君（ダンクン、Dangun）を崇拝するいくつかの宗教団体の名前です。大宗教は古神道（こしんどう、Koshindō）として知られる韓国の原始的な宗教を復活させたと考えられ、日本の植民地支配が始まる前から存在していたと主張しています。大宗教は日本の統治期間中に抑圧を受けました。",
+   "legend": "大宗教の信仰はハヌルリム（Haneullim）という三位一体の神を中心にしており、この神は創造者（ハニム、Hwanin）、教師（ハヌル、Hwanung）、統治者（ダンクン、Hanbaegŏm）で構成されています。ダンクンは約5000年前に韓国帝国を統治した伝説的な王で、彼の母は熊が変わった女性ウニョ（ウニョ、Woonyeo）です。ダンクンは地上での統治の後、天に昇ったと伝えられています。",
+   "variants": "",
+   "culture": "大宗教は20世紀初頭に韓国の独立運動に関連して大きな人気を博し、1910年代には約40万人の信者を持っていたと推定されています。しかし、独立が実現した後、信者数は減少し、大宗教は教育および学術機関としての名声を得ました。1995年の人口調査では1万人未満の韓国人が大宗教を信仰していると回答しましたが、新しい宗教に対する信者数はしばしば過小評価される傾向があります。"
+  }
+ }
+}

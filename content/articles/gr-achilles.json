@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Achilles",
+ "sourceLang": "en",
+ "sourceChars": 56932,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Achilles",
+ "generatedAt": "2026-12-02T00:10:22.796Z",
+ "locales": {
+  "ko": {
+   "origin": "그리스 신화에서 아킬레우스는 네레우스의 딸 테티스와 피티아의 왕 펠레우스의 아들로 태어났다. 제우스와 포세이돈은 테티스와 결혼하기 위해 경쟁했으나, 프로메테우스의 예언으로 인해 두 신은 테티스를 펠레우스에게 시집보내기로 결정했다.",
+   "legend": "아킬레우스는 트로이 전쟁의 영웅으로, 그리스 전사 중 가장 위대한 인물로 알려져 있다. 그는 호메로스의 '일리아스'에서 중심 인물로 등장하며, 신화 속에서 미르미돈족의 지휘관으로 묘사된다. 아킬레우스의 가장 주목할 만한 업적은 트로이의 왕자 헥토르를 죽인 것이다. 아킬레우스는 일반적으로 그의 모든 신체가 무적이었으나, 한쪽 발꿈치만은 취약하다는 전설이 있다. 이는 그의 어머니 테티스가 그를 스틱스 강에 담그면서 발꿈치를 잡고 있었기 때문이다.",
+   "variants": "",
+   "culture": "아킬레우스의 전설은 현대 대중문화에서도 널리 인용된다. '아킬레스의 발꿈치'라는 표현은 약점이나 취약점을 의미하는 용어로 사용되며, 아킬레우스 힘줄은 그의 전설에 따라 명명되었다."
+  },
+  "en": {
+   "origin": "In Greek mythology, Achilles was born to Thetis, the daughter of Nereus, and Peleus, the king of Phthia. Zeus and Poseidon competed to marry Thetis, but due to the prophecy of Prometheus, the two gods decided to marry Thetis to Peleus.",
+   "legend": "Achilles is a hero of the Trojan War, known as the greatest of the Greek warriors. He appears as a central figure in Homer's 'Iliad' and is depicted in mythology as the commander of the Myrmidons. Achilles' most notable achievement is the killing of Hector, the prince of Troy. Achilles is generally said to be invulnerable in all parts of his body, except for one heel, which is said to be his weak point. This is because his mother, Thetis, was holding him by the heel while dipping him in the River Styx.",
+   "variants": "",
+   "culture": "The legend of Achilles is widely referenced in modern popular culture. The expression 'Achilles' heel' is used to denote a weakness or vulnerability, and the Achilles tendon is named after him according to his legend."
+  },
+  "zh": {
+   "origin": "在希腊神话中，阿基琉斯（Achilleus）是海神尼瑞斯（Nereus）的女儿泰提斯（Thetis）和皮提亚（Pthia）的国王佩琉斯（Peleus）的儿子。宙斯（Zeus）和波塞冬（Poseidon）为了娶泰提斯而竞争，但由于普罗米修斯（Prometheus）的预言，这两位神决定将泰提斯嫁给佩琉斯。",
+   "legend": "阿基琉斯是特洛伊战争的英雄，被认为是希腊战士中最伟大的人物。他在荷马（Homer）的《伊利亚特》（Iliad）中是中心人物，并在神话中被描绘为米尔米冬（Myrmidons）的指挥官。阿基琉斯最显著的成就是杀死了特洛伊王子赫克托尔（Hektor）。阿基琉斯通常被认为他的全身是无敌的，但有传说称他的一只脚跟是脆弱的。这是因为他的母亲泰提斯在将他浸入斯提克斯河（Styx）时抓住了他的脚跟。",
+   "variants": "",
+   "culture": "阿基琉斯的传说在现代大众文化中也被广泛引用。“阿基琉斯的脚跟”这个表达被用作指代弱点或脆弱点的术语，而阿基琉斯腱（Achilles tendon）则是根据他的传说命名的。"
+  },
+  "ja": {
+   "origin": "ギリシャ神話において、アキレウスはネレウスの娘テティスとピティアの王ペレウスの息子として生まれた。ゼウスとポセイドンはテティスと結婚するために競争したが、プロメテウスの予言により、二神はテティスをペレウスに嫁がせることに決めた。",
+   "legend": "アキレウスはトロイ戦争の英雄であり、ギリシャの戦士の中で最も偉大な人物として知られている。彼はホメロスの『イリアス』で中心人物として登場し、神話の中ではミルミドン族の指揮官として描かれている。アキレウスの最も注目すべき業績は、トロイの王子ヘクトルを殺したことである。アキレウスは一般的に彼の全身が無敵であったが、一方のかかとだけは脆弱であるという伝説がある。これは彼の母テティスが彼をスティクス川に浸す際にかかとを持っていたためである。",
+   "variants": "",
+   "culture": "アキレウスの伝説は現代の大衆文化でも広く引用されている。「アキレスのかかと」という表現は弱点や脆弱性を意味する用語として使用され、アキレウスのアキレス腱は彼の伝説にちなんで名付けられた。"
+  }
+ }
+}
