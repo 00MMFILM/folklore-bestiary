@@ -709,7 +709,7 @@
    "n": "Champavati"
   }
  ],
- "in-kabandha": [
+ "in-chamunda": [
   {
    "id": "in-kali",
    "n": "Kali"
@@ -717,8 +717,18 @@
  ],
  "in-kali": [
   {
+   "id": "in-chamunda",
+   "n": "Chamunda"
+  },
+  {
    "id": "in-kabandha",
    "n": "Kabandha"
+  }
+ ],
+ "in-kabandha": [
+  {
+   "id": "in-kali",
+   "n": "Kali"
   }
  ],
  "in-asura": [
@@ -837,6 +847,10 @@
    "n": "Ahura Mazda"
   },
   {
+   "id": "ir-anahita",
+   "n": "Anahita"
+  },
+  {
    "id": "ir-zahhak",
    "n": "Zahhak"
   }
@@ -854,6 +868,12 @@
    "id": "ir-azhdaha",
    "n": "Azhdaha"
   },
+  {
+   "id": "ir-fereydun",
+   "n": "Fereydun"
+  }
+ ],
+ "ir-anahita": [
   {
    "id": "ir-fereydun",
    "n": "Fereydun"
@@ -985,6 +1005,22 @@
   {
    "id": "kr-cheuksin",
    "n": "측신"
+  }
+ ],
+ "kr-daejongism": [
+  {
+   "id": "kr-hwanung",
+   "n": "환웅"
+  }
+ ],
+ "kr-hwanung": [
+  {
+   "id": "kr-daejongism",
+   "n": "대종교"
+  },
+  {
+   "id": "kr-three-heavenly-seals",
+   "n": "천부인"
   }
  ],
  "kr-dokkakgwi": [
@@ -1415,12 +1451,6 @@
    "n": "환웅"
   }
  ],
- "kr-hwanung": [
-  {
-   "id": "kr-three-heavenly-seals",
-   "n": "천부인"
-  }
- ],
  "kr-ungnyeo": [
   {
    "id": "kr-신단수",
@@ -1683,6 +1713,38 @@
   {
    "id": "pe-staff-god",
    "n": "Staff God"
+  }
+ ],
+ "ro-fat-frumos": [
+  {
+   "id": "ro-balaur",
+   "n": "Balaur"
+  },
+  {
+   "id": "ro-muma-padurii",
+   "n": "Muma Pădurii"
+  },
+  {
+   "id": "ro-zmeu",
+   "n": "즈메우"
+  }
+ ],
+ "ro-balaur": [
+  {
+   "id": "ro-fat-frumos",
+   "n": "Făt-Frumos"
+  }
+ ],
+ "ro-zmeu": [
+  {
+   "id": "ro-fat-frumos",
+   "n": "Făt-Frumos"
+  }
+ ],
+ "ro-muma-padurii": [
+  {
+   "id": "ro-fat-frumos",
+   "n": "Făt-Frumos"
   }
  ],
  "ru-alyosha-popovich": [

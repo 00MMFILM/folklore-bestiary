@@ -1,14 +1,6 @@
 {
-  "lastCategoryIndex": 39,
+  "lastCategoryIndex": 42,
   "processedPageIds": [
-    7952,
-    3823163,
-    119438,
-    1050434,
-    82782,
-    264902,
-    167176,
-    101987,
     881024,
     448462,
     29206974,
@@ -8000,7 +7992,15 @@
     1490510,
     421801,
     27619960,
-    78553125
+    78553125,
+    84042269,
+    84042764,
+    142388,
+    13904202,
+    2252258,
+    1885293,
+    1334657,
+    84681519
   ],
   "discoveredCategories": [
     {
@@ -26426,10 +26426,18 @@
       "label": "Romanian legends",
       "discoveredFrom": "Bucur (legendary shepherd)",
       "discoveredAt": 736
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Celestial gods",
+      "iso": "_MULTI",
+      "label": "Celestial gods",
+      "discoveredFrom": "Celestial Commanders",
+      "discoveredAt": 737
     }
   ],
-  "totalAdded": 4553,
-  "runs": 737,
-  "lastRun": "2026-12-01T08:10:30.910Z",
-  "lastDiscoveredIndex": 966
+  "totalAdded": 4558,
+  "runs": 738,
+  "lastRun": "2026-12-02T09:48:38.023Z",
+  "lastDiscoveredIndex": 969
 }
