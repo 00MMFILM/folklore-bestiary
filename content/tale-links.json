@@ -841,6 +841,22 @@
    "n": "Zahhak"
   }
  ],
+ "ir-anahita": [
+  {
+   "id": "ir-aban-yasht",
+   "n": "Aban Yasht"
+  },
+  {
+   "id": "ir-fereydun",
+   "n": "Fereydun"
+  }
+ ],
+ "ir-aban-yasht": [
+  {
+   "id": "ir-anahita",
+   "n": "Anahita"
+  }
+ ],
  "ir-fereydun": [
   {
    "id": "ir-ahura-mazda",
@@ -868,12 +884,6 @@
    "id": "ir-azhdaha",
    "n": "Azhdaha"
   },
-  {
-   "id": "ir-fereydun",
-   "n": "Fereydun"
-  }
- ],
- "ir-anahita": [
   {
    "id": "ir-fereydun",
    "n": "Fereydun"
@@ -1513,6 +1523,22 @@
    "n": "칼비스"
   }
  ],
+ "mx-huixtocihuatl": [
+  {
+   "id": "mx-chalchiuhtlicue",
+   "n": "Chalchiuhtlicue"
+  }
+ ],
+ "mx-chalchiuhtlicue": [
+  {
+   "id": "mx-huixtocihuatl",
+   "n": "Huixtocihuatl"
+  },
+  {
+   "id": "mx-xiuhtecuhtli",
+   "n": "Xiuhtecuhtli"
+  }
+ ],
  "mx-oxomoco": [
   {
    "id": "mx-piltzintecuhtli",
@@ -1557,6 +1583,18 @@
    "n": "Tzitzimitl (치치미틀)"
   }
  ],
+ "mx-xipe-totec": [
+  {
+   "id": "mx-tezcatlipoca",
+   "n": "테스카틀리포카"
+  }
+ ],
+ "mx-tezcatlipoca": [
+  {
+   "id": "mx-xipe-totec",
+   "n": "Xipe Totec"
+  }
+ ],
  "mx-xiuhtecuhtli": [
   {
    "id": "mx-chalchiuhtlicue",
@@ -1565,12 +1603,6 @@
   {
    "id": "mx-huehueteotl",
    "n": "Huehueteotl"
-  }
- ],
- "mx-chalchiuhtlicue": [
-  {
-   "id": "mx-xiuhtecuhtli",
-   "n": "Xiuhtecuhtli"
   }
  ],
  "mx-huehueteotl": [
@@ -1679,6 +1711,18 @@
   {
    "id": "no-regin",
    "n": "Regin"
+  }
+ ],
+ "no-skoll": [
+  {
+   "id": "no-hati-hroðvitnisson",
+   "n": "Hati Hróðvitnisson"
+  }
+ ],
+ "no-hati-hroðvitnisson": [
+  {
+   "id": "no-skoll",
+   "n": "Sköll"
   }
  ],
  "no-sons-of-ivaldi": [
