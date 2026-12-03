@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Great Goddess of Teotihuacan",
+ "sourceLang": "en",
+ "sourceChars": 11992,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Great%20Goddess%20of%20Teotihuacan",
+ "generatedAt": "2026-12-03T05:26:37.880Z",
+ "locales": {
+  "ko": {
+   "origin": "위대한 여신은 기원전 100년에서 서기 700년 사이의 전콜럼버스 테오티우칸 문명에서 제안된 여신이다. 현재의 멕시코 지역에 해당한다.",
+   "legend": "위대한 여신은 테오티우칸의 여러 장소에서 발견되며, 주로 식물과 비옥함의 여신으로 해석된다. 그녀는 종종 물, 씨앗, 옥 보물을 주는 모습으로 묘사되며, 그녀의 손에서 물이 흐르는 장면이 자주 등장한다. 그녀는 또한 어둠, 지구, 전쟁, 그리고 창조와 관련된 여신으로 여겨진다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "The Great Goddess is a deity proposed in the pre-Columbian Teotihuacan civilization between 100 BC and 700 AD. It corresponds to the present-day region of Mexico.",
+   "legend": "The Great Goddess is found in various locations of Teotihuacan and is primarily interpreted as a goddess of plants and fertility. She is often depicted as giving water, seeds, and jade treasures, with scenes of water flowing from her hands frequently appearing. She is also considered a goddess associated with darkness, earth, war, and creation.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "伟大的女神是在公元前100年到公元700年之间提议的女神，属于前哥伦布时期的特奥蒂瓦坎（Teotihuacan）文明。现在的墨西哥地区相当于此。",
+   "legend": "伟大的女神在特奥蒂瓦坎的多个地方被发现，主要被解读为植物和肥沃的女神。她常常被描绘成给予水、种子和玉石宝物的形象，常出现她的手中流出水的场景。她也被认为与黑暗、地球、战争以及创造相关的女神。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "偉大な女神は紀元前100年から西暦700年の間の前コロンブス・テオティワカン文明で提案された女神である。現在のメキシコ地域に相当する。",
+   "legend": "偉大な女神はテオティワカンのさまざまな場所で発見され、主に植物と肥沃さの女神として解釈される。彼女はしばしば水、種子、翡翠の宝物を与える姿で描かれ、彼女の手から水が流れる場面が頻繁に登場する。彼女はまた、暗闇、地球、戦争、そして創造に関連する女神と見なされる。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

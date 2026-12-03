@@ -2998,5 +2998,155 @@
     "status": "generated",
     "at": "2026-12-02T00:11:27.523Z",
     "retryAfter": "2026-12-03T00:11:27.523Z"
+  },
+  "iq-gula-goddess": {
+    "status": "thin",
+    "at": "2026-12-03T05:26:20.779Z",
+    "retryAfter": "2026-12-10T05:26:20.779Z"
+  },
+  "ir-celestial-commanders": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:26.482Z",
+    "retryAfter": "2026-12-04T05:26:26.482Z"
+  },
+  "eg-shezmu": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:30.139Z",
+    "retryAfter": "2026-12-04T05:26:30.139Z"
+  },
+  "no-skoll": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:30.380Z",
+    "retryAfter": "2026-12-04T05:26:30.380Z"
+  },
+  "ir-anahita": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:33.904Z",
+    "retryAfter": "2026-12-04T05:26:33.904Z"
+  },
+  "mx-great-goddess-of-teotihuacan": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:37.880Z",
+    "retryAfter": "2026-12-04T05:26:37.880Z"
+  },
+  "al-kukudh": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:41.697Z",
+    "retryAfter": "2026-12-04T05:26:41.697Z"
+  },
+  "co-kayeri": {
+    "status": "thin",
+    "at": "2026-12-03T05:26:42.411Z",
+    "retryAfter": "2026-12-10T05:26:42.411Z"
+  },
+  "es-manuel-blanco-romasanta": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:42.504Z",
+    "retryAfter": "2026-12-04T05:26:42.504Z"
+  },
+  "lk-devil-bird": {
+    "status": "thin",
+    "at": "2026-12-03T05:26:43.136Z",
+    "retryAfter": "2026-12-10T05:26:43.136Z"
+  },
+  "mx-huixtocihuatl": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:46.331Z",
+    "retryAfter": "2026-12-04T05:26:46.331Z"
+  },
+  "gt-san-pascualito": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:51.220Z",
+    "retryAfter": "2026-12-04T05:26:51.220Z"
+  },
+  "il-adnei-hasadeh": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:51.609Z",
+    "retryAfter": "2026-12-04T05:26:51.609Z"
+  },
+  "ru-kaltas-ekwa": {
+    "status": "thin",
+    "at": "2026-12-03T05:26:52.022Z",
+    "retryAfter": "2026-12-10T05:26:52.022Z"
+  },
+  "ws-amai-te-rangi": {
+    "status": "thin",
+    "at": "2026-12-03T05:26:52.731Z",
+    "retryAfter": "2026-12-10T05:26:52.731Z"
+  },
+  "ph-buso-philippine-mythology": {
+    "status": "thin",
+    "at": "2026-12-03T05:26:53.440Z",
+    "retryAfter": "2026-12-10T05:26:53.440Z"
+  },
+  "ie-fomorians": {
+    "status": "generated",
+    "at": "2026-12-03T05:26:54.025Z",
+    "retryAfter": "2026-12-04T05:26:54.025Z"
+  },
+  "de-alp-folklore": {
+    "status": "thin",
+    "at": "2026-12-03T05:26:54.895Z",
+    "retryAfter": "2026-12-10T05:26:54.895Z"
+  },
+  "in-the-story-of-hira-and-lal": {
+    "status": "generated",
+    "at": "2026-12-03T05:27:04.678Z",
+    "retryAfter": "2026-12-04T05:27:04.678Z"
+  },
+  "gb-dragon-of-mordiford": {
+    "status": "generated",
+    "at": "2026-12-03T05:27:04.807Z",
+    "retryAfter": "2026-12-04T05:27:04.807Z"
+  },
+  "lt-medeina": {
+    "status": "generated",
+    "at": "2026-12-03T05:27:07.343Z",
+    "retryAfter": "2026-12-04T05:27:07.343Z"
+  },
+  "hu-prince-csaba": {
+    "status": "generated",
+    "at": "2026-12-03T05:27:09.521Z",
+    "retryAfter": "2026-12-04T05:27:09.521Z"
+  },
+  "sn-kope-tiatie-cac": {
+    "status": "generated",
+    "at": "2026-12-03T05:27:09.982Z",
+    "retryAfter": "2026-12-04T05:27:09.982Z"
+  },
+  "pe-kon-pre-incan-mythology": {
+    "status": "rejected",
+    "at": "2026-12-03T05:27:12.342Z",
+    "retryAfter": "2026-12-10T05:27:12.342Z"
+  },
+  "bo-acalica": {
+    "status": "thin",
+    "at": "2026-12-03T05:27:13.074Z",
+    "retryAfter": "2026-12-10T05:27:13.074Z"
+  },
+  "ws-aipaloovik": {
+    "status": "thin",
+    "at": "2026-12-03T05:27:13.816Z",
+    "retryAfter": "2026-12-10T05:27:13.816Z"
+  },
+  "co-chiminigagua": {
+    "status": "generated",
+    "at": "2026-12-03T05:27:16.952Z",
+    "retryAfter": "2026-12-04T05:27:16.952Z"
+  },
+  "lv-mummy-undead": {
+    "status": "generated",
+    "at": "2026-12-03T05:27:20.431Z",
+    "retryAfter": "2026-12-04T05:27:20.431Z"
+  },
+  "mx-xipe-totec": {
+    "status": "generated",
+    "at": "2026-12-03T05:27:23.122Z",
+    "retryAfter": "2026-12-04T05:27:23.122Z"
+  },
+  "id-nyai-roro-kidul": {
+    "status": "generated",
+    "at": "2026-12-03T05:27:25.644Z",
+    "retryAfter": "2026-12-04T05:27:25.644Z"
   }
 }

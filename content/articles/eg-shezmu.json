@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Shezmu",
+ "sourceLang": "en",
+ "sourceChars": 3737,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Shezmu",
+ "generatedAt": "2026-12-03T05:26:30.138Z",
+ "locales": {
+  "ko": {
+   "origin": "Shezmu는 고대 이집트 신으로, 초기 고왕국 시대부터 숭배되었다.",
+   "legend": "Shezmu는 모순된 성격을 가진 신으로, 지옥의 심판자이자 잔인한 신으로 알려져 있다. 그는 향수, 오일, 와인의 신으로 여겨졌으며, 축제와 춤, 노래와 관련이 있다. 그러나 그는 또한 다른 신들을 도살하고 분해할 수 있는 피의 신으로도 알려져 있다. Shezmu는 고대 이집트인들이 종교적 제물로 붉은 와인을 사용했을 가능성이 있으며, 이는 그가 피와 와인 모두와 연관되는 이유로 여겨진다. 그는 또한 방부 처리 과정과 폭력, 보호와 관련이 있으며, 때때로 Nefertum의 한 측면으로 간주되기도 한다. Shezmu는 태양신 라의 밤중 여정 동안 혼돈의 뱀 아펩을 물리친 신으로, 아펩을 파괴함으로써 태양의 멸망을 막고 세상을 비존재 상태로부터 구했다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Shezmu is an ancient Egyptian god, worshipped since the early Old Kingdom period.",
+   "legend": "Shezmu is known as a god with a contradictory nature, being both the judge of the underworld and a cruel deity. He is considered the god of perfumes, oils, and wine, associated with festivals, dance, and song. However, he is also known as a god of blood who can slaughter and dismember other gods. It is believed that ancient Egyptians may have used red wine as a religious offering, which is thought to be the reason he is associated with both blood and wine. He is also related to the process of preservation, violence, and protection, and is sometimes regarded as an aspect of Nefertum. Shezmu is the god who defeated the chaos serpent Apophis during the nighttime journey of the sun god Ra, preventing the destruction of the sun and saving the world from a state of non-existence.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "Shezmu是古埃及神，从早期古王国时代开始受到崇拜。",
+   "legend": "Shezmu是一个性格矛盾的神，被认为是地狱的审判者和残忍的神。他被视为香水、油和葡萄酒的神，与节日、舞蹈、歌曲有关。然而，他也被称为能够屠杀和分解其他神的血之神。Shezmu可能与古埃及人使用红葡萄酒作为宗教祭品有关，这被认为是他与血液和葡萄酒都有联系的原因。他还与防腐处理过程、暴力、保护有关，有时被视为Nefertum的一个方面。Shezmu是太阳神拉在夜间旅程中击败混沌之蛇阿佩普的神，通过摧毁阿佩普阻止了太阳的毁灭，拯救了世界免于不存在的状态。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "Shezmu（シェズム）は古代エジプトの神で、初期王国時代から崇拝されていた。",
+   "legend": "Shezmu（シェズム）は矛盾した性格を持つ神で、地獄の裁判官であり残酷な神として知られている。彼は香水、オイル、ワインの神と見なされ、祭りや踊り、歌と関連がある。しかし、彼は他の神々を屠殺し、解体することができる血の神としても知られている。Shezmu（シェズム）は古代エジプト人が宗教的な供物として赤ワインを使用していた可能性があり、これが彼が血とワインの両方と関連付けられる理由と考えられている。彼はまた、防腐処理の過程や暴力、保護と関連があり、時にはNefertum（ネフェルトゥム）の一側面と見なされることもある。Shezmu（シェズム）は太陽神ラーの夜の旅の間に混沌の蛇アペプを打ち負かした神であり、アペプを破壊することで太陽の滅亡を防ぎ、世界を非存在の状態から救った。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

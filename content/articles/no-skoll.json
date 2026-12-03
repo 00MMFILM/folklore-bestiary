@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Sköll",
+ "sourceLang": "en",
+ "sourceChars": 2331,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Sk%C3%B6ll",
+ "generatedAt": "2026-12-03T05:26:30.380Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "노르웨이 신화에서 스콜(Sköll)은 태양을 쫓는 늑대이다. 스콜은 스노리 스툴루손의 '신 에다'에 등장하며, 태양은 여신 솔(Sól)로 의인화되어 하늘을 가로질러 전차를 몰고 다닌다. 스콜은 그녀를 쫓아가며, 그의 형제 하티(Hati Hróðvitnisson)는 밤에 달을 쫓는다. 스콜과 하티는 늑대 펜리르(Fenrir)와 이름이 알려지지 않은 거인 여성의 아들로 전해진다. 이 늑대들은 라그나로크(Ragnarök) 때까지 태양과 달을 쫓을 것이며, 그 시점에서 늑대들은 천체를 잡아먹을 것이라고 예언된다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "In Norse mythology, Sköll is a wolf that chases the sun. Sköll appears in Snorri Sturluson's 'Prose Edda', where the sun is personified as the goddess Sól, who drives a chariot across the sky. Sköll chases her, while his brother Hati Hróðvitnisson chases the moon at night. Sköll and Hati are said to be the sons of the wolf Fenrir and an unnamed giantess. These wolves will chase the sun and moon until Ragnarök, at which point it is foretold that they will devour the celestial bodies.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "在挪威神话中，斯科尔（Sköll）是一只追逐太阳的狼。斯科尔出现在斯诺里·斯图尔卢松的《神谕》（Edda）中，太阳被拟人化为女神索尔（Sól），驾着战车横跨天空。斯科尔追逐着她，而他的兄弟哈提（Hati Hróðvitnisson）则在夜晚追逐月亮。斯科尔和哈提被传说是狼芬里尔（Fenrir）和一位名字不详的巨人女性的儿子。这些狼将在诸神黄昏（Ragnarök）之前追逐太阳和月亮，届时狼将会吞噬天体。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ノルウェー神話において、スコル（Sköll）は太陽を追いかけるオオカミである。スコルはスノリ・ストゥルルソンの『神エダ』に登場し、太陽は女神ソル（Sól）として擬人化され、空を横切って戦車を操る。スコルは彼女を追いかけ、彼の兄弟ハティ（Hati Hróðvitnisson）は夜に月を追いかける。スコルとハティはオオカミフェンリル（Fenrir）と名前が知られていない巨人の女性の息子であると伝えられている。このオオカミたちはラグナロク（Ragnarök）まで太陽と月を追い続け、その時点でオオカミたちは天体を捕食することが予言されている。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

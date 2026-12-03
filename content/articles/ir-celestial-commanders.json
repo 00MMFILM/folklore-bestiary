@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Celestial Commanders",
+ "sourceLang": "en",
+ "sourceChars": 10625,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Celestial%20Commanders",
+ "generatedAt": "2026-12-03T05:26:26.482Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "천상의 지휘관들은 조로아스터교에서 오르마즈드에 의해 임명된 다섯 명의 천체 장군들로, 각각 동서남북의 방향을 지휘하며 고정 별들의 사령관 역할을 수행한다. 이들은 티슈타르(시리우스), 사드웨시(안타레스), 완안드(베가), 하프토랑(큰곰자리)으로 구성되며, 극성인 멕스-이 가흐가 이들을 총괄하는 '장군 중의 장군'으로 자리 잡고 있다. 이들은 각각의 방향에서 고정 별들을 지휘하며, 선과 악의 혼합 기간 동안 창조를 방어하는 역할을 맡고 있다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "The celestial commanders are five astral generals appointed by Ahura Mazda in Zoroastrianism, each commanding the directions of east, west, south, and north, serving as commanders of the fixed stars. They consist of Tishtrya (Sirius), Sadwesh (Antares), Vanand (Vega), and Haptoring (Ursa Major), with the pole star Mex-i Gah serving as the 'general of generals' overseeing them. They command the fixed stars in each direction and are tasked with defending creation during the period of the mixture of good and evil.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "天上的指挥官是由奥尔马兹德（Ormazd）在琐罗亚斯德教（Zoroastrianism）中任命的五位天体将军，分别指挥东西南北的方向，并担任恒星的指挥官。这些将军包括提斯塔尔（Tishtar，天狼星）、萨德韦希（Sadveš，心宿二）、瓦南德（Vanand，织女星）、哈夫托朗（Haftorang，大熊座），而极星墨克斯-伊（Maks-i Gah）则作为他们的总指挥，称为“将军中的将军”。他们在各自的方向上指挥恒星，负责在善与恶的混合时期保护创造。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "天の指揮官たちは、ゾロアスター教でオルマズドによって任命された五人の天体将軍であり、それぞれ東西南北の方向を指揮し、恒星の司令官としての役割を果たしています。彼らはティシュタール（シリウス）、サドウェシ（アンタレス）、ワナンド（ベガ）、ハフトラン（おおぐま座）で構成されており、極星であるメクス-イ・ガフが彼らを統括する「将軍の中の将軍」として位置づけられています。彼らはそれぞれの方向で恒星を指揮し、善と悪の混合期間中に創造を防御する役割を担っています。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

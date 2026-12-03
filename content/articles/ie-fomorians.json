@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Fomorians",
+ "sourceLang": "en",
+ "sourceChars": 14855,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Fomorians",
+ "generatedAt": "2026-12-03T05:26:54.025Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Fomorians(포모리안)은 아일랜드 신화에서 초자연적인 존재로 묘사되는 종족으로, 종종 적대적이고 괴물 같은 존재로 그려진다. 이들은 원래 바다나 지구의 아래에서 온 것으로 전해지며, 후에 해적과 거인으로 묘사되기도 했다. 포모리안은 아일랜드의 첫 정착민들과 적대 관계에 있으며, 또 다른 초자연적인 종족인 투아하 데 다난(Tuatha Dé Danann)과의 적대적인 관계로 알려져 있다. 두 종족 간의 전투는 마그 투이레드 전투(Battle of Mag Tuired)에서 발생하며, 이는 다른 인도유럽 신화에서 신들 간의 전쟁과 유사하다고 여겨진다. 포모리안은 자연의 야생적이고 파괴적인 힘을 나타내는 초자연적인 존재로 해석되기도 하며, 혼돈, 어둠, 죽음, 재앙, 가뭄의 의인화로 여겨진다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Fomorians (포모리안) are a race depicted as supernatural beings in Irish mythology, often portrayed as hostile and monstrous entities. They are said to have originally come from beneath the sea or the earth, and later described as pirates and giants. The Fomorians are in an antagonistic relationship with the first settlers of Ireland and are known for their hostile relationship with another supernatural race, the Tuatha Dé Danann (투아하 데 다난). The battles between the two races occur in the Battle of Mag Tuired (마그 투이레드 전투), which is considered similar to wars between gods in other Indo-European mythologies. The Fomorians are also interpreted as supernatural beings representing the wild and destructive forces of nature, seen as personifications of chaos, darkness, death, disaster, and drought.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Fomorians（포모리안）是爱尔兰神话中被描绘为超自然存在的种族，通常被描绘为敌对和怪物般的存在。传说他们最初来自海洋或地球之下，后来也被描述为海盗和巨人。Fomorians与爱尔兰的第一批定居者处于敌对关系，并且与另一种超自然种族Tuatha Dé Danann（투아하 데 다난）之间的敌对关系也广为人知。两种族之间的战斗发生在Mag Tuired战役（Battle of Mag Tuired）中，这被认为与其他印欧神话中的神祇战争相似。Fomorians有时被解读为自然的野性和破坏性力量的象征，被视为混沌、黑暗、死亡、灾难和干旱的具象化。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "フォモリアン（Fomorians）は、アイルランド神話で超自然的な存在として描かれる種族で、しばしば敵対的で怪物のような存在として描かれます。彼らは元々海や地の下から来たとされ、後に海賊や巨人として描かれることもありました。フォモリアンはアイルランドの最初の定住者たちと敵対関係にあり、もう一つの超自然的な種族であるトゥアハ・デ・ダナン（Tuatha Dé Danann）との敵対的な関係でも知られています。二つの種族間の戦闘はマグ・トゥイレッドの戦い（Battle of Mag Tuired）で発生し、これは他のインド・ヨーロッパ神話における神々の戦争と類似していると考えられています。フォモリアンは自然の野生的で破壊的な力を表す超自然的な存在として解釈され、混沌、暗闇、死、災害、干ばつの擬人化と見なされます。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}
