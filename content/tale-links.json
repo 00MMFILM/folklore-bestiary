@@ -647,6 +647,18 @@
    "n": "Calon Arang"
   }
  ],
+ "ie-aed-god": [
+  {
+   "id": "ie-dindsenchas",
+   "n": "딘센허스"
+  }
+ ],
+ "ie-dindsenchas": [
+  {
+   "id": "ie-aed-god",
+   "n": "Aed (god)"
+  }
+ ],
  "ie-balor": [
   {
    "id": "ie-fomorians",
