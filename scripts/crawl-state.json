@@ -1,15 +1,6 @@
 {
-  "lastCategoryIndex": 48,
+  "lastCategoryIndex": 51,
   "processedPageIds": [
-    54629465,
-    4406826,
-    4070920,
-    806290,
-    4001789,
-    306850,
-    1068775,
-    4187241,
-    4186658,
     4188808,
     4186689,
     4188710,
@@ -8000,7 +7991,16 @@
     1906165,
     15497342,
     40676397,
-    15497293
+    15497293,
+    3854823,
+    68531376,
+    315446,
+    2029000,
+    51598024,
+    51600943,
+    20026600,
+    3794135,
+    69496637
   ],
   "discoveredCategories": [
     {
@@ -26434,10 +26434,18 @@
       "label": "Celestial gods",
       "discoveredFrom": "Celestial Commanders",
       "discoveredAt": 737
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Godmanchester Rovers F.C.",
+      "iso": "_MULTI",
+      "label": "Godmanchester Rovers F.C.",
+      "discoveredFrom": "Godmanchester Rovers F.C.",
+      "discoveredAt": 740
     }
   ],
-  "totalAdded": 4568,
-  "runs": 740,
-  "lastRun": "2026-12-04T09:24:41.308Z",
-  "lastDiscoveredIndex": 975
+  "totalAdded": 4573,
+  "runs": 741,
+  "lastRun": "2026-12-04T20:07:18.856Z",
+  "lastDiscoveredIndex": 978
 }

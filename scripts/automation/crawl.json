@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-12-04T09:24:41.311Z",
-  "runs": 48,
-  "lastProductiveRun": "2026-12-04T09:24:41.311Z",
+  "lastRun": "2026-12-04T20:07:18.859Z",
+  "runs": 49,
+  "lastProductiveRun": "2026-12-04T20:07:18.859Z",
   "zeroStreak": 0,
   "lastResult": {
-    "attempted": 12,
+    "attempted": 23,
     "generated": 5,
     "errors": 0,
     "remaining": null,
-    "categoryIndex": 48,
-    "discoveredIndex": 975
+    "categoryIndex": 51,
+    "discoveredIndex": 978
   },
-  "runUrl": "https://github.com/00MMFILM/folklore-bestiary/actions/runs/47306162918"
+  "runUrl": "https://github.com/00MMFILM/folklore-bestiary/actions/runs/47415127702"
 }
