@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "The King of the Snakes",
+ "sourceLang": "en",
+ "sourceChars": 115143,
+ "sourceUrl": "https://en.wikipedia.org/wiki/The%20King%20of%20the%20Snakes",
+ "generatedAt": "2026-12-04T06:14:23.638Z",
+ "locales": {
+  "ko": {
+   "origin": "The King of the Snakes는 1910년 John Macgowan에 의해 출판된 중국의 민속 이야기이다.",
+   "legend": "이 이야기에서 한 아버지는 뱀 영혼의 정원에서 꽃을 발견하고, 그의 막내딸을 그 동물에게 주어야 한다. 이 동물은 인간으로 밝혀지며, 그들의 결혼은 막내딸에게 행운을 가져다준다. 질투에 찬 언니는 동생의 자리를 차지하기 위해 음모를 꾸미고, 결국 동생을 죽인다. 그러자 주인공은 변신의 과정을 거쳐 인간의 형태를 되찾고 언니에게 복수한다.",
+   "variants": "이 이야기는 중국과 대만에서 주로 전해지며, 몽골과 일본 등 동아시아의 인근 지역에서도 유사한 이야기가 전해진다. Wolfram Eberhard는 1937년 그의 민속 이야기 카탈로그에서 이 이야기를 'Der Schlangenmann'으로 분류하였다. Ting Nai-tung은 이 이야기를 'The Snake Husband'로 분류하였다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "The King of the Snakes is a Chinese folktale published in 1910 by John Macgowan.",
+   "legend": "In this story, a father discovers a flower in the garden of the snake spirit and must give his youngest daughter to the creature. This creature turns out to be human, and their marriage brings good fortune to the youngest daughter. The jealous older sister plots to take her sister's place and ultimately kills her. The protagonist then undergoes a transformation process to regain human form and takes revenge on her sister.",
+   "variants": "This story is primarily transmitted in China and Taiwan, with similar tales found in nearby regions of East Asia such as Mongolia and Japan. Wolfram Eberhard classified this story as 'Der Schlangenmann' in his folktale catalog in 1937. Ting Nai-tung classified this story as 'The Snake Husband'.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "The King of the Snakes是1910年由John Macgowan出版的中国民间故事。",
+   "legend": "在这个故事中，一个父亲在蛇灵的花园里发现了一朵花，他必须把他的最小女儿献给那只动物。这个动物被揭示为人类，他们的婚姻给最小女儿带来了好运。充满嫉妒的姐姐策划阴谋以取代妹妹的位置，最终杀死了妹妹。于是，主人公经历了变身的过程，恢复了人类的形态，并对姐姐进行了报复。",
+   "variants": "这个故事主要在中国和台湾流传，在蒙古和日本等东亚邻近地区也有类似的故事流传。Wolfram Eberhard在1937年他的民间故事目录中将这个故事归类为'Der Schlangenmann'。Ting Nai-tung将这个故事归类为'The Snake Husband'。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "The King of the Snakesは1910年にJohn Macgowanによって出版された中国の民話である。",
+   "legend": "この物語では、ある父親が蛇の精霊の庭で花を見つけ、彼の末娘をその動物に捧げなければならない。この動物は人間であることが明らかになり、彼らの結婚は末娘に幸運をもたらす。嫉妬に満ちた姉は妹の座を奪うために陰謀を巡らし、最終的に妹を殺す。すると主人公は変身の過程を経て人間の姿を取り戻し、姉に復讐する。",
+   "variants": "この物語は中国と台湾で主に伝えられ、モンゴルや日本など東アジアの近隣地域でも類似の物語が伝わっている。Wolfram Eberhardは1937年に彼の民話カタログでこの物語を「Der Schlangenmann」と分類した。Ting Nai-tungはこの物語を「The Snake Husband」と分類した。",
+   "culture": ""
+  }
+ }
+}

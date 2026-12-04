@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Bennu",
+ "sourceLang": "en",
+ "sourceChars": 4621,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Bennu",
+ "generatedAt": "2026-12-04T06:14:20.730Z",
+ "locales": {
+  "ko": {
+   "origin": "Bennu는 고대 이집트 신으로 태양, 창조 및 재탄생과 관련이 있다. 그는 세계 창조에 중요한 역할을 한 자가 창조된 존재로 여겨졌다.",
+   "legend": "이집트 신화에 따르면, Bennu는 스스로 창조된 존재로, 세계 창조에 기여한 것으로 전해진다. 그는 태양 신 라의 '바'(영혼의 성격 구성 요소)로 여겨졌으며, 아툼의 창조적 행동을 가능하게 한 존재로 묘사된다. Bennu는 창조 이전의 누나(Nun)의 물 위를 날아다니며, 창조의 본질을 결정하는 외침을 내렸다고 한다. 그는 재탄생의 상징으로, 오시리스와도 연관이 있다.",
+   "variants": "",
+   "culture": "Bennu는 헬리오폴리스의 신전에서 재탄생의 상징으로 등장하며, 고대 이집트의 장례용 스카라브 부적에서도 발견된다. 그리스 역사학자 헤로도토스는 헬리오폴리스 사람들이 그에게 전한 전설을 통해 Bennu와 유사한 불사조에 대한 이야기를 전했다."
+  },
+  "en": {
+   "origin": "Bennu is an ancient Egyptian god associated with the sun, creation, and rebirth. He was considered a self-created being who played a significant role in the creation of the world.",
+   "legend": "According to Egyptian mythology, Bennu is a self-created being who is said to have contributed to the creation of the world. He was regarded as the 'Ba' (a component of the soul) of the sun god Ra and is described as a being that enabled the creative actions of Atum. Bennu is said to have flown over the waters of Nun, the primordial waters before creation, and proclaimed the essence of creation. He is a symbol of rebirth and is associated with Osiris.",
+   "variants": "",
+   "culture": "Bennu appears as a symbol of rebirth in the temple of Heliopolis and is also found in ancient Egyptian funerary scarab amulets. The Greek historian Herodotus conveyed stories of a phoenix similar to Bennu through legends told by the people of Heliopolis."
+  },
+  "zh": {
+   "origin": "Bennu是古埃及神，与太阳、创造和重生有关。他被认为是一个在世界创造中扮演重要角色的自我创造的存在。",
+   "legend": "根据埃及神话，Bennu是一个自我创造的存在，被传说为对世界创造做出了贡献。他被视为太阳神拉的'巴'（灵魂的性格组成部分），并被描述为使阿图姆的创造性行为成为可能的存在。Bennu在创造之前飞翔在努恩（Nun）的水面上，发出了决定创造本质的呼喊。他是重生的象征，并与奥西里斯（Osiris）有关。",
+   "variants": "",
+   "culture": "Bennu在赫利奥波利斯的神庙中作为重生的象征出现，并在古埃及的葬礼甲虫护身符中被发现。希腊历史学家希罗多德通过赫利奥波利斯人传给他的传说，讲述了与Bennu相似的凤凰的故事。"
+  },
+  "ja": {
+   "origin": "Bennu（ベンヌ）は古代エジプトの神で、太陽、創造、そして再生に関連している。彼は世界創造に重要な役割を果たした自ら創造された存在と見なされていた。",
+   "legend": "エジプト神話によれば、Bennu（ベンヌ）は自ら創造された存在であり、世界創造に寄与したと伝えられている。彼は太陽神ラーの「バ」（魂の性格構成要素）と見なされ、アトゥムの創造的行動を可能にした存在として描かれている。Bennu（ベンヌ）は創造以前のヌン（Nun）の水の上を飛び回り、創造の本質を決定する叫びを上げたと言われている。彼は再生の象徴であり、オシリスとも関連がある。",
+   "variants": "",
+   "culture": "Bennu（ベンヌ）はヘリオポリスの神殿で再生の象徴として登場し、古代エジプトの葬儀用スカラベのお守りでも見られる。ギリシャの歴史家ヘロドトスは、ヘリオポリスの人々が彼に伝えた伝説を通じてBennu（ベンヌ）に似た不死鳥の物語を伝えた。"
+  }
+ }
+}

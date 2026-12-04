@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Calydonian boar hunt",
+ "sourceLang": "en",
+ "sourceChars": 9621,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Calydonian%20boar%20hunt",
+ "generatedAt": "2026-12-04T06:14:28.646Z",
+ "locales": {
+  "ko": {
+   "origin": "칼리돈의 멧돼지 사냥은 그리스 전설에서 위대한 영웅적 모험 중 하나로, 트로이 전쟁 이전 세대에 발생하였다. 이 사냥은 아르고호의 항해와 함께 그 세대의 또 다른 위대한 영웅적 모험으로 여겨진다.",
+   "legend": "칼리돈의 멧돼지는 아르테미스에 의해 칼리돈 지역을 황폐화하기 위해 보내진 괴물로, 그 지역의 왕 오네우스가 신들에게 바치는 의식에서 아르테미스를 잊었기 때문에 벌을 받았다. 사냥은 영웅 메레아게르가 이끌었으며, 많은 그리스의 주요 영웅들이 참여하였다. 대부분의 이야기에서, 여전사 아탈란타가 먼저 화살로 멧돼지를 상처 입히고 그 가죽을 차지하게 된다. 이는 많은 남자들을 분노하게 하여 비극적인 분쟁으로 이어졌다.",
+   "variants": "",
+   "culture": "19세기에는 알저넌 찰스 스윈번이 '칼리돈의 아탈란타'라는 연극을 집필하여 칼리돈의 멧돼지 사냥에 대한 그리스 신화를 재구성하였다. 이 연극은 1901년에 다시 출판되었다."
+  },
+  "en": {
+   "origin": "The Calydonian Boar Hunt is one of the great heroic adventures in Greek legend, occurring in the generation before the Trojan War. This hunt is considered another great heroic adventure of that generation, alongside the voyage of the Argo.",
+   "legend": "The Calydonian Boar was a monster sent by Artemis to ravage the region of Calydon as punishment for King Oeneus of that region, who had forgotten to honor Artemis in the sacrifices he offered to the gods. The hunt was led by the hero Meleager, and many of Greece's major heroes participated. In most versions of the story, the warrior Atalanta is the first to wound the boar with an arrow and claim its hide. This angers many men, leading to a tragic conflict.",
+   "variants": "",
+   "culture": "In the 19th century, Algernon Charles Swinburne wrote a play titled 'Atalanta in Calydon,' which reinterpreted the Greek myth of the Calydonian Boar Hunt. This play was republished in 1901."
+  },
+  "zh": {
+   "origin": "卡利顿的野猪狩猎是希腊传说中伟大的英雄冒险之一，发生在特洛伊战争之前的世代。这次狩猎被视为与阿尔戈号的航行一起，成为那个世代的另一个伟大的英雄冒险。",
+   "legend": "卡利顿的野猪是由阿尔忒弥斯派来摧毁卡利顿地区的怪物，因为该地区的国王奥涅乌斯在献祭给神灵的仪式中忘记了阿尔忒弥斯，因此受到了惩罚。狩猎由英雄梅雷阿格尔领导，许多希腊的主要英雄参与其中。在大多数故事中，女战士阿塔兰塔首先用箭伤了野猪，并获得了它的皮。这使许多男性感到愤怒，导致了一场悲惨的争端。",
+   "variants": "",
+   "culture": "在19世纪，阿尔杰农·查尔斯·斯温本创作了名为《卡利顿的阿塔兰塔》的戏剧，重构了关于卡利顿的野猪狩猎的希腊神话。这部戏剧在1901年再次出版。"
+  },
+  "ja": {
+   "origin": "カリドンのイノシシ狩りは、ギリシャの伝説における偉大な英雄的冒険の一つで、トロイ戦争の前の世代に発生した。この狩りは、アルゴ号の航海と共に、その世代のもう一つの偉大な英雄的冒険と見なされている。",
+   "legend": "カリドンのイノシシは、アルテミスによってカリドン地域を荒廃させるために送られた怪物で、その地域の王オネウスが神々に捧げる儀式でアルテミスを忘れたために罰を受けた。狩りは英雄メレアゲールが率い、多くのギリシャの主要な英雄たちが参加した。ほとんどの物語では、女戦士アタランタが最初に矢でイノシシに傷を負わせ、その皮を手に入れる。これは多くの男たちを怒らせ、悲劇的な争いに繋がった。",
+   "variants": "",
+   "culture": "19世紀にはアルジャーノン・チャールズ・スウィンバーンが『カリドンのアタランタ』という劇を執筆し、カリドンのイノシシ狩りに関するギリシャ神話を再構成した。この劇は1901年に再出版された。"
+  }
+ }
+}

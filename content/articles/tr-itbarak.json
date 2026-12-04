@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Itbarak",
+ "sourceLang": "en",
+ "sourceChars": 2300,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Itbarak",
+ "generatedAt": "2026-12-04T06:14:14.251Z",
+ "locales": {
+  "ko": {
+   "origin": "Itbarak은 터키 신화에 등장하는 생물로, 그 기원은 오구즈 카간 서사에 기록되어 있다. 이 서사에 따르면, 이들은 '알 수 없는 북서쪽'에 위치한 나라에 살고 있었으며, 현재의 시베리아 근처로 추정된다.",
+   "legend": "Itbarak은 '개 머리를 가진, 어두운 색의 남성 생물'로 묘사된다. 오구즈 카간 서사에서는 이들에 대한 침공 이야기가 중심을 이루며, 터키인들은 이들을 'Itbaraks'라고 불렀다. 'It'는 '개'를 의미하고, 'Barak'은 어두운 털을 가진 개의 한 종류를 의미한다. 오구즈 카간이 Itbarak의 땅을 침공했으나 실패한 후, 그는 작은 섬으로 후퇴하게 된다. 그곳에서 그의 군인의 과부가 아이를 출산하게 되었고, 오구즈는 이 아이를 'Kıpçak'이라고 이름 지었다. 이는 고대 터키어로 '빈 곳'을 의미한다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Itbarak is a creature that appears in Turkish mythology, with its origins recorded in the Oguz Kagan epic. According to this epic, they lived in a land located in the 'unknown northwest', which is presumed to be near present-day Siberia.",
+   "legend": "Itbarak is described as a 'dark-colored male creature with a dog head'. The story of their invasion is central to the Oguz Kagan epic, and the Turks referred to them as 'Itbaraks'. 'It' means 'dog', and 'Barak' refers to a type of dog with dark fur. After Oguz Kagan failed to invade the land of Itbarak, he retreated to a small island. There, the widow of one of his soldiers gave birth to a child, and Oguz named this child 'Kıpçak'. This means 'empty place' in ancient Turkish.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "Itbarak是土耳其神话中的生物，其起源记录在《奥古兹·卡汗史》中。根据这部史诗，他们生活在一个位于'未知的西北'的国家，推测在现在的西伯利亚附近。",
+   "legend": "Itbarak被描述为'有狗头的黑色男性生物'。《奥古兹·卡汗史》中以他们的入侵故事为中心，土耳其人称他们为'Itbaraks'。'It'意为'狗'，而'Barak'是指一种黑色毛发的狗。奥古兹·卡汗入侵Itbarak的土地但失败后，他退回到一个小岛。在那里，他的士兵的寡妇生下了一个孩子，奥古兹给这个孩子起名为'Kıpçak'。这在古土耳其语中意为'空地'。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "Itbarak（イットバラク）はトルコ神話に登場する生物で、その起源はオグズ・カガン叙事詩に記録されている。この叙事詩によれば、彼らは「未知の北西」に位置する国に住んでおり、現在のシベリア近くに推定されている。",
+   "legend": "Itbarak（イットバラク）は「犬の頭を持つ、暗い色の男性生物」として描写される。オグズ・カガン叙事詩では、彼らに対する侵攻の物語が中心を成しており、トルコ人は彼らを「Itbaraks（イットバラクス）」と呼んだ。「It」は「犬」を意味し、「Barak」は暗い毛を持つ犬の一種を意味する。オグズ・カガンがItbarakの土地を侵攻したが失敗した後、彼は小さな島に後退する。そこで彼の軍人の未亡人が子供を出産し、オグズはこの子供を「Kıpçak（キプチャク）」と名付けた。これは古代トルコ語で「空いた場所」を意味する。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

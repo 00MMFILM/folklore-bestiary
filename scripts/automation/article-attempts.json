@@ -3148,5 +3148,155 @@
     "status": "generated",
     "at": "2026-12-03T05:27:25.644Z",
     "retryAfter": "2026-12-04T05:27:25.644Z"
+  },
+  "gb-peg-powler": {
+    "status": "thin",
+    "at": "2026-12-04T06:13:47.836Z",
+    "retryAfter": "2026-12-11T06:13:47.836Z"
+  },
+  "fi-sumble-finnish-king": {
+    "status": "thin",
+    "at": "2026-12-04T06:13:48.677Z",
+    "retryAfter": "2026-12-11T06:13:48.677Z"
+  },
+  "gb-black-dog": {
+    "status": "generated",
+    "at": "2026-12-04T06:13:52.854Z",
+    "retryAfter": "2026-12-05T06:13:52.854Z"
+  },
+  "iq-meme-mesopotamian-goddess": {
+    "status": "rejected",
+    "at": "2026-12-04T06:13:54.612Z",
+    "retryAfter": "2026-12-11T06:13:54.612Z"
+  },
+  "ir-iranian-folklore": {
+    "status": "generated",
+    "at": "2026-12-04T06:13:55.043Z",
+    "retryAfter": "2026-12-05T06:13:55.043Z"
+  },
+  "ru-cornflower-wraith": {
+    "status": "thin",
+    "at": "2026-12-04T06:13:55.330Z",
+    "retryAfter": "2026-12-11T06:13:55.330Z"
+  },
+  "th-khwai-phueak-khao-kaeo": {
+    "status": "generated",
+    "at": "2026-12-04T06:13:59.569Z",
+    "retryAfter": "2026-12-05T06:13:59.569Z"
+  },
+  "ba-tur-bosnian-slavic-mythology": {
+    "status": "rejected",
+    "at": "2026-12-04T06:14:01.443Z",
+    "retryAfter": "2026-12-11T06:14:01.443Z"
+  },
+  "ru-upior": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:05.314Z",
+    "retryAfter": "2026-12-05T06:14:05.314Z"
+  },
+  "jp-momiji-oni": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:08.971Z",
+    "retryAfter": "2026-12-05T06:14:08.971Z"
+  },
+  "no-hulder": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:13.895Z",
+    "retryAfter": "2026-12-05T06:14:13.895Z"
+  },
+  "tr-itbarak": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:14.251Z",
+    "retryAfter": "2026-12-05T06:14:14.251Z"
+  },
+  "no-lytir": {
+    "status": "thin",
+    "at": "2026-12-04T06:14:14.716Z",
+    "retryAfter": "2026-12-11T06:14:14.716Z"
+  },
+  "jp-onyudo": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:15.219Z",
+    "retryAfter": "2026-12-05T06:14:15.219Z"
+  },
+  "al-zojz-deity": {
+    "status": "thin",
+    "at": "2026-12-04T06:14:15.422Z",
+    "retryAfter": "2026-12-11T06:14:15.422Z"
+  },
+  "eg-ichneumon-medieval-zoology": {
+    "status": "thin",
+    "at": "2026-12-04T06:14:16.927Z",
+    "retryAfter": "2026-12-11T06:14:16.927Z"
+  },
+  "pe-ka-ata-killa": {
+    "status": "thin",
+    "at": "2026-12-04T06:14:18.386Z",
+    "retryAfter": "2026-12-11T06:14:18.386Z"
+  },
+  "eg-bennu": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:20.730Z",
+    "retryAfter": "2026-12-05T06:14:20.730Z"
+  },
+  "cn-the-king-of-the-snakes": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:23.638Z",
+    "retryAfter": "2026-12-05T06:14:23.638Z"
+  },
+  "se-arsgang": {
+    "status": "thin",
+    "at": "2026-12-04T06:14:24.384Z",
+    "retryAfter": "2026-12-11T06:14:24.384Z"
+  },
+  "gr-babys-mythology": {
+    "status": "thin",
+    "at": "2026-12-04T06:14:25.094Z",
+    "retryAfter": "2026-12-11T06:14:25.094Z"
+  },
+  "ie-aed-god": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:28.126Z",
+    "retryAfter": "2026-12-05T06:14:28.126Z"
+  },
+  "gr-calydonian-boar-hunt": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:28.646Z",
+    "retryAfter": "2026-12-05T06:14:28.646Z"
+  },
+  "no-balder-dead": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:30.433Z",
+    "retryAfter": "2026-12-05T06:14:30.433Z"
+  },
+  "iq-humbaba": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:36.345Z",
+    "retryAfter": "2026-12-05T06:14:36.345Z"
+  },
+  "cn-ro-langs": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:38.105Z",
+    "retryAfter": "2026-12-05T06:14:38.105Z"
+  },
+  "se-bess-dane": {
+    "status": "thin",
+    "at": "2026-12-04T06:14:38.875Z",
+    "retryAfter": "2026-12-11T06:14:38.875Z"
+  },
+  "us-lady-featherflight": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:39.269Z",
+    "retryAfter": "2026-12-05T06:14:39.269Z"
+  },
+  "mx-itztlacoliuhqui": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:40.390Z",
+    "retryAfter": "2026-12-05T06:14:40.390Z"
+  },
+  "tr-kayra": {
+    "status": "generated",
+    "at": "2026-12-04T06:14:42.578Z",
+    "retryAfter": "2026-12-05T06:14:42.578Z"
   }
 }

@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Ro-langs",
+ "sourceLang": "en",
+ "sourceChars": 4313,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Ro-langs",
+ "generatedAt": "2026-12-04T06:14:38.105Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "로랑스(Ro-langs)는 티베트 민속에서 유래한 좀비와 유사한 존재로, '시체'를 의미하는 '로'와 '일어나다'의 완료형인 '랑스'가 결합되어 '일어난 시체'라는 뜻을 가진다. 로랑스는 일반적으로 '곤(gdon)' 영혼이나 마법사에 의해 생성된다. 이들은 말을 할 수 없고 몸을 구부릴 수 없으며, 혀를 좌우로 흔들어 희생자를 신호한다. 로랑스는 관절을 구부릴 수 없기 때문에 뻣뻣하게 팔을 흔들며 걷는다. 티베트의 여러 지역에서는 로랑스가 들어오지 못하도록 낮은 문을 설치하는 관습이 있다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Ro-langs is a zombie-like entity originating from Tibetan folklore, combining 'Ro', meaning 'corpse', and 'langs', the perfect form of 'to rise', which together means 'risen corpse'. Ro-langs are generally created by a 'gdon' spirit or a sorcerer. They cannot speak or bend their bodies, and they signal their victims by shaking their tongues from side to side. Because Ro-langs cannot bend their joints, they walk stiffly, swinging their arms. In various regions of Tibet, there is a custom of installing low doors to prevent Ro-langs from entering.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "罗朗斯（Ro-langs）是源于西藏民俗的一种类似于僵尸的存在，意为“尸体”的“罗”和“起来”的完成形“朗斯”结合而成，意为“复活的尸体”。罗朗斯通常由“贡（gdon）”灵魂或巫师创造。它们不能说话，不能弯曲身体，用舌头左右摇动来向受害者发信号。罗朗斯由于关节不能弯曲，因此走路时手臂僵硬地摇摆。在西藏的多个地区，有安装低门以防止罗朗斯进入的习俗。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ロランス（Ro-langs）はチベット民俗に由来するゾンビに似た存在で、「死体」を意味する「ロ」と「起きる」の完了形である「ランス」が結合されて「起きた死体」という意味を持つ。ロランスは一般的に「ゴン（gdon）」の魂や魔法使いによって生成される。彼らは話すことができず、体を曲げることもできず、舌を左右に振って犠牲者に合図を送る。ロランスは関節を曲げることができないため、硬直した腕を振りながら歩く。チベットのいくつかの地域では、ロランスが入ってこないように低いドアを設置する習慣がある。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

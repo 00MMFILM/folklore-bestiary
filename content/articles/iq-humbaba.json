@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Humbaba",
+ "sourceLang": "en",
+ "sourceChars": 41636,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Humbaba",
+ "generatedAt": "2026-12-04T06:14:36.345Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Humbaba(Ḫumbaba)는 메소포타미아 신화의 인물로, 주로 영웅 길가메시와 관련된 이야기에서 등장한다. 그는 인간과 유사한 형태를 가진 거인 또는 오우거로 묘사되며, 주로 삼나무 숲의 거주자이자 수호자로 알려져 있다. 길가메시와 그의 동료 엔키두가 삼나무를 얻기 위해 숲으로 들어가면서 그들과의 대결이 시작된다. 이 대결은 결국 험바바의 죽음으로 이어지며, 이는 신들의 분노를 초래한다. 험바바는 메소포타미아 문학의 여러 작품에서도 언급되며, 전투 장면이나 악령을 쫓아내는 점토 머리상 같은 다양한 형태로 묘사된다.",
+   "variants": "",
+   "culture": "험바바의 아이코노그래피는 그리스의 고르곤 묘사에 영향을 미쳤을 것으로 제안되며, 특히 페르세우스가 아테나의 도움을 받아 메두사를 처치하는 장면과 관련이 있다. 또한, 험바바의 후기 파생물은 유대교와 마니교의 '거인들의 책'에서도 발견되며, 여기서 험바바와 유사한 존재가 등장한다. 현대 문헌에서는 험바바를 '오우거', '악마' 또는 '거인'으로 묘사하기도 한다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Humbaba (Ḫumbaba) is a figure from Mesopotamian mythology, primarily appearing in stories related to the hero Gilgamesh. He is depicted as a giant or ogre with a human-like form and is known as a resident and guardian of the cedar forest. The confrontation begins when Gilgamesh and his companion Enkidu enter the forest to obtain cedar wood. This confrontation ultimately leads to Humbaba's death, which provokes the wrath of the gods. Humbaba is mentioned in various works of Mesopotamian literature and is depicted in various forms, such as in battle scenes or as a clay head chasing away evil spirits.",
+   "variants": "",
+   "culture": "Humbaba's iconography is suggested to have influenced the Greek depiction of the Gorgon, particularly in relation to the scene where Perseus, with the help of Athena, defeats Medusa. Additionally, later derivatives of Humbaba are found in the 'Book of Giants' in Judaism and Manichaeism, where beings similar to Humbaba appear. In modern literature, Humbaba is sometimes described as an 'ogre', 'demon', or 'giant'."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "亨巴巴(Humbaba)是美索不达米亚神话中的人物，主要出现在与英雄吉尔伽美什(Gilgamesh)相关的故事中。他被描绘为一种与人类相似形态的巨人或食人魔，主要被认为是香柏树森林的居民和守护者。吉尔伽美什和他的伙伴恩基杜(Enkidu)为了获取香柏树而进入森林，随之而来的便是与亨巴巴的对决。这场对决最终导致亨巴巴的死亡，从而引发了神灵的愤怒。亨巴巴在美索不达米亚文学的多部作品中都有提及，常以战斗场景或驱赶恶灵的泥土雕像等多种形式出现。",
+   "variants": "",
+   "culture": "亨巴巴的图像学被认为影响了希腊的戈尔贡(Gorgon)描绘，特别是与珀尔修斯(Perseus)在雅典娜(Athena)的帮助下击杀美杜莎(Medusa)的场景相关。此外，亨巴巴的后期衍生物也出现在犹太教和摩尼教的《巨人之书》中，其中出现了与亨巴巴相似的存在。在现代文献中，亨巴巴有时被描述为'食人魔'、'恶魔'或'巨人'。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ハンババ（Ḫumbaba）はメソポタミア神話の人物で、主に英雄ギルガメシュに関連する物語に登場する。彼は人間に似た形を持つ巨人またはオーガとして描かれ、主に杉の森の住人であり守護者として知られている。ギルガメシュと彼の仲間エンキドゥが杉を得るために森に入ると、彼らとの対決が始まる。この対決は最終的にハンババの死につながり、これは神々の怒りを引き起こす。ハンババはメソポタミア文学のいくつかの作品でも言及されており、戦闘シーンや悪霊を追い払う粘土の頭像のようなさまざまな形で描かれる。",
+   "variants": "",
+   "culture": "ハンババのアイコノグラフィーはギリシャのゴルゴンの描写に影響を与えたと提案されており、特にペルセウスがアテナの助けを借りてメデューサを倒すシーンに関連している。また、ハンババの後の派生物はユダヤ教とマニ教の『巨人の書』にも見られ、ここでハンババに似た存在が登場する。現代の文献ではハンババを『オーガ』、『悪魔』または『巨人』として描写することもある。"
+  }
+ }
+}

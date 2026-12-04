@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Black dog",
+ "sourceLang": "en",
+ "sourceChars": 3271,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Black%20dog",
+ "generatedAt": "2026-12-04T06:13:52.854Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "블랙 독(Black dog)은 영국 민속에서 전해지는 유령 같은 검은 개를 의미한다. 이 존재는 종종 불길한 징조로 여겨지며, 사람들에게 두려움을 주는 존재로 묘사된다. 블랙 독은 다양한 전설에서 등장하며, 그 모습은 대개 크고 위협적인 검은 개로 그려진다. 이 전설은 지역에 따라 다르게 전해지기도 하며, 블랙 독이 나타나는 장소나 상황에 따라 그 의미가 달라질 수 있다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "The Black Dog is a ghostly black dog found in English folklore. This being is often considered an ominous sign and is described as a source of fear for people. The Black Dog appears in various legends, typically depicted as a large and menacing black dog. This legend can vary by region, and the meaning of the Black Dog may change depending on the location or circumstances in which it appears.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "黑狗（Black dog）是英国民俗中传说的幽灵般的黑色犬类。这种存在常常被视为不祥的征兆，并被描述为给人们带来恐惧的存在。黑狗在各种传说中出现，其形象通常被描绘为一只巨大而威胁的黑色犬。这个传说因地区而异，黑狗出现的地点或情况可能会改变其意义。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ブラックドッグ（Black dog）はイギリス民俗で伝えられる幽霊のような黒い犬を意味する。この存在はしばしば不吉な兆しと見なされ、人々に恐怖を与える存在として描かれる。ブラックドッグはさまざまな伝説に登場し、その姿は通常、大きくて威圧的な黒い犬として描かれる。この伝説は地域によって異なって伝えられることもあり、ブラックドッグが現れる場所や状況によってその意味が変わることがある。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}
