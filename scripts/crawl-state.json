@@ -1,12 +1,6 @@
 {
-  "lastCategoryIndex": 57,
+  "lastCategoryIndex": 60,
   "processedPageIds": [
-    14385824,
-    21820605,
-    18889362,
-    13314634,
-    78968513,
-    1116402,
     13021571,
     6832103,
     10957878,
@@ -8000,7 +7994,13 @@
     55136484,
     80524803,
     62518617,
-    673714
+    673714,
+    84903152,
+    51859282,
+    21370073,
+    58984939,
+    24736733,
+    41769287
   ],
   "discoveredCategories": [
     {
@@ -26460,8 +26460,8 @@
       "discoveredAt": 741
     }
   ],
-  "totalAdded": 4583,
-  "runs": 743,
-  "lastRun": "2026-12-05T14:56:19.098Z",
-  "lastDiscoveredIndex": 984
+  "totalAdded": 4588,
+  "runs": 744,
+  "lastRun": "2026-12-05T23:38:45.639Z",
+  "lastDiscoveredIndex": 987
 }
