@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Erlkönig",
+ "sourceLang": "en",
+ "sourceChars": 7224,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Erlk%C3%B6nig",
+ "generatedAt": "2026-12-05T14:37:56.844Z",
+ "locales": {
+  "ko": {
+   "origin": "Erlkönig는 요한 볼프강 폰 괴테(Johann Wolfgang von Goethe)의 시로, 1782년 괴테가 쓴 Singspiel인 'Die Fischerin'의 일부로 처음 작성되었다.",
+   "legend": "Erlkönig는 초자연적인 존재인 엘프왕(Erlking)의 공격을 받는 어린이의 죽음을 묘사하고 있다. 시의 주인공인 어린이는 아버지와 함께 밤에 말을 타고 이동하고 있으며, 아버지는 아들이 보는 것을 이해하지 못하고 자연적인 설명으로 위로하려 한다. 엘프왕은 아이를 유혹하여 함께 놀고, 부유한 옷과 그의 딸들의 관심을 약속하지만, 결국 아이를 힘으로 데려가겠다고 선언한다. 아이는 공격을 받았다고 외치고, 아버지는 더 빨리 달리지만, 도착했을 때 아이는 이미 죽어 있다.",
+   "variants": "Erlkönig의 이야기는 전통적인 덴마크 발라드인 Elveskud에서 유래되었으며, 괴테의 시는 요한 고트프리트 헤르더(Johann Gottfried Herder)의 번역에서 영감을 받았다. 원래의 스칸디나비아 버전에서는 적대자가 엘프왕이 아니라 그의 딸이었다.",
+   "culture": "Erlkönig는 여러 작곡가에 의해 음악으로 편곡되었으며, 특히 프란츠 슈베르트(Franz Schubert)의 곡이 가장 잘 알려져 있다. 슈베르트는 1815년에 이 시를 바탕으로 Lied 'Erlkönig'를 작곡하였고, 이후 큰 성공을 거두었다. 카를 로에베(Carl Loewe)의 버전도 유명하며, 19세기와 21세기에도 다양한 현대적 해석이 존재한다."
+  },
+  "en": {
+   "origin": "Erlkönig was written by Johann Wolfgang von Goethe as part of his Singspiel 'Die Fischerin' in 1782.",
+   "legend": "Erlkönig describes the death of a child who is attacked by a supernatural being known as the Erlking. The protagonist child is riding with his father at night, and the father tries to comfort him with natural explanations, not understanding what his son sees. The Erlking lures the child to play with him, promising rich clothes and the attention of his daughters, but ultimately declares that he will take the child by force. The child cries out that he is being attacked, and the father rides faster, but by the time they arrive, the child is already dead.",
+   "variants": "The story of Erlkönig originates from the traditional Danish ballad Elveskud, and Goethe's poem was inspired by a translation by Johann Gottfried Herder. In the original Scandinavian version, the antagonist was not the Erlking but his daughter.",
+   "culture": "Erlkönig has been arranged musically by various composers, with Franz Schubert's piece being the most well-known. Schubert composed the Lied 'Erlkönig' based on this poem in 1815, achieving great success. Carl Loewe's version is also famous, and various modern interpretations exist in the 19th and 21st centuries."
+  },
+  "zh": {
+   "origin": "Erlkönig是约翰·沃尔夫冈·冯·歌德（Johann Wolfgang von Goethe）的一首诗，最初写于1782年，作为歌德创作的歌剧《渔女》（Die Fischerin）的一部分。",
+   "legend": "Erlkönig描绘了一个孩子在超自然存在的精灵王（Erlking）攻击下的死亡。诗的主角是一个和父亲一起在夜间骑马的孩子，父亲无法理解儿子所看到的，并试图用自然的解释来安慰他。精灵王诱惑孩子一起玩耍，承诺富丽的衣服和他女儿们的关注，但最终宣称要强行带走孩子。孩子大喊受到攻击，父亲加速奔跑，但当他们到达时，孩子已经死去。",
+   "variants": "Erlkönig的故事源于传统的丹麦民谣《Elveskud》，而歌德的诗受到约翰·戈特弗里德·赫尔德（Johann Gottfried Herder）翻译的启发。在原始的斯堪的纳维亚版本中，敌人不是精灵王，而是他的女儿。",
+   "culture": "Erlkönig被多位作曲家改编成音乐，尤其是弗朗茨·舒伯特（Franz Schubert）的作品最为著名。舒伯特在1815年基于这首诗创作了歌曲《Erlkönig》，并取得了巨大的成功。卡尔·洛韦（Carl Loewe）的版本也很有名，19世纪和21世纪也存在各种现代解读。"
+  },
+  "ja": {
+   "origin": "エルルキン(Erlkönig)は、ヨハン・ヴォルフガング・フォン・ゲーテ(Johann Wolfgang von Goethe)の詩で、1782年にゲーテが書いたジングシュピール「漁師の娘(Der Fischerin)」の一部として最初に作成された。",
+   "legend": "エルルキンは、超自然的存在であるエルフ王(Erlking)の攻撃を受ける子供の死を描写している。詩の主人公である子供は、父親と共に夜に馬に乗って移動しており、父親は息子が見ているものを理解できず、自然的な説明で慰めようとする。エルフ王は子供を誘惑し、一緒に遊び、豪華な服と彼の娘たちの関心を約束するが、最終的には子供を力で連れ去ると宣言する。子供は攻撃を受けたと叫び、父親はより速く走るが、到着した時には子供はすでに死んでいる。",
+   "variants": "エルルキンの物語は、伝統的なデンマークのバラード「エルフスキュード(Elveskud)」に由来しており、ゲーテの詩はヨハン・ゴットフリート・ヘルダー(Johann Gottfried Herder)の翻訳からインスピレーションを受けた。元のスカンジナビア版では、敵はエルフ王ではなく彼の娘であった。",
+   "culture": "エルルキンは、さまざまな作曲家によって音楽に編曲されており、特にフランツ・シューベルト(Franz Schubert)の曲が最もよく知られている。シューベルトは1815年にこの詩を基にしたリート「エルルキン(Erlkönig)」を作曲し、その後大成功を収めた。カール・ロエーヴェ(Carl Loewe)のバージョンも有名で、19世紀と21世紀にもさまざまな現代的解釈が存在する。"
+  }
+ }
+}

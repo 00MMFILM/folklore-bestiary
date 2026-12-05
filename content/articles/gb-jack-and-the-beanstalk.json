@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Jack and the Beanstalk",
+ "sourceLang": "en",
+ "sourceChars": 23217,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Jack%20and%20the%20Beanstalk",
+ "generatedAt": "2026-12-05T14:38:23.778Z",
+ "locales": {
+  "ko": {
+   "origin": "잭과 콩나무는 고대 기원을 가진 영국의 동화로, 1734년 '마법의 콩을 가진 잭 스프리긴스의 이야기'로 처음 등장하였고, 1807년에는 벤자민 타바르의 도덕적 해석이 가미된 '잭과 콩나무의 역사'로 출판되었다. 이 이야기는 5000년 이상 전, 프로토-이탈로-켈트어와 프로토-게르만어의 발전과 관련된 시기에 기원을 두고 있다고 연구자들이 주장하고 있다.",
+   "legend": "이야기는 가난한 시골 소년 잭이 가족의 소를 마법의 콩으로 바꾸는 것으로 시작된다. 콩은 하늘까지 뻗은 거대한 콩나무로 자라며, 잭은 이를 타고 구름 위의 땅에 도착한다. 그곳에서 그는 거대한 집과 그 집에 사는 거인과 마주치게 된다. 잭은 여러 번 거인의 보물을 훔치고, 마지막에는 거인을 죽이고 부유한 삶을 살게 된다.",
+   "variants": "",
+   "culture": "잭과 콩나무는 여러 현대적 매체에서 재해석되었다. 1952년에는 애벗과 코스텔로가 주연한 영화가 제작되었고, 2013년에는 '잭 더 자이언트 슬레이어'라는 제목의 영화가 개봉되었다. 뮤지컬 '인투 더 우즈'에서도 잭의 이야기가 다루어지며, 잭의 행동에 대한 복수의 주제가 포함되었다."
+  },
+  "en": {
+   "origin": "Jack and the Beanstalk is a British fairy tale with ancient origins, first appearing in 1734 as 'The Story of Jack Spriggins and the Enchanted Bean,' and published in 1807 as 'The History of Jack and the Beanstalk' with a moral interpretation by Benjamin Tabart. Researchers claim that this story dates back over 5000 years to a time related to the development of Proto-Italo-Celtic and Proto-Germanic languages.",
+   "legend": "The story begins with a poor country boy named Jack who trades his family's cow for magic beans. The beans grow into a gigantic beanstalk that reaches up to the sky, and Jack climbs it to reach a land above the clouds. There, he encounters a giant living in a huge house. Jack steals the giant's treasures multiple times, and ultimately kills the giant to live a wealthy life.",
+   "variants": "",
+   "culture": "Jack and the Beanstalk has been reinterpreted in various modern media. In 1952, a film starring Abbott and Costello was produced, and in 2013, a movie titled 'Jack the Giant Slayer' was released. The musical 'Into the Woods' also features Jack's story, including themes of revenge for Jack's actions."
+  },
+  "zh": {
+   "origin": "《杰克与魔豆》是一个具有古老起源的英国童话，首次出现在1734年的《拥有魔豆的杰克·斯普里金斯的故事》中，1807年出版了加入了本杰明·塔巴尔道德解读的《杰克与魔豆的历史》。研究者们认为这个故事的起源可以追溯到5000多年前，与原始意大利-凯尔特语和原始日耳曼语的发展相关的时期。",
+   "legend": "故事开始于一个贫穷的乡村男孩杰克，他用家里的牛换来了魔豆。豆子长成了一棵通天的巨型豆茎，杰克顺着豆茎爬上去，来到了云端的土地。在那里，他遇到了一座巨大的房子和住在里面的巨人。杰克多次偷取巨人的宝藏，最后杀死了巨人，过上了富裕的生活。",
+   "variants": "",
+   "culture": "《杰克与魔豆》在多个现代媒体中被重新诠释。1952年，阿贝特和科斯特洛主演的电影被制作，2013年上映了名为《杰克：巨人杀手》的电影。音乐剧《走进森林》中也涉及了杰克的故事，并包含了对杰克行为的复仇主题。"
+  },
+  "ja": {
+   "origin": "ジャックと豆の木は古代の起源を持つイギリスの童話で、1734年に「魔法の豆を持つジャックスプリーギンズの物語」として初めて登場し、1807年にはベンジャミン・タバールの道徳的解釈が加わった「ジャックと豆の木の歴史」として出版された。この物語は5000年以上前、プロト・イタロ・ケルト語とプロト・ゲルマン語の発展に関連する時期に起源を持つと研究者たちは主張している。",
+   "legend": "物語は貧しい田舎の少年ジャックが家族の牛を魔法の豆に変えることから始まる。豆は空にまで伸びる巨大な豆の木に成長し、ジャックはそれを登って雲の上の土地に到達する。そこで彼は巨大な家とその家に住む巨人と出会う。ジャックは何度も巨人の宝物を盗み、最後には巨人を殺して裕福な生活を送ることになる。",
+   "variants": "",
+   "culture": "ジャックと豆の木はさまざまな現代のメディアで再解釈されている。1952年にはアボットとコステロが主演した映画が制作され、2013年には「ジャック・ザ・ジャイアント・スレイヤー」というタイトルの映画が公開された。ミュージカル「イントゥ・ザ・ウッズ」でもジャックの物語が扱われ、ジャックの行動に対する復讐のテーマが含まれている。"
+  }
+ }
+}

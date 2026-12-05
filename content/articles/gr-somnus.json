@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Somnus",
+ "sourceLang": "en",
+ "sourceChars": 6884,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Somnus",
+ "generatedAt": "2026-12-05T14:38:30.724Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "로마 신화에서 Somnus는 '잠'의 의인화로, 그의 그리스 counterpart는 Hypnos이다. Somnus는 저승에 거주하며, Virgil에 따르면 그는 죽음(Mors)의 형제이다. Ovid에 따르면 Somnus는 '천 명'의 아들인 Somnia(꿈의 형상)를 두고 있으며, 이들은 꿈에서 다양한 형태로 나타난다. Ovid는 Somnus의 세 아들인 Morpheus, Icelos/Phobetor, Phantasos를 언급하며, Morpheus는 인간의 모습으로 나타나고, Icelos/Phobetor는 짐승의 형태로, Phantasos는 무생물의 형태로 나타난다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "In Roman mythology, Somnus is the personification of 'sleep', and his Greek counterpart is Hypnos. Somnus resides in the underworld, and according to Virgil, he is the brother of Death (Mors). According to Ovid, Somnus has 'a thousand' sons known as Somnia (shapes of dreams), who appear in various forms in dreams. Ovid mentions Somnus's three sons: Morpheus, Icelos/Phobetor, and Phantasos. Morpheus appears in human form, Icelos/Phobetor takes the form of beasts, and Phantasos appears in the form of inanimate objects.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "在罗马神话中，Somnus是“睡眠”的拟人化，他的希腊对应物是Hypnos。Somnus居住在冥界，根据维吉尔（Virgil）的说法，他是死亡（Mors）的兄弟。根据奥维德（Ovid）的说法，Somnus有一个名为Somnia（梦的形象）的“千个”儿子，他们在梦中以各种形式出现。奥维德提到Somnus的三个儿子，分别是Morpheus、Icelos/Phobetor和Phantasos，其中Morpheus以人类的形象出现，Icelos/Phobetor以兽类的形态出现，而Phantasos则以无生命的形态出现。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ローマ神話において、Somnusは「眠り」の擬人化であり、彼のギリシャの対応者はHypnosである。Somnusは冥界に住んでおり、Virgilによれば彼は死（Mors）の兄弟である。Ovidによれば、Somnusは「千人」の子供であるSomnia（夢の形）を持ち、彼らは夢の中でさまざまな形で現れる。OvidはSomnusの三人の息子、Morpheus、Icelos/Phobetor、Phantasosに言及しており、Morpheusは人間の姿で現れ、Icelos/Phobetorは獣の形で、Phantasosは無生物の形で現れる。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

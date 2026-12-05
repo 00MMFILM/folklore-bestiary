@@ -3298,5 +3298,155 @@
     "status": "generated",
     "at": "2026-12-04T06:14:42.578Z",
     "retryAfter": "2026-12-05T06:14:42.578Z"
+  },
+  "gb-godmanchester-nature-reserve": {
+    "status": "thin",
+    "at": "2026-12-05T14:37:40.531Z",
+    "retryAfter": "2026-12-12T14:37:40.531Z"
+  },
+  "gr-opora-mythology": {
+    "status": "thin",
+    "at": "2026-12-05T14:37:41.980Z",
+    "retryAfter": "2026-12-12T14:37:41.980Z"
+  },
+  "cn-godmanchester-chinese-bridge": {
+    "status": "thin",
+    "at": "2026-12-05T14:37:43.422Z",
+    "retryAfter": "2026-12-12T14:37:43.422Z"
+  },
+  "cn-three-pure-ones": {
+    "status": "generated",
+    "at": "2026-12-05T14:37:50.694Z",
+    "retryAfter": "2026-12-06T14:37:50.694Z"
+  },
+  "ie-lugh": {
+    "status": "generated",
+    "at": "2026-12-05T14:37:52.652Z",
+    "retryAfter": "2026-12-06T14:37:52.652Z"
+  },
+  "ie-fetch-folklore": {
+    "status": "thin",
+    "at": "2026-12-05T14:37:53.374Z",
+    "retryAfter": "2026-12-12T14:37:53.374Z"
+  },
+  "gr-siren": {
+    "status": "rejected",
+    "at": "2026-12-05T14:37:55.930Z",
+    "retryAfter": "2026-12-12T14:37:55.930Z"
+  },
+  "de-erlkonig": {
+    "status": "generated",
+    "at": "2026-12-05T14:37:56.844Z",
+    "retryAfter": "2026-12-06T14:37:56.844Z"
+  },
+  "pl-wawel-dragon": {
+    "status": "generated",
+    "at": "2026-12-05T14:37:57.961Z",
+    "retryAfter": "2026-12-06T14:37:57.961Z"
+  },
+  "ph-ekek": {
+    "status": "no_source",
+    "at": "2026-12-05T14:37:58.659Z",
+    "retryAfter": "2026-12-12T14:37:58.659Z"
+  },
+  "gr-ajax-the-great": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:04.555Z",
+    "retryAfter": "2026-12-06T14:38:04.555Z"
+  },
+  "fi-antero-vipunen": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:07.199Z",
+    "retryAfter": "2026-12-06T14:38:07.199Z"
+  },
+  "sa-khidr": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:07.890Z",
+    "retryAfter": "2026-12-06T14:38:07.890Z"
+  },
+  "nz-apukohai": {
+    "status": "thin",
+    "at": "2026-12-05T14:38:08.672Z",
+    "retryAfter": "2026-12-12T14:38:08.672Z"
+  },
+  "jp-tsuchigumo": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:12.394Z",
+    "retryAfter": "2026-12-06T14:38:12.394Z"
+  },
+  "jp-spirit-away": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:19.427Z",
+    "retryAfter": "2026-12-06T14:38:19.427Z"
+  },
+  "tw-hanitu": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:22.170Z",
+    "retryAfter": "2026-12-06T14:38:22.170Z"
+  },
+  "jp-kaibyo": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:23.692Z",
+    "retryAfter": "2026-12-06T14:38:23.692Z"
+  },
+  "gb-jack-and-the-beanstalk": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:23.778Z",
+    "retryAfter": "2026-12-06T14:38:23.778Z"
+  },
+  "gr-somnus": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:30.724Z",
+    "retryAfter": "2026-12-06T14:38:30.724Z"
+  },
+  "cn-werewolf-witch-trials": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:32.995Z",
+    "retryAfter": "2026-12-06T14:38:32.995Z"
+  },
+  "ru-barstuk": {
+    "status": "thin",
+    "at": "2026-12-05T14:38:33.714Z",
+    "retryAfter": "2026-12-12T14:38:33.714Z"
+  },
+  "ie-baath-mac-magog": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:35.016Z",
+    "retryAfter": "2026-12-06T14:38:35.016Z"
+  },
+  "za-usiququmadevu": {
+    "status": "rejected",
+    "at": "2026-12-05T14:38:36.257Z",
+    "retryAfter": "2026-12-12T14:38:36.257Z"
+  },
+  "us-gallinipper-mythology": {
+    "status": "rejected",
+    "at": "2026-12-05T14:38:36.406Z",
+    "retryAfter": "2026-12-12T14:38:36.406Z"
+  },
+  "ro-zmeu": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:38.553Z",
+    "retryAfter": "2026-12-06T14:38:38.553Z"
+  },
+  "no-troll-cat": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:39.204Z",
+    "retryAfter": "2026-12-06T14:38:39.204Z"
+  },
+  "mx-ah-muzen-cab": {
+    "status": "thin",
+    "at": "2026-12-05T14:38:39.307Z",
+    "retryAfter": "2026-12-12T14:38:39.307Z"
+  },
+  "cn-four-perils": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:48.041Z",
+    "retryAfter": "2026-12-06T14:38:48.041Z"
+  },
+  "mx-cizin": {
+    "status": "generated",
+    "at": "2026-12-05T14:38:49.956Z",
+    "retryAfter": "2026-12-06T14:38:49.956Z"
   }
 }

@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Four Perils",
+ "sourceLang": "en",
+ "sourceChars": 4863,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Four%20Perils",
+ "generatedAt": "2026-12-05T14:38:48.041Z",
+ "locales": {
+  "ko": {
+   "origin": "사악한 존재인 사흉(四凶)은 중국 신화에서 유래된 개념으로, 여러 고대 문헌에서 언급된다. 이들은 주로 《좌전》(Zuo Zhuan), 《산해경》(Shanhaijing), 《신이경》(Shenyijing)에서 정의된다.",
+   "legend": "사흉은 다음과 같은 네 가지 존재로 구성된다: 혼돈(渾敦, Hùndùn)은 얼굴이 없는 여섯 다리의 황색 날개를 가진 혼돈의 생물이다. 궁기(窮奇, Qióngqí)는 사람을 잡아먹는 괴물이다. 타오무(檮杌, Táowù)는 무모하고 고집 센 생물로, 인간의 얼굴과 호랑이의 발, 돼지의 송곳니, 18피트 길이의 꼬리를 가진다고 전해진다. 타오티에(饕餮, Tāotiè)는 탐욕스러운 짐승이다. 《좌전》에서는 이 네 존재를 신화적 존재가 아닌 역사적 인물로 묘사하며, 혼돈은 황제 홍의 후손, 궁기는 소호의 후손, 타오무는 전욱의 후손, 타오티에는 금운의 혈통에서 유래했다고 기록되어 있다.",
+   "variants": "《산해경》에서는 혼돈과 궁기에 대한 기록이 있지만, 타오무와 타오티에에 대한 언급은 없다. 궁기는 두 가지 상반된 묘사가 있으며, 첫 번째는 서산경(西山經)에서 사람을 잡아먹는 괴물로 묘사되며, 두 번째는 해내북경(海內北經)에서 날개가 있는 호랑이와 비슷한 모습으로 묘사된다. 혼돈은 《산해경》에서 제강(帝江)이라는 이름으로 불리며, 일반적으로 황제에게 주어지는 이름이다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "The evil beings known as the Four Evils (사흉, Sāxiōng) originate from Chinese mythology and are mentioned in various ancient texts. They are primarily defined in the Zuo Zhuan (《좌전》), Shanhaijing (《산해경》), and Shenyijing (《신이경》).",
+   "legend": "The Four Evils consist of the following four beings: Hùndùn (혼돈, Hùndùn) is a faceless creature with six legs and yellow wings. Qióngqí (궁기, Qióngqí) is a monster that eats humans. Táowù (타오무, Táowù) is described as reckless and stubborn, possessing a human face, tiger's paws, boar's tusks, and an 18-foot long tail. Tāotiè (타오티에, Tāotiè) is a greedy beast. In the Zuo Zhuan, these four beings are depicted not as mythical entities but as historical figures, with Hùndùn being a descendant of Emperor Hong, Qióngqí a descendant of Shaohao, Táowù a descendant of Zhuanxu, and Tāotiè originating from the lineage of Jinwen.",
+   "variants": "The Shanhaijing contains records of Hùndùn and Qióngqí, but there is no mention of Táowù and Tāotiè. Qióngqí has two contrasting descriptions; the first describes it as a monster that eats humans in the Xishan Jing (서산경), while the second depicts it as resembling a winged tiger in the Hainèi Beijīng (해내북경). Hùndùn is referred to as Dijiang (제강, Dìjiāng) in the Shanhaijing, a name generally bestowed upon emperors.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "邪恶的存在四凶（四凶）是源于中国神话的概念，在多部古代文献中被提及。它们主要在《左传》（Zuo Zhuan）、《山海经》（Shanhaijing）、《神异经》（Shenyijing）中被定义。",
+   "legend": "四凶由以下四种存在组成：混沌（渾敦, Hùndùn）是一个没有脸的、拥有六条腿和黄色翅膀的混沌生物。穷奇（窮奇, Qióngqí）是一个吃人的怪物。檮杌（檮杌, Táowù）是一个鲁莽而固执的生物，传说它拥有人的脸、老虎的爪子、猪的獠牙和18英尺长的尾巴。饕餮（饕餮, Tāotiè）是一个贪婪的野兽。《左传》将这四种存在描述为历史人物而非神话生物，混沌被记载为黄帝洪的后裔，穷奇是少昊的后裔，檮杌是炎帝的后裔，饕餮则源于金运的血统。",
+   "variants": "《山海经》中有关于混沌和穷奇的记载，但没有提及檮杌和饕餮。穷奇有两种截然相反的描述，第一种是在西山经中被描述为吃人的怪物，第二种是在海内北经中被描述为类似于有翅膀的老虎的形象。混沌在《山海经》中被称为帝江（帝江），通常是给予皇帝的名字。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "邪悪な存在である四凶（しきょう）は、中国神話に由来する概念であり、いくつかの古代文献で言及されている。これらは主に《左伝》（Zuo Zhuan）、《山海経》（Shanhaijing）、《神異経》（Shenyijing）で定義されている。",
+   "legend": "四凶は次の四つの存在で構成されている：混沌（渾敦、Hùndùn）は顔のない六本足の黄色い翼を持つ混沌の生物である。窮奇（窮奇、Qióngqí）は人を捕食する怪物である。檮杌（タオム、Táowù）は無謀で頑固な生物であり、人間の顔と虎の足、豚の牙、18フィートの長さの尾を持つと伝えられている。饕餮（タオティエ、Tāotiè）は貪欲な獣である。《左伝》ではこの四つの存在を神話的存在ではなく歴史的人物として描写し、混沌は皇帝洪の子孫、窮奇は少昊の子孫、檮杌は顕育の子孫、饕餮は金運の血統から派生したと記録されている。",
+   "variants": "《山海経》では混沌と窮奇に関する記録があるが、檮杌と饕餮に関する言及はない。窮奇には二つの対立する描写があり、最初は西山経（西山經）で人を捕食する怪物として描写され、二つ目は海内北経（海内北經）で翼のある虎に似た姿として描写される。混沌は《山海経》で帝江（帝江）という名前で呼ばれ、一般的に皇帝に与えられる名前である。",
+   "culture": ""
+  }
+ }
+}

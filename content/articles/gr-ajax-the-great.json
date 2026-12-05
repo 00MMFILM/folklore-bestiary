@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Ajax the Great",
+ "sourceLang": "en",
+ "sourceChars": 12733,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Ajax%20the%20Great",
+ "generatedAt": "2026-12-05T14:38:04.555Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "아야크스(Ajax)는 그리스 신화의 영웅으로, 테라몬 왕과 페리보에아의 아들이며, 테우커스의 이복형이다. 그는 트로이 전쟁에서 중요한 역할을 하며, 호메로스의 '일리아스'와 '서사시 주기'에서 용감한 전사로 묘사된다. 아야크스는 '테라몬의 아야크스' 또는 '위대한 아야크스'로도 알려져 있으며, 이는 오일레우스의 아들인 아야크스와 구별하기 위한 것이다. 그는 전투에서의 용기와 힘으로 유명하며, 아카이아인들 중에서 아킬레우스에 이어 두 번째로 중요한 영웅으로 여겨진다.",
+   "variants": "",
+   "culture": "아야크스는 고대 그리스에서 중요한 전설적 인물로 여겨졌으며, 그의 이야기는 여러 문헌에서 전해진다. 그는 아테네에서 숭배되었고, 그의 이름을 딴 아이안테이아(Aianteia)라는 축제가 열렸다. 이 축제에서는 아테네의 젊은이들이 살라미스의 젊은이들과 함께 경주와 보트 경주 등의 친선 경기를 벌였다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Ajax is a hero from Greek mythology, the son of King Telamon and Periboea, and the half-brother of Teucer. He plays a significant role in the Trojan War and is depicted as a brave warrior in Homer's 'Iliad' and 'Epic Cycle'. Ajax is also known as 'Ajax of Telamon' or 'Great Ajax' to distinguish him from Ajax, the son of Oileus. He is famous for his courage and strength in battle and is considered the second most important hero among the Achaeans, following Achilles.",
+   "variants": "",
+   "culture": "Ajax was regarded as an important legendary figure in ancient Greece, and his story has been passed down through various texts. He was worshipped in Athens, and a festival named Aianteia was held in his honor. During this festival, the youth of Athens engaged in friendly competitions such as races and boat races with the youth of Salamis."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "阿贾克斯(Ajax)是希腊神话中的英雄，是特拉蒙王和佩里博埃亚的儿子，也是特乌克斯的异母兄弟。他在特洛伊战争中扮演了重要角色，在荷马的《伊利亚特》和《史诗周期》中被描绘为勇敢的战士。阿贾克斯被称为“特拉蒙的阿贾克斯”或“伟大的阿贾克斯”，以便与欧勒乌斯之子阿贾克斯区分开来。他以战斗中的勇气和力量而闻名，被认为是阿卡伊人中仅次于阿基琉斯的第二重要英雄。",
+   "variants": "",
+   "culture": "阿贾克斯在古希腊被视为重要的传奇人物，他的故事在多部文献中流传。他在雅典受到崇拜，并举行了以他名字命名的阿贾恩提亚(Aianteia)节日。在这个节日中，雅典的年轻人与萨拉米斯的年轻人一起进行赛跑和划船等友谊比赛。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "アヤクス(Ajax)はギリシャ神話の英雄で、テラモン王とペリボエアの息子であり、テウケロスの異母兄です。彼はトロイ戦争で重要な役割を果たし、ホメロスの『イリアス』や『叙事詩の周期』で勇敢な戦士として描かれています。アヤクスは『テラモンのアヤクス』または『偉大なアヤクス』としても知られており、これはオイレウスの息子であるアヤクスと区別するためです。彼は戦闘での勇気と力で有名で、アカイア人の中でアキレウスに次いで二番目に重要な英雄と見なされています。",
+   "variants": "",
+   "culture": "アヤクスは古代ギリシャで重要な伝説的な人物と見なされ、彼の物語はさまざまな文献で伝えられています。彼はアテネで崇拝され、彼の名前を冠したアイアンテイア(Aianteia)という祭りが開催されました。この祭りでは、アテネの若者たちがサラミスの若者たちと共に競争やボートレースなどの親善試合を行いました。"
+  }
+ }
+}
