@@ -663,9 +663,19 @@
   {
    "id": "ie-fomorians",
    "n": "Fomorians"
+  },
+  {
+   "id": "ie-lugh",
+   "n": "Lugh"
   }
  ],
  "ie-fomorians": [
+  {
+   "id": "ie-balor",
+   "n": "발로르"
+  }
+ ],
+ "ie-lugh": [
   {
    "id": "ie-balor",
    "n": "발로르"

@@ -1,19 +1,6 @@
 {
-  "lastCategoryIndex": 51,
+  "lastCategoryIndex": 54,
   "processedPageIds": [
-    4188808,
-    4186689,
-    4188710,
-    4186810,
-    4139452,
-    762625,
-    2604157,
-    4188756,
-    58107142,
-    24932240,
-    8681060,
-    1695,
-    377038,
     3740489,
     2303248,
     100535,
@@ -8000,7 +7987,20 @@
     51600943,
     20026600,
     3794135,
-    69496637
+    69496637,
+    4343913,
+    424610,
+    18307,
+    83415890,
+    412684,
+    708955,
+    30511,
+    2022048,
+    2127633,
+    2359537,
+    31717420,
+    2322412,
+    74088331
   ],
   "discoveredCategories": [
     {
@@ -26442,10 +26442,26 @@
       "label": "Godmanchester Rovers F.C.",
       "discoveredFrom": "Godmanchester Rovers F.C.",
       "discoveredAt": 740
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Latter Day Saint doctrines regarding deity",
+      "iso": "_MULTI",
+      "label": "Latter Day Saint doctrines regarding deity",
+      "discoveredFrom": "God in Mormonism",
+      "discoveredAt": 741
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Attributes of God in Christian theology",
+      "iso": "_MULTI",
+      "label": "Attributes of God in Christian theology",
+      "discoveredFrom": "Trinity",
+      "discoveredAt": 741
     }
   ],
-  "totalAdded": 4573,
-  "runs": 741,
-  "lastRun": "2026-12-04T20:07:18.856Z",
-  "lastDiscoveredIndex": 978
+  "totalAdded": 4578,
+  "runs": 742,
+  "lastRun": "2026-12-05T05:21:16.794Z",
+  "lastDiscoveredIndex": 981
 }
