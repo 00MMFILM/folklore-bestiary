@@ -115,6 +115,40 @@
    "n": "Chang'e"
   }
  ],
+ "cn-four-perils": [
+  {
+   "id": "cn-taotie",
+   "n": "Taotie"
+  },
+  {
+   "id": "cn-qiongqi",
+   "n": "궁기"
+  }
+ ],
+ "cn-taotie": [
+  {
+   "id": "cn-four-perils",
+   "n": "사흉"
+  }
+ ],
+ "cn-qiongqi": [
+  {
+   "id": "cn-four-perils",
+   "n": "사흉"
+  }
+ ],
+ "de-erlkonig": [
+  {
+   "id": "de-erlking",
+   "n": "Erlking"
+  }
+ ],
+ "de-erlking": [
+  {
+   "id": "de-erlkonig",
+   "n": "마왕(에를쾨니히)"
+  }
+ ],
  "de-the-brave-little-tailor": [
   {
    "id": "de-goblin",
@@ -161,6 +195,18 @@
   {
    "id": "eg-sekhmet",
    "n": "세크메트"
+  }
+ ],
+ "fi-antero-vipunen": [
+  {
+   "id": "fi-joukahainen",
+   "n": "요우카하이넨"
+  }
+ ],
+ "fi-joukahainen": [
+  {
+   "id": "fi-antero-vipunen",
+   "n": "Antero Vipunen"
   }
  ],
  "fr-gradlon": [
@@ -399,6 +445,10 @@
   {
    "id": "gr-alcyoneus-mythology",
    "n": "Alcyoneus (mythology)"
+  },
+  {
+   "id": "gr-somnus",
+   "n": "Somnus"
   }
  ],
  "gr-broteas": [
@@ -609,6 +659,22 @@
   {
    "id": "gr-athena",
    "n": "Athena"
+  }
+ ],
+ "gr-somnus": [
+  {
+   "id": "gr-hypnos",
+   "n": "Hypnos"
+  },
+  {
+   "id": "gr-morpheus",
+   "n": "Morpheus"
+  }
+ ],
+ "gr-morpheus": [
+  {
+   "id": "gr-somnus",
+   "n": "Somnus"
   }
  ],
  "gt-camazotz": [
