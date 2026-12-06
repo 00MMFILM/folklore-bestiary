@@ -1,13 +1,6 @@
 {
-  "lastCategoryIndex": 66,
+  "lastCategoryIndex": 69,
   "processedPageIds": [
-    56835859,
-    9195161,
-    20633574,
-    79174,
-    990071,
-    2044650,
-    29797511,
     31838053,
     1881297,
     283766,
@@ -8000,7 +7993,14 @@
     15940288,
     87306,
     5746535,
-    978102
+    978102,
+    87305,
+    4063,
+    48824844,
+    8326,
+    217186,
+    1030722,
+    88018
   ],
   "discoveredCategories": [
     {
@@ -26458,10 +26458,26 @@
       "label": "Attributes of God in Christian theology",
       "discoveredFrom": "Trinity",
       "discoveredAt": 741
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Fiction about magic (supernatural)",
+      "iso": "_MULTI",
+      "label": "Fiction about magic (supernatural)",
+      "discoveredFrom": "Gambanteinn",
+      "discoveredAt": 746
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Mythological musical instruments",
+      "iso": "_MULTI",
+      "label": "Mythological musical instruments",
+      "discoveredFrom": "Gjallarhorn",
+      "discoveredAt": 746
     }
   ],
-  "totalAdded": 4598,
-  "runs": 746,
-  "lastRun": "2026-12-06T14:55:17.281Z",
-  "lastDiscoveredIndex": 993
+  "totalAdded": 4603,
+  "runs": 747,
+  "lastRun": "2026-12-06T23:45:44.914Z",
+  "lastDiscoveredIndex": 996
 }

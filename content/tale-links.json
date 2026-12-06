@@ -1745,6 +1745,18 @@
    "n": "Sopona"
   }
  ],
+ "no-freyja": [
+  {
+   "id": "no-brisingamen",
+   "n": "Brísingamen"
+  }
+ ],
+ "no-brisingamen": [
+  {
+   "id": "no-freyja",
+   "n": "Freyja"
+  }
+ ],
  "no-gullveig": [
   {
    "id": "no-heiðr",
@@ -1841,6 +1853,10 @@
    "n": "Brokkr"
   },
   {
+   "id": "no-draupnir",
+   "n": "Draupnir"
+  },
+  {
    "id": "no-gullinbursti",
    "n": "Gullinbursti"
   }
@@ -1852,6 +1868,12 @@
   }
  ],
  "no-brokkr": [
+  {
+   "id": "no-sons-of-ivaldi",
+   "n": "이발디의 아들들"
+  }
+ ],
+ "no-draupnir": [
   {
    "id": "no-sons-of-ivaldi",
    "n": "이발디의 아들들"
