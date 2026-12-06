@@ -93,6 +93,18 @@
    "n": "Kalku"
   }
  ],
+ "cn-cangdi": [
+  {
+   "id": "cn-bixi",
+   "n": "귀부"
+  }
+ ],
+ "cn-bixi": [
+  {
+   "id": "cn-cangdi",
+   "n": "Cangdi"
+  }
+ ],
  "cn-chang-e": [
   {
    "id": "cn-hou-yi",
@@ -1627,16 +1639,10 @@
    "n": "Xiuhtecuhtli"
   }
  ],
- "mx-oxomoco": [
+ "mx-itzpapalotl": [
   {
-   "id": "mx-piltzintecuhtli",
-   "n": "Piltzintecuhtli"
-  }
- ],
- "mx-piltzintecuhtli": [
-  {
-   "id": "mx-oxomoco",
-   "n": "Oxomoco"
+   "id": "mx-tzitzimitl",
+   "n": "Tzitzimitl (치치미틀)"
   }
  ],
  "mx-tzitzimitl": [
@@ -1651,6 +1657,22 @@
   {
    "id": "mx-coatlicue",
    "n": "Cōātlīcue"
+  },
+  {
+   "id": "mx-itzpapalotl",
+   "n": "Ītzpāpālōtl"
+  }
+ ],
+ "mx-oxomoco": [
+  {
+   "id": "mx-piltzintecuhtli",
+   "n": "Piltzintecuhtli"
+  }
+ ],
+ "mx-piltzintecuhtli": [
+  {
+   "id": "mx-oxomoco",
+   "n": "Oxomoco"
   }
  ],
  "mx-cihuateteo": [
