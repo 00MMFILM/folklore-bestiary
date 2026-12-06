@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Yukar",
+ "sourceLang": "en",
+ "sourceChars": 6848,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Yukar",
+ "generatedAt": "2026-12-06T14:37:26.559Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Yukar (아이누어: ユカㇻ)는 아이누 전통의 구술 문학으로, 긴 역사와 풍부한 전통을 형성하고 있다. 고대에는 남성과 여성 모두가 서사시를 공연했으나, 19세기와 20세기 초 아이누 문화가 쇠퇴하던 시기에는 여성들이 일반적으로 가장 뛰어난 공연자로 알려져 있다. 전통적인 이야기들은 아이누 모시르(인간의 땅)와 카무이 모시르(신들의 땅)라는 두 세계를 묘사하며, 인간의 땅은 물고기의 등에 떠 있는 것으로 여겨지며, 물고기의 움직임이 지진을 일으킨다고 전해진다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Yukar (アイヌ語: ユカㇻ) is a form of oral literature in Ainu tradition, forming a long history and rich tradition. In ancient times, both men and women performed epics, but during the decline of Ainu culture in the 19th and early 20th centuries, women became known as the most outstanding performers. Traditional stories depict two worlds: Kamuy Mosir (the land of the gods) and Aynu Mosir (the land of humans), where the land of humans is believed to float on the back of a fish, and the movement of the fish is said to cause earthquakes.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Yukar (아이누어: ユカㇻ)是阿伊努传统的口头文学，形成了悠久的历史和丰富的传统。在古代，男性和女性都表演史诗，但在19世纪和20世纪初阿伊努文化衰退的时期，女性通常被认为是最杰出的表演者。传统故事描绘了阿伊努莫西尔（人类的土地）和卡穆伊莫西尔（神灵的土地）这两个世界，人类的土地被认为漂浮在鱼的背上，鱼的运动被传说会引发地震。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ユカㇻ (Yukar) はアイヌの伝統的な口承文学で、長い歴史と豊かな伝統を形成しています。古代には男性と女性の両方が叙事詩を演じていましたが、19世紀と20世紀初頭にアイヌ文化が衰退していた時期には、女性たちが一般的に最も優れた演者として知られています。伝統的な物語はアイヌ モシリ (人間の土地) とカムイ モシリ (神々の土地) という二つの世界を描写しており、人間の土地は魚の背に浮かんでいると考えられ、魚の動きが地震を引き起こすと伝えられています。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

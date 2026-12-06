@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Ammit",
+ "sourceLang": "en",
+ "sourceChars": 7785,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Ammit",
+ "generatedAt": "2026-12-06T14:38:22.326Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "암미트(Ammit)는 고대 이집트의 여신으로, 사자의 앞부분, 하마의 뒷부분, 악어의 머리를 가진 존재로 묘사된다. 이는 고대 이집트인들이 알고 있던 가장 큰 '인간을 잡아먹는' 동물들로 구성된 조합이다. 암미트는 장례 의식에서 중요한 역할을 하며, 죽은 자의 심장을 평가하는 '죽은 자의 심판'에서 중요한 존재로 여겨졌다. 암미트는 죽은 자의 심장을 삼키는 역할을 하며, 심장이 부정한 것으로 판별될 경우 그 심장을 먹어버린다.",
+   "variants": "",
+   "culture": "암미트는 마블 시네마틱 유니버스(MCU) 드라마 '문 나이트'(2022)에서 사바 무바락이 연기하였다. 애니메이션 시리즈 '미라클스 얼라이브!'에서 주요 악당 스카라브가 암미트를 우연히 소환하며, 암미트는 개와 비슷한 작은 크기의 애완동물로 등장한다. 리크 리오단의 '케인 연대기' 시리즈에서도 암미트가 등장한다. 드라마 '프라임발'에서는 암미트가 고대 이집트로 온 프리시캄프수스라는 생물로 묘사된다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Ammit is an ancient Egyptian goddess, depicted as a creature with the front of a lion, the back of a hippopotamus, and the head of a crocodile. This is a combination of the largest 'man-eating' animals known to the ancient Egyptians. Ammit plays an important role in funerary rituals and is considered a significant figure in the 'Judgment of the Dead,' where the heart of the deceased is evaluated. Ammit has the role of swallowing the heart of the deceased, and if the heart is deemed impure, she devours it.",
+   "variants": "",
+   "culture": "Ammit is portrayed by Saba Mubarak in the Marvel Cinematic Universe (MCU) series 'Moon Knight' (2022). In the animated series 'Miraculous: Tales of Ladybug & Cat Noir,' the main villain Scarab accidentally summons Ammit, who appears as a small pet resembling a dog. Ammit also appears in Rick Riordan's 'Kane Chronicles' series. In the series 'Primeval,' Ammit is depicted as a creature named Priscampus that comes from ancient Egypt."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "阿米特（Ammit）是古埃及的女神，通常被描绘为拥有狮子前半身、河马后半身和鳄鱼头的存在。这是古埃及人所知的最大的“吃人的”动物的组合。阿米特在葬礼仪式中扮演着重要角色，被视为在“死者的审判”中评估死者心脏的重要存在。阿米特负责吞噬死者的心脏，如果心脏被判定为不洁，就会将其吃掉。",
+   "variants": "",
+   "culture": "阿米特在漫威电影宇宙（MCU）剧集《月夜》（2022）中由萨巴·穆巴拉克（Saba Mubarak）饰演。在动画系列《奇迹联盟！》中，主要反派斯卡拉布意外召唤了阿米特，阿米特以类似狗的小型宠物形象出现。在里克·里奥丹（Rick Riordan）的《凯恩编年史》系列中也有阿米特的出现。在剧集《普莱姆巴尔》中，阿米特被描绘为来到古埃及的生物普里西坎普斯（Precampsus）。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "アムミト（Ammit）は古代エジプトの女神で、ライオンの前半分、カバの後半分、ワニの頭を持つ存在として描かれています。これは古代エジプト人が知っていた最も大きな「人間を食べる」動物たちの組み合わせです。アムミトは葬儀の儀式で重要な役割を果たし、死者の心臓を評価する「死者の審判」で重要な存在と見なされていました。アムミトは死者の心臓を飲み込み、心臓が不浄であると判断された場合、その心臓を食べてしまいます。",
+   "variants": "",
+   "culture": "アムミトはマーベル・シネマティック・ユニバース（MCU）ドラマ『ムーンナイト』（2022）でサバ・ムバラクによって演じられました。アニメシリーズ『ミラクルズ・アライヴ！』では主要な悪役スカラベがアムミトを偶然召喚し、アムミトは犬に似た小さなペットとして登場します。リック・リオダンの『ケイン年代記』シリーズにもアムミトが登場します。ドラマ『プライムバル』ではアムミトが古代エジプトに来たプリシキャンプスという生物として描かれています。"
+  }
+ }
+}

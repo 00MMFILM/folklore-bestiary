@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Hippomenes",
+ "sourceLang": "en",
+ "sourceChars": 7731,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Hippomenes",
+ "generatedAt": "2026-12-06T14:38:01.555Z",
+ "locales": {
+  "ko": {
+   "origin": "히포메네스는 보이오티아의 왕 메가레우스와 그의 아내 메로페의 아들이다.",
+   "legend": "그리스 신화에서 히포메네스는 아탈란타와의 경주에서 그녀를 이기고 결혼하게 된다. 아탈란타는 자신의 아버지의 뜻에도 불구하고 결혼하지 않겠다고 결심하고, 자신을 이기는 남자와만 결혼하겠다고 선언한다. 히포메네스는 아프로디테의 도움을 받아 아탈란타와의 경주에서 승리하고 그녀와 결혼하지만, 이후 신들을 모욕하여 두 사람은 사자로 변하게 된다.",
+   "variants": "히포메네스는 종종 다른 버전에서 아탈란타의 남편인 멜라니온과 동일시되지만, 그들은 서로 다른 인물로 여겨진다. 히포메네스의 이야기는 보이오티아와 아르카디아 두 가지 주요 전통에서 전해지며, 아탈란타의 부모가 다르게 설정된다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Hipomenes is the son of Megareus, the king of Boeotia, and his wife, Merope.",
+   "legend": "In Greek mythology, Hipomenes wins a race against Atalanta and marries her. Atalanta, having resolved not to marry against her father's wishes, declares that she will only marry the man who can defeat her. With the help of Aphrodite, Hipomenes wins the race against Atalanta and marries her, but later insults the gods, causing both to be transformed into lions.",
+   "variants": "Hipomenes is often identified with Melanion, who is Atalanta's husband in other versions, but they are considered different figures. The story of Hipomenes is transmitted in two main traditions from Boeotia and Arcadia, with differing accounts of Atalanta's parents.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "希波美涅斯是博伊奥提亚的国王梅加雷乌斯和他的妻子梅罗佩的儿子。",
+   "legend": "在希腊神话中，希波美涅斯在与阿塔兰塔的比赛中战胜了她并与她结婚。阿塔兰塔决心不结婚，尽管她的父亲希望她结婚，并宣称只会嫁给能战胜她的男人。希波美涅斯在阿佛洛狄忒的帮助下赢得了与阿塔兰塔的比赛，并与她结婚，但随后冒犯了众神，导致两人变成了狮子。",
+   "variants": "希波美涅斯在其他版本中常常与阿塔兰塔的丈夫梅拉尼翁同一，但他们被视为不同的人物。希波美涅斯的故事在博伊奥提亚和阿卡迪亚两个主要传统中流传，阿塔兰塔的父母设定不同。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "ヒポメネスはボイオティアの王メガレウスと彼の妻メロペの息子である。",
+   "legend": "ギリシャ神話において、ヒポメネスはアタランタとのレースで彼女を打ち負かし、結婚することになる。アタランタは父の意向にもかかわらず結婚しないと決心し、自分を打ち負かす男とだけ結婚すると宣言する。ヒポメネスはアフロディーテの助けを借りてアタランタとのレースに勝利し、彼女と結婚するが、その後神々を侮辱したため、二人はライオンに変えられてしまう。",
+   "variants": "ヒポメネスはしばしば他のバージョンでアタランタの夫であるメラニオンと同一視されるが、彼らは異なる人物と見なされている。ヒポメネスの物語はボイオティアとアルカディアの二つの主要な伝統で伝えられ、アタランタの親が異なる設定となっている。",
+   "culture": ""
+  }
+ }
+}

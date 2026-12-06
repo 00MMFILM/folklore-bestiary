@@ -3448,5 +3448,155 @@
     "status": "generated",
     "at": "2026-12-05T14:38:49.956Z",
     "retryAfter": "2026-12-06T14:38:49.956Z"
+  },
+  "sct-buarach-bhaoi": {
+    "status": "thin",
+    "at": "2026-12-06T14:37:19.394Z",
+    "retryAfter": "2026-12-13T14:37:19.394Z"
+  },
+  "gr-flamen-martialis": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:26.028Z",
+    "retryAfter": "2026-12-07T14:37:26.028Z"
+  },
+  "jp-yukar": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:26.560Z",
+    "retryAfter": "2026-12-07T14:37:26.560Z"
+  },
+  "jp-ainu-creation-myth": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:32.108Z",
+    "retryAfter": "2026-12-07T14:37:32.108Z"
+  },
+  "cn-cangdi": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:33.311Z",
+    "retryAfter": "2026-12-07T14:37:33.311Z"
+  },
+  "mx-itzpapalotl": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:38.239Z",
+    "retryAfter": "2026-12-07T14:37:38.239Z"
+  },
+  "jp-umibozu": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:39.319Z",
+    "retryAfter": "2026-12-07T14:37:39.319Z"
+  },
+  "cn-tiangou": {
+    "status": "rejected",
+    "at": "2026-12-06T14:37:39.775Z",
+    "retryAfter": "2026-12-13T14:37:39.775Z"
+  },
+  "gr-echeneis": {
+    "status": "thin",
+    "at": "2026-12-06T14:37:40.817Z",
+    "retryAfter": "2026-12-13T14:37:40.817Z"
+  },
+  "ro-muroni": {
+    "status": "thin",
+    "at": "2026-12-06T14:37:41.537Z",
+    "retryAfter": "2026-12-13T14:37:41.537Z"
+  },
+  "tr-uylak": {
+    "status": "thin",
+    "at": "2026-12-06T14:37:42.239Z",
+    "retryAfter": "2026-12-13T14:37:42.239Z"
+  },
+  "cn-nian": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:43.814Z",
+    "retryAfter": "2026-12-07T14:37:43.814Z"
+  },
+  "tr-tepeg-z": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:46.194Z",
+    "retryAfter": "2026-12-07T14:37:46.194Z"
+  },
+  "ru-fext": {
+    "status": "thin",
+    "at": "2026-12-06T14:37:46.901Z",
+    "retryAfter": "2026-12-13T14:37:46.901Z"
+  },
+  "gb-bisterne-dragon": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:48.365Z",
+    "retryAfter": "2026-12-07T14:37:48.365Z"
+  },
+  "ru-tale-of-mosoch": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:54.366Z",
+    "retryAfter": "2026-12-07T14:37:54.366Z"
+  },
+  "iq-maliya": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:56.321Z",
+    "retryAfter": "2026-12-07T14:37:56.321Z"
+  },
+  "eg-nebethetepet": {
+    "status": "thin",
+    "at": "2026-12-06T14:37:57.036Z",
+    "retryAfter": "2026-12-13T14:37:57.036Z"
+  },
+  "id-kuntilanak": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:57.038Z",
+    "retryAfter": "2026-12-07T14:37:57.038Z"
+  },
+  "br-agnen": {
+    "status": "thin",
+    "at": "2026-12-06T14:37:57.749Z",
+    "retryAfter": "2026-12-13T14:37:57.749Z"
+  },
+  "in-churel": {
+    "status": "generated",
+    "at": "2026-12-06T14:37:59.312Z",
+    "retryAfter": "2026-12-07T14:37:59.312Z"
+  },
+  "gr-python-mythology": {
+    "status": "rejected",
+    "at": "2026-12-06T14:38:00.508Z",
+    "retryAfter": "2026-12-13T14:38:00.508Z"
+  },
+  "gr-hippomenes": {
+    "status": "generated",
+    "at": "2026-12-06T14:38:01.555Z",
+    "retryAfter": "2026-12-07T14:38:01.555Z"
+  },
+  "jm-obia-folklore": {
+    "status": "thin",
+    "at": "2026-12-06T14:38:02.254Z",
+    "retryAfter": "2026-12-13T14:38:02.254Z"
+  },
+  "gb-boggart": {
+    "status": "generated",
+    "at": "2026-12-06T14:38:07.435Z",
+    "retryAfter": "2026-12-07T14:38:07.435Z"
+  },
+  "mx-la-llorona": {
+    "status": "generated",
+    "at": "2026-12-06T14:38:12.911Z",
+    "retryAfter": "2026-12-07T14:38:12.911Z"
+  },
+  "jp-kuchisake-onna": {
+    "status": "generated",
+    "at": "2026-12-06T14:38:13.371Z",
+    "retryAfter": "2026-12-07T14:38:13.371Z"
+  },
+  "us-mothman": {
+    "status": "generated",
+    "at": "2026-12-06T14:38:14.710Z",
+    "retryAfter": "2026-12-07T14:38:14.710Z"
+  },
+  "tr-karakoncolos": {
+    "status": "generated",
+    "at": "2026-12-06T14:38:15.747Z",
+    "retryAfter": "2026-12-07T14:38:15.747Z"
+  },
+  "eg-ammit": {
+    "status": "generated",
+    "at": "2026-12-06T14:38:22.326Z",
+    "retryAfter": "2026-12-07T14:38:22.326Z"
   }
 }

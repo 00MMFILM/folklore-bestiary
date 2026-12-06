@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Tale of Mosoch",
+ "sourceLang": "en",
+ "sourceChars": 16955,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Tale%20of%20Mosoch",
+ "generatedAt": "2026-12-06T14:37:54.366Z",
+ "locales": {
+  "ko": {
+   "origin": "모소흐의 전설은 17세기 러시아의 전설적인 이야기로, 노아의 손자이자 야펫의 아들인 모소흐에 관한 내용을 담고 있다. 이 이야기는 바벨탑 이후 모소흐가 모스크바 강 유역에 정착하여 '모스크바인'을 낳았다고 전해진다. 이 전설은 '슬로벤과 루스의 전설'과 유사한 개념을 가지고 있으며, 같은 시기에 만들어졌다.",
+   "legend": "전설에 따르면, 모소흐는 '야펫의 여섯 번째 아들, 노아의 손자'로 묘사되며, 그의 부족과 함께 바빌론을 떠나 모스크바 강에 도착하여 '모스크바인'을 낳았다. 이 '모스크바인'의 후손들은 트로이를 파괴하고, 베네치아를 세우며, 로마를 정복하여 고트족 이전에 로마의 지배자가 되었다고 전해진다. 전설은 '모스크바인'이 유럽 전역에 퍼져 있으며, 모두가 하나의 '모스크바인'이라고 주장한다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "The legend of Mosokh is a legendary tale from 17th century Russia, concerning Mosokh, the grandson of Noah and the son of Japheth. It is said that after the Tower of Babel, Mosokh settled in the Moscow River basin and gave birth to the 'Muscovite'. This legend shares a similar concept with the 'Legend of the Slavs and Rus' and was created around the same time.",
+   "legend": "According to the legend, Mosokh is described as 'the sixth son of Japheth, the grandson of Noah', who, along with his tribe, left Babylon and arrived at the Moscow River, giving birth to the 'Muscovite'. It is said that the descendants of this 'Muscovite' destroyed Troy, established Venice, and conquered Rome, becoming the rulers of Rome before the Goths. The legend claims that the 'Muscovite' spread throughout Europe, asserting that everyone is one 'Muscovite'.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "莫索赫的传说是17世纪俄罗斯的传奇故事，讲述了诺亚的孙子、雅费特的儿子莫索赫的内容。这个故事传说在巴别塔之后，莫索赫在莫斯科河流域定居，生下了“莫斯科人”。这个传说与“斯拉夫和罗斯的传说”有相似的概念，并在同一时期创作。",
+   "legend": "传说中，莫索赫被描绘为“雅费特的第六个儿子，诺亚的孙子”，他和他的部落离开巴比伦，抵达莫斯科河，生下了“莫斯科人”。这些“莫斯科人”的后裔摧毁了特洛伊，建立了威尼斯，并征服了罗马，成为哥特人之前罗马的统治者。传说称“莫斯科人”遍布整个欧洲，大家都声称自己是一个“莫斯科人”。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "モソフの伝説は17世紀ロシアの伝説的な物語で、ノアの孫でありヤペテの息子であるモソフに関する内容を含んでいる。この物語はバベルの塔の後、モソフがモスクワ川流域に定住し、「モスクワ人」を生んだと伝えられている。この伝説は「スラヴとルーシの伝説」と類似の概念を持ち、同じ時期に作られた。",
+   "legend": "伝説によれば、モソフは「ヤペテの第六の息子、ノアの孫」として描かれ、彼の部族と共にバビロンを離れモスクワ川に到達し、「モスクワ人」を生んだ。この「モスクワ人」の子孫はトロイを破壊し、ヴェネツィアを建設し、ローマを征服してゴート族以前にローマの支配者となったと伝えられている。伝説は「モスクワ人」がヨーロッパ全域に広がっており、皆が一つの「モスクワ人」であると主張している。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}
