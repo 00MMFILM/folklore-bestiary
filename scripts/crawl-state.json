@@ -1,11 +1,6 @@
 {
-  "lastCategoryIndex": 69,
+  "lastCategoryIndex": 72,
   "processedPageIds": [
-    31838053,
-    1881297,
-    283766,
-    909216,
-    3621507,
     1788262,
     6352,
     4186590,
@@ -8000,7 +7995,12 @@
     8326,
     217186,
     1030722,
-    88018
+    88018,
+    78922,
+    79071,
+    9823,
+    85326,
+    85405
   ],
   "discoveredCategories": [
     {
@@ -26474,10 +26474,18 @@
       "label": "Mythological musical instruments",
       "discoveredFrom": "Gjallarhorn",
       "discoveredAt": 746
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Children of Eris (mythology)",
+      "iso": "_MULTI",
+      "label": "Children of Eris (mythology)",
+      "discoveredFrom": "Ate (mythology)",
+      "discoveredAt": 747
     }
   ],
-  "totalAdded": 4603,
-  "runs": 747,
-  "lastRun": "2026-12-06T23:45:44.914Z",
-  "lastDiscoveredIndex": 996
+  "totalAdded": 4608,
+  "runs": 748,
+  "lastRun": "2026-12-07T05:21:07.325Z",
+  "lastDiscoveredIndex": 999
 }
