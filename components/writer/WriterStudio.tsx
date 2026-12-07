@@ -1,9 +1,36 @@
 "use client";
 
+import { track } from "@vercel/analytics";
+import bulgasariReview from "@/content/reviews/bulgasari-20261014.json";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { assertWorkspaceFileSize, MAX_WORKSPACE_MB, workspaceUtf8Bytes, blankProject, checkProject, FIELD_LABELS, importSourceWarnings, parseWorkspace, persistWriterWorkspace, prepareWorkspaceImport, projectMarkdown, projectSources, sourceIsReviewed, sourceRevision, SEQUENCE_NAMES, WORKSPACE_KEY, WriterStorageConflict, type ProjectField, type Sequence, type WriterProject, type WriterSource, type WriterSourceCatalog, type WriterVersion, type WriterWorkspace } from "@/lib/writer-project";
 import styles from "./WriterStudio.module.css";
+
+const bulgasariQuestion = "홍수에 빠진 마을을 구하려면 불가사리가 마을의 유일한 다리를 먹어야 한다. 주인공은 다리를 내줄까? 그 선택으로 누가 가장 큰 대가를 치를까?";
+const bulgasariSource: WriterSource = {
+  id: "bulgasari",
+  title: "불가사리",
+  subtitle: "쇠를 먹는 설화 속 존재",
+  region: "한국",
+  tradition: "민간 설화",
+  summary: "쇠를 먹는 불가사리 이야기가 여러 형태로 전해집니다.",
+  verifiedFacts: ["쇠를 먹는 존재로 전해집니다."],
+  creativeQuestions: [bulgasariQuestion],
+  references: bulgasariReview.sources.map((source) => ({
+    ...source,
+    organization: "한국학중앙연구원",
+    accessed: bulgasariReview.sourceCheckedAt,
+    note: "불가사리와 관련 설화를 다룬 기관 해설.",
+  })),
+  rightsNote: "현대 해설과 삽화를 인용하거나 재사용할 때는 이용 조건을 확인하세요.",
+  verificationNote: "홍수와 다리의 설정은 창작 질문입니다.",
+};
+
+function recordStarterEvent(event: "studio_first_scene_written" | "studio_first_scene_saved") {
+  if (new URLSearchParams(window.location.search).get("growth_qa") === "1") return;
+  try { track(event, { starter: "bulgasari" }); } catch { /* Writing and saving work without analytics. */ }
+}
 
 const prompts: Record<ProjectField, string> = {
   title: "아직 가제여도 괜찮습니다.", protagonist: "누가 가장 큰 대가를 치르게 되나요? 직업보다 결핍과 관계를 적어보세요.", desire: "이 사람이 지금 반드시 이루려는 구체적인 목표는?", opposition: "목표를 막는 사람, 제도, 존재, 내적 모순은?", taboo: "넘지 말아야 할 경계는 무엇이고, 왜 넘게 되나요?", irreversibleChoice: "사건에 떠밀리는 대신 주인공이 직접 저지르는 선택은?", stakes: "실패의 대가를 관계·신체·신념·공동체 중 구체적으로 적습니다.", ending: "첫 장면과 비교해 무엇이 달라지고, 무엇은 되돌릴 수 없나요?", sourceFacts: "예: 자료명과 항목, 직접 확인한 대목, 이본에서 달라지는 점. 직접 인용은 분량과 이용 조건도 기록합니다.", adaptation: "원전과 달라지는 시대·인물·규칙·결말을 적습니다. 이 항목은 창작 가설이며 전승 사실로 취급하지 않습니다.", intent: "왜 지금 이 설화를 이야기하나요? 어떤 사람의 어떤 질문에 닿고 싶은가요?", logline: "어떤 주인공이, 어떤 사건 이후, 무엇을 이루려 하지만, 무엇 때문에 어떤 대가를 치르게 되는가.", production: "예: 20분 단편 / 주요 인물 3명 / 실내 2곳 / 야간 촬영 1회 / 존재 표현은 소리와 그림자. 실제 예산은 별도 산출합니다.", rights: "원문·현대 번역·사진·삽화·각색 각각의 권리자, 이용 조건, 확인 URL/날짜, 허락 필요 여부를 기록합니다. 설화가 오래되었다고 현대 자료까지 자유 이용인 것은 아닙니다.", aiUsage: "사용하지 않았다면 ‘사용하지 않음’. 사용했다면 도구/모델, 날짜, 적용 부분, 사람이 수정·검토한 범위를 기록합니다. 지원사업별 AI 규정은 공고에서 확인합니다.",
@@ -22,7 +49,8 @@ function Field({ field, project, ready, update }: { field: ProjectField; project
   return <div className={styles.field}><label htmlFor={`field-${field}`}>{FIELD_LABELS[field]}</label><p id={`hint-${field}`}>{prompts[field]}</p>{field === "title" ? <input id={`field-${field}`} value={project[field]} onChange={(event) => update(field, event.target.value)} disabled={!ready} maxLength={200} aria-describedby={`hint-${field}`} /> : <textarea id={`field-${field}`} value={project[field]} onChange={(event) => update(field, event.target.value)} disabled={!ready} rows={field === "intent" || field === "rights" ? 5 : 3} maxLength={15000} aria-describedby={`hint-${field}`} />}</div>;
 }
 
-export default function WriterStudio({ catalog, children }: { catalog: WriterSourceCatalog; children?: ReactNode }) {
+export default function WriterStudio({ catalog: baseCatalog, children }: { catalog: WriterSourceCatalog; children?: ReactNode }) {
+  const catalog = { ...baseCatalog, sources: [...baseCatalog.sources, bulgasariSource] };
   const [project, setProject] = useState<WriterProject>(blankProject);
   const [versions, setVersions] = useState<WriterVersion[]>([]);
   const [ready, setReady] = useState(false);
@@ -32,6 +60,10 @@ export default function WriterStudio({ catalog, children }: { catalog: WriterSou
   const [notice, setNotice] = useState("");
   const [rawBackup, setRawBackup] = useState("");
   const [versionName, setVersionName] = useState("");
+  const [starter, setStarter] = useState(false);
+  const workspaceKey = useRef(WORKSPACE_KEY);
+  const sceneWritten = useRef(false);
+  const sceneSaved = useRef(false);
   const lastPersistedRaw = useRef<string | null>(null);
   const [pendingImport, setPendingImport] = useState<{ workspace: WriterWorkspace; filename: string; unknownSources: string[] } | null>(null);
   const [importError, setImportError] = useState("");
@@ -42,7 +74,18 @@ export default function WriterStudio({ catalog, children }: { catalog: WriterSou
   useEffect(() => {
     let raw: string | null = null;
     try {
-      raw = localStorage.getItem(WORKSPACE_KEY);
+      const useStarter = new URLSearchParams(window.location.search).get("starter") === "bulgasari";
+      setStarter(useStarter);
+      if (useStarter) {
+        workspaceKey.current = WORKSPACE_KEY + ".bulgasari";
+        setProject({
+          ...blankProject(),
+          sourceIds: [bulgasariSource.id],
+          sourceSnapshots: { [bulgasariSource.id]: bulgasariSource },
+          adaptation: bulgasariQuestion,
+        });
+      }
+      raw = localStorage.getItem(workspaceKey.current);
       lastPersistedRaw.current = raw;
       if (raw) { const restored = parseWorkspace(raw); setProject(restored.project); setVersions(restored.versions); setSavedAt(restored.project.updatedAt); }
       setStorageAllowed(true);
@@ -52,7 +95,7 @@ export default function WriterStudio({ catalog, children }: { catalog: WriterSou
     }
     setReady(true);
     const onStorage = (event: StorageEvent) => {
-      if (event.key === WORKSPACE_KEY || event.key === null) {
+      if (event.key === workspaceKey.current || event.key === null) {
         setStorageAllowed(false);
         setStorageError("다른 탭에서 저장 내용이 바뀌었습니다. 충돌을 막기 위해 이 탭의 자동 저장을 멈췄습니다. 현재 글을 JSON으로 내보낸 뒤 페이지를 다시 열어주세요.");
       }
@@ -63,7 +106,12 @@ export default function WriterStudio({ catalog, children }: { catalog: WriterSou
 
   useEffect(() => {
     if (!ready || !storageAllowed || !project.updatedAt) return;
-    try { lastPersistedRaw.current = persistWriterWorkspace(localStorage, lastPersistedRaw.current, { schemaVersion: 1, project, versions }); setSavedAt(project.updatedAt); }
+    try { lastPersistedRaw.current = persistWriterWorkspace(localStorage, lastPersistedRaw.current, { schemaVersion: 1, project, versions }, workspaceKey.current); setSavedAt(project.updatedAt);
+      if (sceneWritten.current && !sceneSaved.current && ["goal", "obstacle", "choice", "consequence"].some((key) => project.sequences[0][key as Exclude<keyof Sequence, "causalityReviewed">].trim())) {
+        sceneSaved.current = true;
+        recordStarterEvent("studio_first_scene_saved");
+      }
+     }
     catch (error) { setStorageAllowed(false); setStorageError(error instanceof WriterStorageConflict ? "다른 탭의 내용이 먼저 저장되었습니다. 덮어쓰지 않고 이 탭의 자동 저장을 멈췄습니다. 현재 글을 JSON으로 내보내 보관하세요." : "브라우저가 저장을 허용하지 않거나 저장 공간이 부족합니다. 현재 글은 화면에 남아 있습니다. 페이지를 닫기 전에 Markdown 또는 JSON으로 내보내세요."); }
   }, [ready, storageAllowed, project, versions]);
 
@@ -80,11 +128,15 @@ export default function WriterStudio({ catalog, children }: { catalog: WriterSou
     change((current) => ({ ...current, reviewedSourceIds: checked ? [...new Set([...current.reviewedSourceIds, source.id])] : current.reviewedSourceIds.filter((id) => id !== source.id), sourceSnapshots: checked ? { ...current.sourceSnapshots, [source.id]: structuredClone(source) } : current.sourceSnapshots, sourceRevisions: checked ? { ...current.sourceRevisions, [source.id]: sourceRevision(source) } : current.sourceRevisions }));
   }
   function sequenceChange(index: number, key: keyof Sequence, value: string | boolean) {
+    if (starter && index === 0 && typeof value === "string" && value.trim() && !sceneWritten.current) {
+      sceneWritten.current = true;
+      recordStarterEvent("studio_first_scene_written");
+    }
     change((current) => ({ ...current, sequences: current.sequences.map((sequence, i) => i === index ? { ...sequence, [key]: value, causalityReviewed: key === "causalityReviewed" ? Boolean(value) : false } : sequence) }));
   }
   function persistVersions(nextVersions: WriterVersion[], nextProject = project) {
     try {
-      lastPersistedRaw.current = persistWriterWorkspace(localStorage, lastPersistedRaw.current, { schemaVersion: 1, project: nextProject, versions: nextVersions });
+      lastPersistedRaw.current = persistWriterWorkspace(localStorage, lastPersistedRaw.current, { schemaVersion: 1, project: nextProject, versions: nextVersions }, workspaceKey.current);
       setVersions(nextVersions); setProject(nextProject); setSavedAt(nextProject.updatedAt); return true;
     } catch (error) { setStorageAllowed(false); setStorageError(error instanceof WriterStorageConflict ? "다른 탭의 내용이 먼저 저장되었습니다. 이 탭의 원고와 버전을 유지하고 저장을 멈췄습니다. 현재 글을 내보내 보관하세요." : "버전을 저장하지 못했습니다. 현재 글을 내보내 보관하세요. 기존 버전과 현재 글은 바꾸지 않았습니다."); return false; }
   }
@@ -140,6 +192,12 @@ export default function WriterStudio({ catalog, children }: { catalog: WriterSou
     <a className={styles.skip} href="#studio-main">작업실 본문으로 이동</a>
     <header className={styles.header}><Link href="/">MYTHORIA <span>설화 작업실</span></Link><nav aria-label="작업실 메뉴"><Link href="/ko/creatures/country/kr">한국 도감</Link><Link href="/ko/guides/korean-folklore">설화 가이드</Link></nav></header>
     <main id="studio-main" className={styles.main}>
+      {starter && <section className={styles.storageNote} aria-label="불가사리 창작 질문">
+        <strong>불가사리로 첫 장면 쓰기</strong>
+        <p>{bulgasariQuestion}</p>
+        <p>이 질문은 설화를 바탕으로 만든 창작 설정이에요. 불가사리 초안은 일반 작업실과 따로 저장돼요.</p>
+        <a href="#seq-0-goal">첫 장면 쓰기 ↓</a>
+      </section>}
       <section className={styles.hero}><div><p className={styles.eyebrow}>WRITER’S DESK / 첫 번째 작업실</p><h1>오래된 이야기에서,<br />지금의 선택을 쓰다.</h1><p className={styles.lede}>출처를 읽고, 주인공이 치를 대가를 정하고, 다섯 번의 선택으로 이야기를 움직입니다. 설화 조사에서 기획 문서까지 이어지는 작가의 노트입니다.</p></div><aside className={styles.heroNote}><span>이곳의 글은</span><strong>당신이 씁니다.</strong><p>빈칸을 채우는 AI 자동 생성 기능은 아직 없습니다. 전승 자료와 창작을 구분하며 직접 쓰고, 작성 상태를 점검하는 작업실입니다.</p></aside></section>
       <div className={styles.storageNote}><strong>이 브라우저에 자동 저장</strong><p>입력한 글은 이 작업실에서 서버로 전송하지 않습니다. 저장 내용은 암호화되지 않으며, 다른 기기와 동기화되지 않습니다. 브라우저 데이터 삭제·공용 기기 사용에 주의하고, 중요한 초안은 파일로 내보내 보관하세요. 저장 전 다른 탭의 변경을 확인하지만 동시 편집을 완전히 보장하지는 않으므로 한 탭에서 작업하세요.</p><span role="status">{!ready ? "저장 내용을 불러오는 중…" : storageAllowed ? savedAt ? `마지막 편집 저장: ${stamp(savedAt)}` : "첫 글을 쓰면 자동 저장됩니다." : "자동 저장 중지 — 파일 내보내기로 보관하세요."}</span></div>
       {storageError && <div className={styles.error} role="alert"><p>{storageError}</p>{rawBackup && <button type="button" onClick={() => downloadText(rawBackup, "설화작업실-기존저장-복구원본.txt", "text/plain;charset=utf-8")}>읽지 못한 기존 데이터 내보내기</button>}</div>}

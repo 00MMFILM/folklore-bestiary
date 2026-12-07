@@ -14,11 +14,11 @@ export function assertWorkspaceFileSize(bytes: number): void {
   if (!Number.isFinite(bytes) || bytes < 0 || bytes > MAX_WORKSPACE_BYTES) throw new Error(`작업실 JSON 보관 파일은 ${MAX_WORKSPACE_MB}MB 이하여야 합니다.`);
 }
 export class WriterStorageConflict extends Error { constructor() { super("다른 탭의 저장 내용이 먼저 변경되었습니다."); this.name = "WriterStorageConflict"; } }
-export function persistWriterWorkspace(storage: Pick<Storage, "getItem" | "setItem">, expectedRaw: string | null, workspace: WriterWorkspace): string {
-  const currentRaw = storage.getItem(WORKSPACE_KEY);
+export function persistWriterWorkspace(storage: Pick<Storage, "getItem" | "setItem">, expectedRaw: string | null, workspace: WriterWorkspace, key = WORKSPACE_KEY): string {
+  const currentRaw = storage.getItem(key);
   if (currentRaw !== expectedRaw) throw new WriterStorageConflict();
   const nextRaw = JSON.stringify(workspace);
-  if (currentRaw !== nextRaw) storage.setItem(WORKSPACE_KEY, nextRaw);
+  if (currentRaw !== nextRaw) storage.setItem(key, nextRaw);
   return nextRaw;
 }
 export const WORKSPACE_KEY = "mythoria.writer.workspace.v1";
