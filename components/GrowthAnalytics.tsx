@@ -34,3 +34,16 @@ export function GrowthLink({ href, page, campaign, children }: {
     {children}
   </Link>;
 }
+
+export function BulgasariStudioLink() {
+  const href = "/ko/studio?starter=bulgasari";
+  return <Link href={href}
+    onClick={() => {
+      try {
+        if (new URLSearchParams(window.location.search).get("growth_qa") === "1") return;
+        track("studio_open_click", { starter: "bulgasari" });
+      } catch { /* Navigation works even when analytics is blocked. */ }
+    }}>
+    이 설화로 장면 써보기 →
+  </Link>;
+}

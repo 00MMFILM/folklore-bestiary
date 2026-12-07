@@ -15,7 +15,7 @@ import { localizeTags, localizeDescription } from "@/lib/tag-i18n";
 import BulgasariSampleCard, { isBulgasari } from "@/components/BulgasariSampleCard";
 import GuidePromoCard, { KOREAN_GUIDE_CREATURE_IDS } from "@/components/GuidePromoCard";
 
-import { GrowthView } from "@/components/GrowthAnalytics";
+import { BulgasariStudioLink, GrowthView } from "@/components/GrowthAnalytics";
 import GrowthReadingLinks from "@/components/GrowthReadingLinks";
 import ArtlinkPromo from "@/components/ArtlinkPromo";
 import { isGrowthPage, GROWTH_CAMPAIGN_ID } from "@/lib/growth-campaign";
@@ -557,7 +557,7 @@ export default async function CreaturePage({
             <section style={{ marginBottom: "32px" }}>
               <h2 style={{ fontSize: "16px", color: colors.accent }}>불가사리로 첫 장면 쓰기</h2>
               <p>마을을 구하려면 불가사리에게 유일한 다리를 내줘야 한다면?</p>
-              <Link href="/ko/studio?starter=bulgasari">이 설화로 장면 써보기 →</Link>
+              <BulgasariStudioLink />
             </section>
           )}
 
