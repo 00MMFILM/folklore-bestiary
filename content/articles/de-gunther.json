@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Gunther",
+ "sourceLang": "en",
+ "sourceChars": 24439,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Gunther",
+ "generatedAt": "2026-12-07T17:25:51.760Z",
+ "locales": {
+  "ko": {
+   "origin": "Gunther는 5세기 초 부르군트 왕국의 역사적 왕인 Gundaharius 또는 Gundahar의 전설적인 이름이다. 그는 로마 갈리아로 넘어온 부르군트족을 통치한 왕으로, 그의 통치 시기는 그들이 라인 강을 넘어 로마 갈리아에 정착한 직후로 알려져 있다.",
+   "legend": "전설 속의 Gunther는 부르군트 왕국의 왕으로, 그의 이야기는 여러 독일 전설에서 중요한 역할을 한다. 그는 주로 시그프리드(Siegfried)와 브룬힐드(Brunhild)와의 관계에서 언급되며, 시그프리드의 죽음에 연루된 인물로 그려진다. 또한, 그는 아틸라(Attila)의 법정에서 죽음을 맞이하는 전설적인 인물로도 알려져 있다.",
+   "variants": "Gunther는 라틴어, 중세 고지 독일어, 고대 노르드어 및 고대 영어 텍스트에서 전설적인 캐릭터로 등장하며, 스칸디나비아의 다양한 그림에서도 묘사된다. 특히, 그는 독일의 '니벨룽겐리트(Nibelungenlied)', 중세 라틴어 '왈타리우스(Waltharius)', 고대 노르드어 '시가 에다(Poetic Edda)'와 '볼숑가 사가(Völsunga saga)'에서 중요한 역할을 한다.",
+   "culture": "Gunther는 리하르트 바그너(Richard Wagner)의 오페라 '링 사이클(Ring cycle)'에서도 중요한 역할을 하며, 이는 중세 전설에 기반을 두고 있다."
+  },
+  "en": {
+   "origin": "Gunther is the legendary name of the historical king Gundaharius or Gundahar of the Burgundian kingdom in the early 5th century. He was the king who ruled the Burgundians who crossed into Roman Gaul, and his reign is known to have occurred shortly after they settled in Roman Gaul across the Rhine River.",
+   "legend": "In legend, Gunther is the king of the Burgundian kingdom, and his story plays a significant role in various German legends. He is primarily mentioned in relation to Siegfried and Brunhild, depicted as a figure involved in Siegfried's death. Additionally, he is also known as a legendary figure who meets his demise in Attila's court.",
+   "variants": "Gunther appears as a legendary character in Latin, Middle High German, Old Norse, and Old English texts, and is depicted in various illustrations from Scandinavia. Notably, he plays a significant role in Germany's 'Nibelungenlied', the medieval Latin 'Waltharius', and the Old Norse 'Poetic Edda' and 'Völsunga saga'.",
+   "culture": "Gunther also plays an important role in Richard Wagner's opera 'Ring cycle', which is based on medieval legends."
+  },
+  "zh": {
+   "origin": "Gunther是5世纪初布尔根特王国的历史性国王Gundaharius或Gundahar的传说性名字。他是统治越过罗马高卢的布尔根特族的国王，他的统治时期被认为是在他们越过莱茵河定居罗马高卢之后不久。",
+   "legend": "传说中的Gunther是布尔根特王国的国王，他的故事在多个德国传说中扮演着重要角色。他主要在与西格弗里德(Siegfried)和布伦希尔德(Brunhild)的关系中被提及，并被描绘为与西格弗里德之死有关的人物。此外，他还被认为是阿提拉(Attila)法庭上遭遇死亡的传奇人物。",
+   "variants": "Gunther在拉丁语、中世纪高地德语、古诺尔斯语和古英语文本中作为传奇角色出现，并在斯堪的纳维亚的各种图画中被描绘。特别是，他在德国的《尼贝龙根之歌(Nibelungenlied)》、中世纪拉丁语的《瓦尔塔留斯(Waltharius)》、古诺尔斯语的《诗体埃达(Poetic Edda)》和《沃尔松加传奇(Völsunga saga)》中扮演着重要角色。",
+   "culture": "Gunther在理查德·瓦格纳(Richard Wagner)的歌剧《指环（Ring cycle）》中也扮演着重要角色，这部作品基于中世纪传说。"
+  },
+  "ja": {
+   "origin": "Guntherは5世紀初頭のブルグント王国の歴史的な王であるGundahariusまたはGundaharの伝説的な名前です。彼はローマ・ガリアに渡ったブルグント族を統治した王であり、彼の統治時期は彼らがライン川を越えてローマ・ガリアに定住した直後であると知られています。",
+   "legend": "伝説の中のGuntherはブルグント王国の王であり、彼の物語は多くのドイツの伝説で重要な役割を果たします。彼は主にジークフリート(Siegfried)とブリュンヒルデ(Brunhild)との関係で言及され、ジークフリートの死に関与した人物として描かれています。また、彼はアッティラ(Attila)の法廷で死を迎える伝説的な人物としても知られています。",
+   "variants": "Guntherはラテン語、中世高地ドイツ語、古代ノルド語および古代英語のテキストで伝説的なキャラクターとして登場し、スカンジナビアのさまざまな絵画でも描かれています。特に、彼はドイツの『ニーベルンゲンの歌(Nibelungenlied)』、中世ラテン語の『ワルタリウス(Waltharius)』、古代ノルド語の『詩的エッダ(Poetic Edda)』および『ヴォルスンガ・サガ(Völsunga saga)』で重要な役割を果たします。",
+   "culture": "Guntherはリヒャルト・ワーグナー(Richard Wagner)のオペラ『リング・サイクル(Ring cycle)』でも重要な役割を果たしており、これは中世の伝説に基づいています。"
+  }
+ }
+}

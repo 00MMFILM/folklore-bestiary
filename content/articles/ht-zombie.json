@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Zombie",
+ "sourceLang": "en",
+ "sourceChars": 49456,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Zombie",
+ "generatedAt": "2026-12-07T17:26:28.032Z",
+ "locales": {
+  "ko": {
+   "origin": "좀비라는 용어는 아이티 민속에서 유래되었으며, 마법에 의해 시체가 재생되는 존재를 의미한다. 영어 단어 'zombie'는 18세기 처음 기록되었으며, 그 기원은 반투어에서 비롯된 것으로 추정된다. 초기 서양 문화에 좀비 개념을 소개한 책 중 하나는 W. B. Seabrook의 'The Magic Island'(1929)로, 아이티의 설탕 농장에서 강제로 일하는 좀비에 대한 초자연적 이야기를 포함하고 있다.",
+   "legend": "좀비는 아이티의 농촌 민속에서 널리 전해지는 존재로, 마법사인 보코르에 의해 신체가 재생된 죽은 사람으로 묘사된다. 보코르는 좀비를 개인의 노예로 만들며, 좀비는 자신의 의지가 없다. 아이티 전통에는 '좀비 아스트랄'이라는 비물질적인 형태의 좀비도 존재하며, 이는 인간의 영혼의 일부로 여겨진다. 보코르는 좀비 아스트랄을 포획하여 자신의 영적 힘을 강화할 수 있다.",
+   "variants": "",
+   "culture": "현대 대중문화에서 좀비는 공포 장르의 작품에서 자주 등장하며, 특히 20세기 후반부터 좀비의 개념이 변화하였다. 조지 A. 로메로의 영화 'Night of the Living Dead'(1968)는 현대 좀비의 이미지를 형성하는 데 큰 영향을 미쳤으며, 이후 좀비 아포칼립스라는 개념이 대중문화에서 확립되었다. 2000년대에는 좀비가 인간의 친구나 사랑의 대상으로 묘사되는 경향이 나타났으며, 이는 사회적 소수자의 대변으로 해석되기도 한다."
+  },
+  "en": {
+   "origin": "The term 'zombie' originates from Haitian folklore, referring to a being that is reanimated by magic. The English word 'zombie' was first recorded in the 18th century, and its origins are believed to stem from the Bantu languages. One of the books that introduced the concept of zombies to early Western culture is W. B. Seabrook's 'The Magic Island' (1929), which includes supernatural stories about zombies forced to work on sugar plantations in Haiti.",
+   "legend": "Zombies are widely transmitted beings in Haitian rural folklore, described as the dead who have been reanimated by a sorcerer known as a bokor. The bokor makes the zombie a personal slave, and the zombie has no will of its own. In Haitian tradition, there also exists a non-material form of zombie known as 'zombie astral,' which is considered a part of the human soul. The bokor can capture the zombie astral to enhance their spiritual power.",
+   "variants": "",
+   "culture": "In modern popular culture, zombies frequently appear in horror genre works, particularly since the late 20th century when the concept of zombies began to evolve. George A. Romero's film 'Night of the Living Dead' (1968) had a significant impact on shaping the modern image of zombies, and subsequently, the concept of a zombie apocalypse was established in popular culture. In the 2000s, there has been a trend of depicting zombies as friends or objects of affection for humans, which is sometimes interpreted as a representation of social minorities."
+  },
+  "zh": {
+   "origin": "僵尸这个词源于海地民俗，指的是通过魔法复活的尸体。英语单词'zombie'在18世纪首次被记录，其起源被认为来自班图语。介绍僵尸概念的早期西方文化书籍之一是W. B. Seabrook的《魔法岛》（1929），其中包含了关于在海地糖厂被强迫劳动的僵尸的超自然故事。",
+   "legend": "僵尸在海地的农村民俗中广泛流传，被描述为由巫师博科尔（Bokor）复活的死者。博科尔将僵尸变为个人的奴隶，僵尸没有自己的意志。海地传统中还有一种被称为'僵尸阿斯特拉尔'（zombie astral）的非物质形态的僵尸，被认为是人类灵魂的一部分。博科尔可以捕获僵尸阿斯特拉尔，以增强自己的灵力。",
+   "variants": "",
+   "culture": "在现代大众文化中，僵尸常常出现在恐怖类型的作品中，尤其是从20世纪后半期开始，僵尸的概念发生了变化。乔治·A·罗梅罗（George A. Romero）的电影《活死人之夜》（1968）对现代僵尸形象的形成产生了重大影响，之后僵尸末日的概念在大众文化中确立。2000年代，僵尸被描绘为人类的朋友或爱情对象的趋势出现，这也被解读为对社会少数群体的代言。"
+  },
+  "ja": {
+   "origin": "ゾンビという用語はハイチの民俗に由来し、魔法によって死体が再生される存在を意味する。英語の単語 'zombie' は18世紀に初めて記録され、その起源はバントゥー語に由来すると考えられている。初期の西洋文化にゾンビの概念を紹介した書籍の一つはW. B. Seabrookの 'The Magic Island' (1929) で、ハイチの砂糖農場で強制的に働かされるゾンビに関する超自然的な物語を含んでいる。",
+   "legend": "ゾンビはハイチの農村民俗で広く伝えられる存在で、魔法使いのボコールによって身体が再生された死者として描かれる。ボコールはゾンビを個人の奴隷にし、ゾンビは自分の意志を持たない。ハイチの伝統には 'ゾンビアストラル' という非物質的な形のゾンビも存在し、これは人間の魂の一部と見なされる。ボコールはゾンビアストラルを捕獲して自らの霊的な力を強化することができる。",
+   "variants": "",
+   "culture": "現代ポップカルチャーにおいてゾンビはホラージャンルの作品に頻繁に登場し、特に20世紀後半からゾンビの概念が変化した。ジョージ・A・ロメロの映画 'Night of the Living Dead' (1968) は現代ゾンビのイメージを形成する上で大きな影響を与え、その後ゾンビアポカリプスという概念がポップカルチャーで確立された。2000年代にはゾンビが人間の友人や愛の対象として描かれる傾向が現れ、これは社会的少数者の代弁として解釈されることもある。"
+  }
+ }
+}

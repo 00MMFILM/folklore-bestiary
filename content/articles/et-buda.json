@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Buda",
+ "sourceLang": "en",
+ "sourceChars": 6281,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Buda",
+ "generatedAt": "2026-12-07T17:26:03.075Z",
+ "locales": {
+  "ko": {
+   "origin": "부다(Buda)는 헝가리의 수도 부다페스트(Budapest)에서 다뉴브 강의 서쪽에 위치한 지역으로, 역사적으로는 1247년부터 1249년 사이에 벨라 4세에 의해 건설된 왕실 성곽 도시를 의미했다. 이 도시는 1361년부터 1873년까지 헝가리 왕국의 수도로 기능하였다. 1873년, 부다는 페스트(Pest)와 오부다(Óbuda)와 행정적으로 통합되어 현대의 부다페스트가 형성되었다.",
+   "legend": "부다라는 이름은 중세 연대기에서 기록된 전설에 따르면, 헝가리의 전설적인 통치자 아틸라(Attila)의 형 블레다(Bleda)에서 유래되었다고 한다. 아틸라는 자신의 형 블레다를 살해하고 그의 시체를 다뉴브 강에 던졌으며, 이 사건으로 인해 부다라는 이름이 붙여졌다고 전해진다. 또한, 부다라는 이름은 아퀴쿰(Aquincum)에서 유래되었다는 대안적인 어원도 있다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Buda is a region located on the west side of the Danube River in Budapest, the capital of Hungary. Historically, it referred to a royal fortress city built by Bela IV between 1247 and 1249. This city served as the capital of the Kingdom of Hungary from 1361 to 1873. In 1873, Buda was administratively merged with Pest and Óbuda, forming modern Budapest.",
+   "legend": "According to a legend recorded in medieval chronicles, the name Buda is said to originate from Bleda, the brother of Hungary's legendary ruler Attila. Attila allegedly killed his brother Bleda and threw his body into the Danube River, which is said to have led to the naming of Buda. Additionally, there is an alternative etymology suggesting that the name Buda is derived from Aquincum.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "布达(Buda)是匈牙利首都布达佩斯(Budapest)位于多瑙河西岸的地区，历史上指的是1247年至1249年间由贝拉四世(Béla IV)建造的皇家城堡城市。该城市自1361年至1873年间作为匈牙利王国的首都。1873年，布达与佩斯(Pest)和奥布达(Óbuda)在行政上合并，形成了现代的布达佩斯。",
+   "legend": "根据中世纪年鉴中记录的传说，布达这个名字源于匈牙利传奇统治者阿提拉(Attila)的兄弟布雷达(Bleda)。阿提拉杀死了他的兄弟布雷达，并将他的尸体扔进多瑙河，因此得名布达。此外，还有一种说法认为，布达这个名字源于阿奎昆(Aquincum)。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "ブダ(Buda)はハンガリーの首都ブダペスト(Budapest)のダニューブ川の西側に位置する地域で、歴史的には1247年から1249年の間にベーラ4世(Béla IV)によって建設された王室の城塞都市を意味していた。この都市は1361年から1873年までハンガリー王国の首都として機能していた。1873年、ブダはペスト(Pest)とオーブダ(Óbuda)と行政的に統合され、現代のブダペストが形成された。",
+   "legend": "ブダという名前は中世の年代記に記録された伝説によれば、ハンガリーの伝説的な統治者アッティラ(Attila)の兄ブレダ(Bleda)に由来するとされている。アッティラは自らの兄ブレダを殺害し、その遺体をダニューブ川に投げ込んだことから、この事件によってブダという名前が付けられたと伝えられている。また、ブダという名前はアクインクム(Aquincum)に由来するという別の語源も存在する。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

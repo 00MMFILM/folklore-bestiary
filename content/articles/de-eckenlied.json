@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Eckenlied",
+ "sourceLang": "en",
+ "sourceChars": 19273,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Eckenlied",
+ "generatedAt": "2026-12-07T17:26:00.014Z",
+ "locales": {
+  "ko": {
+   "origin": "Eckenlied는 13세기 중세 고독일어로 쓰인 익명의 시로, 전설적인 영웅 디트리히 폰 베른에 관한 이야기이다. 이 시는 역사적 오스트로고트 왕 테오도리크 대왕과 관련된 독일의 영웅 전설에서 유래하였다. Eckenlied는 궁정 로맨스와 더 유사한 판타지 디트리히 시 중 하나로, 영웅 서사시보다는 궁정적 요소가 강조된다.",
+   "legend": "Eckenlied는 디트리히가 거인 Ecke와 싸우는 이야기를 담고 있다. Ecke는 세 명의 여왕에 의해 디트리히를 데려오라는 명령을 받고, 결국 디트리히는 Ecke를 죽여야 한다. 이후 디트리히는 Ecke의 가족, 특히 배신적이고 복수심에 불타는 형 Fasold와 싸워야 한다. 이 시는 다양한 결말을 가진 세 가지 서로 관련된 버전으로 존재하며, 'Dietrich und Fasold'라는 단편적인 텍스트는 Eckenlied의 또 다른 버전을 나타낼 수 있지만, 미터와 내용의 차이로 인해 확실하지 않다.",
+   "variants": "Eckenlied는 여러 개의 원고와 인쇄본으로 전해지며, 1230년경에 시작되었다. 이 시는 아마도 그 이전에 티롤에서 작곡되었을 가능성이 있다. 주요 세 가지 버전은 E2(1300년경, 불완전), E7(1472년), e1(1491년 인쇄)이다. E1의 가장 오래된 증거는 Codex Buranus에서 발견된 단일 연으로, 시가 훨씬 짧은 버전으로 존재했음을 보여준다.",
+   "culture": "Eckenlied는 중세와 초기 현대 시대에 걸쳐 디트리히에 대한 가장 인기 있는 서사 중 하나였다. 15세기와 16세기에는 'Ecke ist an den Berner geraten'이라는 표현이 생겨났으며, 이는 누군가가 자신의 상대를 만났다는 의미로 사용되었다."
+  },
+  "en": {
+   "origin": "Eckenlied is an anonymous poem written in Middle High German in the 13th century, telling the story of the legendary hero Dietrich von Bern. This poem originates from the German heroic legends associated with the historical Ostrogoth king Theoderic the Great. Eckenlied is one of the fantasy Dietrich poems more similar to courtly romance, emphasizing courtly elements rather than heroic epic.",
+   "legend": "Eckenlied contains the story of Dietrich fighting the giant Ecke. Ecke is commanded by three queens to bring Dietrich, and ultimately Dietrich must kill Ecke. Afterward, Dietrich has to fight Ecke's family, particularly his treacherous and vengeful brother Fasold. This poem exists in three interrelated versions with various endings, and the fragmentary text 'Dietrich und Fasold' may represent another version of Eckenlied, but it is uncertain due to differences in meter and content.",
+   "variants": "Eckenlied has been transmitted through several manuscripts and printed editions, beginning around 1230. It is likely that this poem was composed in Tyrol before that. The three main versions are E2 (circa 1300, incomplete), E7 (1472), and e1 (printed in 1491). The oldest evidence of E1 is a single stanza found in Codex Buranus, indicating that the poem existed in a much shorter version.",
+   "culture": "Eckenlied was one of the most popular narratives about Dietrich throughout the Middle Ages and early modern period. In the 15th and 16th centuries, the expression 'Ecke ist an den Berner geraten' emerged, which was used to mean that someone has met their match."
+  },
+  "zh": {
+   "origin": "Eckenlied是用13世纪中世纪高德语写成的匿名诗，讲述了传奇英雄迪特里希·冯·贝恩（Dietrich von Bern）的故事。这首诗源于与历史上的东哥特王西奥多里克大帝（Theoderich der Große）相关的德国英雄传说。Eckenlied是与宫廷浪漫更为相似的幻想迪特里希诗之一，强调了宫廷元素而非英雄史诗。",
+   "legend": "Eckenlied讲述了迪特里希与巨人Ecke战斗的故事。Ecke接到三位女王的命令，要将迪特里希带来，最终迪特里希必须杀死Ecke。之后，迪特里希还要与Ecke的家人，特别是背叛且心怀复仇的兄弟Fasold作斗争。这首诗以三种相互关联的版本存在，具有不同的结局，而名为'Dietrich und Fasold'的短文本可能代表Eckenlied的另一个版本，但由于韵律和内容的差异，尚不确定。",
+   "variants": "Eckenlied以多种手稿和印刷本流传，始于约1230年。这首诗可能在此之前就已在提洛尔（Tirol）创作。主要的三个版本是E2（约1300年，不完整）、E7（1472年）和e1（1491年印刷）。E1的最早证据是在Codex Buranus中发现的单行诗，显示出这首诗曾以更短的版本存在。",
+   "culture": "Eckenlied是中世纪和早期现代时期关于迪特里希最受欢迎的叙事之一。在15世纪和16世纪，出现了'Ecke ist an den Berner geraten'这一表达，意指某人遇到了自己的对手。"
+  },
+  "ja": {
+   "origin": "Eckenliedは13世紀中世高ドイツ語で書かれた匿名の詩で、伝説的な英雄ディートリヒ・フォン・ベルンに関する物語です。この詩は歴史的オストロゴート王テオドリック大王に関連するドイツの英雄伝説に由来しています。Eckenliedは宮廷ロマンスにより似たファンタジー・ディートリヒ詩の一つで、英雄叙事詩よりも宮廷的要素が強調されています。",
+   "legend": "Eckenliedはディートリヒが巨人エッケと戦う物語を含んでいます。エッケは三人の女王によってディートリヒを連れてくるよう命じられ、最終的にディートリヒはエッケを殺さなければなりません。その後、ディートリヒはエッケの家族、特に裏切り者で復讐心に燃える兄ファソルドと戦わなければなりません。この詩はさまざまな結末を持つ三つの関連するバージョンとして存在し、「Dietrich und Fasold」という断片的なテキストはEckenliedの別のバージョンを示す可能性がありますが、メーターと内容の違いにより確実ではありません。",
+   "variants": "Eckenliedは複数の原稿と印刷本で伝えられ、1230年頃に始まりました。この詩はおそらくそれ以前にチロルで作曲された可能性があります。主要な三つのバージョンはE2（1300年頃、不完全）、E7（1472年）、e1（1491年印刷）です。E1の最も古い証拠はCodex Buranusで発見された単一の連で、詩がはるかに短いバージョンで存在していたことを示しています。",
+   "culture": "Eckenliedは中世と初期近代時代にわたってディートリヒに関する最も人気のある叙事の一つでした。15世紀と16世紀には「Ecke ist an den Berner geraten」という表現が生まれ、これは誰かが自分の相手に出会ったという意味で使われました。"
+  }
+ }
+}
