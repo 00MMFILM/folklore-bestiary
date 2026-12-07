@@ -1,17 +1,6 @@
 {
-  "lastCategoryIndex": 72,
+  "lastCategoryIndex": 75,
   "processedPageIds": [
-    1788262,
-    6352,
-    4186590,
-    3593840,
-    3607880,
-    4188794,
-    2577418,
-    1117398,
-    3269684,
-    2478864,
-    3846722,
     2923204,
     3792913,
     487508,
@@ -8000,7 +7989,18 @@
     79071,
     9823,
     85326,
-    85405
+    85405,
+    7046100,
+    427618,
+    299098,
+    1778915,
+    5874638,
+    12652556,
+    5938321,
+    34038662,
+    55184531,
+    29691224,
+    25665675
   ],
   "discoveredCategories": [
     {
@@ -26482,10 +26482,18 @@
       "label": "Children of Eris (mythology)",
       "discoveredFrom": "Ate (mythology)",
       "discoveredAt": 747
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Mythological paintings",
+      "iso": "_MULTI",
+      "label": "Mythological paintings",
+      "discoveredFrom": "Lady Lilith",
+      "discoveredAt": 748
     }
   ],
-  "totalAdded": 4608,
-  "runs": 748,
-  "lastRun": "2026-12-07T05:21:07.325Z",
-  "lastDiscoveredIndex": 999
+  "totalAdded": 4611,
+  "runs": 749,
+  "lastRun": "2026-12-07T17:56:41.141Z",
+  "lastDiscoveredIndex": 1002
 }

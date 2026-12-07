@@ -149,7 +149,7 @@
    "n": "사흉"
   }
  ],
- "de-erlkonig": [
+ "de-erlk-nig": [
   {
    "id": "de-erlking",
    "n": "Erlking"
@@ -157,8 +157,48 @@
  ],
  "de-erlking": [
   {
+   "id": "de-erlk-nig",
+   "n": "Erlkönig"
+  },
+  {
    "id": "de-erlkonig",
    "n": "마왕(에를쾨니히)"
+  }
+ ],
+ "de-erlkonig": [
+  {
+   "id": "de-erlking",
+   "n": "Erlking"
+  }
+ ],
+ "de-gudrun": [
+  {
+   "id": "de-brunhild",
+   "n": "Brunhild"
+  },
+  {
+   "id": "de-gunther",
+   "n": "Gunther"
+  }
+ ],
+ "de-brunhild": [
+  {
+   "id": "de-gudrun",
+   "n": "Gudrun"
+  },
+  {
+   "id": "de-gunther",
+   "n": "Gunther"
+  }
+ ],
+ "de-gunther": [
+  {
+   "id": "de-brunhild",
+   "n": "Brunhild"
+  },
+  {
+   "id": "de-gudrun",
+   "n": "Gudrun"
   }
  ],
  "de-the-brave-little-tailor": [
@@ -1891,6 +1931,12 @@
    "n": "Staff God"
   }
  ],
+ "ro-balaur": [
+  {
+   "id": "ro-fat-frumos",
+   "n": "Făt-Frumos"
+  }
+ ],
  "ro-fat-frumos": [
   {
    "id": "ro-balaur",
@@ -1903,12 +1949,6 @@
   {
    "id": "ro-zmeu",
    "n": "즈메우"
-  }
- ],
- "ro-balaur": [
-  {
-   "id": "ro-fat-frumos",
-   "n": "Făt-Frumos"
   }
  ],
  "ro-zmeu": [
@@ -1933,6 +1973,18 @@
   {
    "id": "ru-alyosha-popovich",
    "n": "Alyosha Popovich"
+  }
+ ],
+ "th-phi-krahang": [
+  {
+   "id": "th-krahang",
+   "n": "끄라항"
+  }
+ ],
+ "th-krahang": [
+  {
+   "id": "th-phi-krahang",
+   "n": "Phi Krahang"
   }
  ],
  "us-flying-africans": [
