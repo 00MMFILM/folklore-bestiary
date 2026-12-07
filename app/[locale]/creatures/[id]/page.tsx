@@ -553,6 +553,14 @@ export default async function CreaturePage({
             </section>
           )}
 
+          {locale === "ko" && id === "kr-bulgasari" && (
+            <section style={{ marginBottom: "32px" }}>
+              <h2 style={{ fontSize: "16px", color: colors.accent }}>불가사리로 첫 장면 쓰기</h2>
+              <p>마을을 구하려면 불가사리에게 유일한 다리를 내줘야 한다면?</p>
+              <Link href="/ko/studio?starter=bulgasari">이 설화로 장면 써보기 →</Link>
+            </section>
+          )}
+
           {/* Story Hooks */}
           {storyHooks && storyHooks.length > 0 && (
             <section style={{ marginBottom: "32px" }}>
