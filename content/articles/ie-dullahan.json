@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Dullahan",
+ "sourceLang": "en",
+ "sourceChars": 7870,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Dullahan",
+ "generatedAt": "2026-12-08T17:01:01.339Z",
+ "locales": {
+  "ko": {
+   "origin": "Dullahan 또는 Dulachan(아일랜드어: Dubhlachan)은 아일랜드 민속에서 전설적인 생물의 일종으로, '호박귀신'을 의미하며 문자적으로 '어두운, 우울한 사람'을 나타낸다. 이 용어는 에드워드 오레일리의 사전에서 유래되었으며, dorr/durr '분노' 또는 durrach '악의적' 또는 '사나운'에서 어원적으로 유래된 것으로 보인다. Dullahan이라는 이름은 1802년 찰스 밸런시가 그의 언어학 텍스트에서 처음 기록하였다.",
+   "legend": "Dullahan은 일반적으로 검은 말을 타고 있는 머리 없는 기수 또는 마부로 묘사되며, 자신의 머리를 손에 들고 있거나 팔 아래에 끼고 있는 모습으로 그려진다. 그의 잘린 머리는 끔찍한 외모를 가지고 있으며, 크로커의 이야기 '머리 없는 기수'에서는 '그런 머리는 어떤 인간도 본 적이 없다'고 묘사된다. Dullahan은 '무소음의 마차'를 운전하는 것으로 알려져 있으며, 이 마차는 죽음을 예고하는 존재로 여겨진다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Dullahan or Dulachan (Irish: Dubhlachan) is a type of legendary creature in Irish folklore, meaning 'headless horseman' and literally representing 'dark, gloomy person.' This term is derived from Edward O'Reilly's dictionary and appears to be etymologically derived from dorr/durr 'anger' or durrach 'malicious' or 'ferocious.' The name Dullahan was first recorded in 1802 by Charles Vallancy in his linguistic text.",
+   "legend": "Dullahan is generally depicted as a headless rider or coachman on a black horse, often illustrated holding his head in one hand or tucked under his arm. His severed head has a horrific appearance, and in the story of Croker 'The Headless Horseman,' it is described that 'no human has ever seen such a head.' Dullahan is known for driving a 'silent carriage,' which is considered an omen of death.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "Dullahan 或 Dulachan（爱尔兰语：Dubhlachan）是爱尔兰民俗中一种传说中的生物，意为“南瓜鬼”，字面上表示“黑暗、忧郁的人”。这个术语源于爱德华·奥赖利的词典，可能源自 dorr/durr “愤怒” 或 durrach “恶意的” 或 “凶猛的”。Dullahan 这个名字首次记录于 1802 年查尔斯·巴伦西（Charles Vallancy）的语言学文本中。",
+   "legend": "Dullahan 通常被描绘为骑着黑马的无头骑手或马夫，手中或夹在腋下拿着自己的头。他的断头有着可怕的外貌，在克罗克（Crocker）的故事《无头骑手》中被描述为“这样的头没有任何人见过”。Dullahan 被认为驾驶着“无声的马车”，这辆马车被视为预示死亡的存在。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "ダラハン（DullahanまたはDulachan、アイルランド語: Dubhlachan）は、アイルランドの民俗における伝説的な生物の一種で、「かぼちゃの幽霊」を意味し、文字通り「暗い、憂鬱な人」を表す。 この用語はエドワード・オレイリーの辞書に由来し、dorr/durr「怒り」またはdurrach「悪意のある」または「凶暴な」から語源的に派生したと考えられる。Dullahanという名前は1802年にチャールズ・バランシーが彼の言語学テキストで初めて記録した。",
+   "legend": "ダラハンは一般的に黒い馬に乗った頭のない騎手または御者として描かれ、自分の頭を手に持っているか、腕の下に挟んでいる姿で描かれる。彼の切り取られた頭は恐ろしい外見を持ち、クロッカーの物語「頭のない騎手」では「そのような頭はどんな人間も見たことがない」と描写されている。ダラハンは「無音の馬車」を運転すると知られており、この馬車は死を予告する存在と見なされている。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

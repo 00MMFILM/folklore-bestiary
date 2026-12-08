@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Pazuzu",
+ "sourceLang": "en",
+ "sourceChars": 11308,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Pazuzu",
+ "generatedAt": "2026-12-08T17:01:45.672Z",
+ "locales": {
+  "ko": {
+   "origin": "고대 메소포타미아 종교에서 Pazuzu는 기원전 1천년의 바빌로니아와 아시리아 문화에서 유래한 악마적 신이다. 그는 '비정상적으로 부풀어 오른 눈을 가진 개 같은 얼굴, 비늘로 덮인 몸, 뱀 머리의 성기, 새의 발톱, 그리고 일반적으로 날개'를 가진 모습으로 묘사된다. 그는 신 한비의 아들로 여겨졌다.",
+   "legend": "Pazuzu는 일반적으로 악으로 간주되지만, 때때로 전염병을 동반하는 바람으로부터 보호하는 유익한 존재로 여겨지기도 했다. 그는 경쟁자인 악마 여성 라마슈트를 지하 세계로 쫓아낼 수 있는 능력이 있다고 믿어졌다. 그의 이미지를 새긴 부적은 가정에 배치되어 유아를 라마슈트로부터 보호하고, 임산부는 그녀로부터 보호받기 위해 그의 머리가 새겨진 부적을 착용했다. Pazuzu는 파괴적이고 위험한 바람의 의인화로 여겨지며, 다른 악마들로부터 집을 보호하는 역할을 한다.",
+   "variants": "",
+   "culture": "Pazuzu는 1971년 소설 '엑소시스트'와 1973년 영화 각색으로 인해 서양 대중문화에서 가장 유명하다. 이 두 작품에서 Pazuzu는 어린 소녀 레이건 맥닐을 사로잡는 악령으로 등장한다."
+  },
+  "en": {
+   "origin": "Pazuzu is a demonic deity originating from the Babylonian and Assyrian cultures of the 1st millennium BC in ancient Mesopotamian religion. He is depicted as having 'a dog-like face with abnormally swollen eyes, a scaly body, a snake-headed phallus, bird claws, and generally wings.' He was considered the son of the god Hanbi.",
+   "legend": "Pazuzu is generally regarded as evil, but he was sometimes seen as a beneficial entity that protects against the winds associated with plagues. He was believed to have the ability to drive his rival, the female demon Lamashu, into the underworld. Amulets engraved with his image were placed in homes to protect infants from Lamashu, and pregnant women wore amulets with his head engraved on them for protection from her. Pazuzu is considered the personification of destructive and dangerous winds, serving to protect homes from other demons.",
+   "variants": "",
+   "culture": "Pazuzu is most famous in Western popular culture due to the 1971 novel 'The Exorcist' and its 1973 film adaptation. In these two works, Pazuzu appears as the evil spirit that possesses the young girl Reagan MacNeil."
+  },
+  "zh": {
+   "origin": "古代美索不达米亚宗教中的Pazuzu是起源于公元前1千年的巴比伦和亚述文化的恶魔神。他被描述为“有着异常膨胀的眼睛的狗脸、覆盖着鳞片的身体、蛇头的生殖器、鸟的爪子，以及通常有翅膀”的形象。他被认为是神汉比（Hanbi）的儿子。",
+   "legend": "Pazuzu通常被视为邪恶，但有时也被认为是保护人们免受伴随瘟疫的风的有益存在。他被相信有能力将竞争对手恶魔女性拉马舒特（Lamashtu）驱逐到地下世界。他的形象刻在护身符上，放置在家庭中以保护婴儿免受拉马舒特的侵害，孕妇则佩戴刻有他头部的护身符以获得保护。Pazuzu被视为破坏性和危险风的具象化，承担着保护家庭免受其他恶魔侵害的角色。",
+   "variants": "",
+   "culture": "Pazuzu因1971年小说《驱魔人》和1973年电影改编而在西方大众文化中最为著名。在这两部作品中，Pazuzu作为恶灵出现，附身于小女孩雷根·麦克尼尔（Regan MacNeil）。"
+  },
+  "ja": {
+   "origin": "古代メソポタミアの宗教において、Pazuzu（パズズ）は紀元前1千年のバビロニアとアッシリア文化に由来する悪魔的な神である。彼は「異常に膨れ上がった目を持つ犬のような顔、鱗に覆われた体、蛇の頭を持つ性器、鳥の爪、そして一般的に翼を持つ」という姿で描かれる。彼は神ハンビ（Hanbi）の息子と見なされていた。",
+   "legend": "Pazuzu（パズズ）は一般的に悪と見なされるが、時には疫病を伴う風から守る有益な存在と見なされることもあった。彼は競争相手である悪魔女性ラマシュト（Ramaštu）を地下世界に追い出す能力があると信じられていた。彼のイメージを刻んだお守りは家庭に置かれ、幼児をラマシュトから守り、妊婦は彼女から守られるために彼の頭が刻まれたお守りを身につけていた。Pazuzu（パズズ）は破壊的で危険な風の擬人化と見なされ、他の悪魔から家を守る役割を果たす。",
+   "variants": "",
+   "culture": "Pazuzu（パズズ）は1971年の小説『エクソシスト』と1973年の映画の適応によって西洋の大衆文化で最も有名である。これら二つの作品でPazuzu（パズズ）は幼い少女レイガン・マクニール（Reagan McNeil）を捕らえる悪霊として登場する。"
+  }
+ }
+}

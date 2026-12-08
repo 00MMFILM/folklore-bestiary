@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Werewolf",
+ "sourceLang": "en",
+ "sourceChars": 47099,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Werewolf",
+ "generatedAt": "2026-12-08T17:01:30.273Z",
+ "locales": {
+  "ko": {
+   "origin": "전설에 따르면, 늑대인간은 고대 영어에서 유래된 'werwulf'에서 파생된 개념으로, 인간이 늑대 또는 늑대-인간 혼합체로 변신할 수 있는 존재를 의미한다. 이러한 변신은 자발적일 수도 있고, 저주나 다른 고통으로 인해 비자발적일 수도 있다. 늑대인간에 대한 믿음은 중세 유럽의 기독교적 해석과 관련이 있으며, 초기 근대 시기에는 식민지 확장을 통해 서반구로 전파되었다.",
+   "legend": "늑대인간은 전통적으로 인간이 늑대의 형태로 변신하는 존재로 묘사된다. 이러한 변신은 종종 보름달에 의해 촉발되며, 다른 늑대인간의 물림이나 긁힘에 의해 전염된다고 전해진다. 늑대인간에 대한 믿음은 중세와 초기 근대 시기에 마녀에 대한 믿음과 함께 발전하였으며, 스위스의 발레주와 보주에서 시작된 늑대인간 재판이 15세기 초에 발생하였다.",
+   "variants": "",
+   "culture": "늑대인간은 현대 대중문화에서도 중요한 주제로 자리 잡고 있으며, 특히 공포 및 판타지 장르의 영화와 문학에서 자주 등장한다. 20세기 공포 문학의 요소는 현대 대중문화의 공포 및 판타지 장르에 통합되었다."
+  },
+  "en": {
+   "origin": "According to legend, the concept of werewolves is derived from the Old English 'werwulf', which refers to beings that can transform from human to wolf or a wolf-human hybrid. This transformation can be voluntary or involuntary due to a curse or other afflictions. Beliefs in werewolves are associated with Christian interpretations in medieval Europe and were spread to the Western Hemisphere through colonial expansion during the early modern period.",
+   "legend": "Werewolves are traditionally depicted as beings that transform into the form of a wolf. This transformation is often triggered by the full moon and is said to be contagious through bites or scratches from other werewolves. Beliefs in werewolves developed alongside beliefs in witches during the medieval and early modern periods, with werewolf trials occurring in the early 15th century starting in the Valais and Vaud regions of Switzerland.",
+   "variants": "",
+   "culture": "Werewolves have also become an important theme in modern popular culture, frequently appearing in horror and fantasy genre films and literature. Elements of 20th-century horror literature have been integrated into the horror and fantasy genres of contemporary popular culture."
+  },
+  "zh": {
+   "origin": "传说中，狼人这个概念源自古英语中的 'werwulf'，指的是能够变身为狼或狼-人混合体的存在。这种变身可以是自发的，也可以由于诅咒或其他痛苦而非自愿。关于狼人的信仰与中世纪欧洲的基督教解释有关，并在早期现代时期通过殖民扩张传播到西半球。",
+   "legend": "狼人传统上被描绘为能够变身为狼形态的存在。这种变身通常由满月触发，并据说可以通过其他狼人的咬伤或抓伤传播。关于狼人的信仰与中世纪和早期现代时期对女巫的信仰一起发展，15世纪初在瑞士的瓦莱州和博州开始了狼人审判。",
+   "variants": "",
+   "culture": "狼人也是现代大众文化中的一个重要主题，尤其在恐怖和奇幻类型的电影和文学中经常出现。20世纪恐怖文学的元素被整合进现代大众文化的恐怖和奇幻类型中。"
+  },
+  "ja": {
+   "origin": "伝説によれば、狼人間は古英語の「werwulf」に由来する概念であり、人間が狼または狼-人間の混合体に変身できる存在を意味します。このような変身は自発的である場合もあれば、呪いや他の苦痛によって非自発的である場合もあります。狼人間に対する信仰は中世ヨーロッパのキリスト教的解釈に関連しており、初期近代には植民地拡張を通じて西半球に広まりました。",
+   "legend": "狼人間は伝統的に人間が狼の形に変身する存在として描かれています。このような変身はしばしば満月によって引き起こされ、他の狼人間の咬傷や引っかきによって感染すると伝えられています。狼人間に対する信仰は中世と初期近代における魔女に対する信仰とともに発展し、スイスのヴァレー州とボー州で始まった狼人間裁判が15世紀初頭に発生しました。",
+   "variants": "",
+   "culture": "狼人間は現代の大衆文化でも重要なテーマとなっており、特にホラーやファンタジージャンルの映画や文学に頻繁に登場します。20世紀のホラー文学の要素は現代の大衆文化のホラーやファンタジージャンルに統合されました。"
+  }
+ }
+}

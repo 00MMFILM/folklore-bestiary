@@ -3748,5 +3748,155 @@
     "status": "generated",
     "at": "2026-12-07T17:27:22.773Z",
     "retryAfter": "2026-12-08T17:27:22.773Z"
+  },
+  "uz-dev": {
+    "status": "rejected",
+    "at": "2026-12-08T17:00:49.030Z",
+    "retryAfter": "2026-12-15T17:00:49.030Z"
+  },
+  "bg-karakondzhul": {
+    "status": "no_source",
+    "at": "2026-12-08T17:00:49.832Z",
+    "retryAfter": "2026-12-15T17:00:49.832Z"
+  },
+  "fi-louhi": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:01.125Z",
+    "retryAfter": "2026-12-09T17:01:01.125Z"
+  },
+  "ie-dullahan": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:01.339Z",
+    "retryAfter": "2026-12-09T17:01:01.339Z"
+  },
+  "cr-la-segua": {
+    "status": "no_source",
+    "at": "2026-12-08T17:01:02.030Z",
+    "retryAfter": "2026-12-15T17:01:02.030Z"
+  },
+  "gr-lamia": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:02.801Z",
+    "retryAfter": "2026-12-09T17:01:02.801Z"
+  },
+  "pa-chivato": {
+    "status": "no_source",
+    "at": "2026-12-08T17:01:02.815Z",
+    "retryAfter": "2026-12-15T17:01:02.815Z"
+  },
+  "kg-jez-tyrmak": {
+    "status": "no_source",
+    "at": "2026-12-08T17:01:03.618Z",
+    "retryAfter": "2026-12-15T17:01:03.618Z"
+  },
+  "jm-ol-higue": {
+    "status": "no_source",
+    "at": "2026-12-08T17:01:05.268Z",
+    "retryAfter": "2026-12-15T17:01:05.268Z"
+  },
+  "si-povodni-mo": {
+    "status": "no_source",
+    "at": "2026-12-08T17:01:06.073Z",
+    "retryAfter": "2026-12-15T17:01:06.073Z"
+  },
+  "mt-il-bellieg-a": {
+    "status": "rejected",
+    "at": "2026-12-08T17:01:07.614Z",
+    "retryAfter": "2026-12-15T17:01:07.614Z"
+  },
+  "tn-omm-el-khanafiss": {
+    "status": "no_source",
+    "at": "2026-12-08T17:01:08.551Z",
+    "retryAfter": "2026-12-15T17:01:08.551Z"
+  },
+  "af-al": {
+    "status": "rejected",
+    "at": "2026-12-08T17:01:08.711Z",
+    "retryAfter": "2026-12-15T17:01:08.711Z"
+  },
+  "cm-nyongo": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:08.826Z",
+    "retryAfter": "2026-12-09T17:01:08.826Z"
+  },
+  "om-umm-al-duwais": {
+    "status": "no_source",
+    "at": "2026-12-08T17:01:11.000Z",
+    "retryAfter": "2026-12-15T17:01:11.000Z"
+  },
+  "ve-sayona": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:29.957Z",
+    "retryAfter": "2026-12-09T17:01:29.957Z"
+  },
+  "wls-gwyllion": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:30.249Z",
+    "retryAfter": "2026-12-09T17:01:30.249Z"
+  },
+  "fr-loup-garou": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:30.273Z",
+    "retryAfter": "2026-12-09T17:01:30.273Z"
+  },
+  "mz-chipfalamfula": {
+    "status": "no_source",
+    "at": "2026-12-08T17:01:31.660Z",
+    "retryAfter": "2026-12-15T17:01:31.660Z"
+  },
+  "kh-bray": {
+    "status": "rejected",
+    "at": "2026-12-08T17:01:34.497Z",
+    "retryAfter": "2026-12-15T17:01:34.497Z"
+  },
+  "la-phi-pop": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:42.432Z",
+    "retryAfter": "2026-12-09T17:01:42.432Z"
+  },
+  "sb-adaro": {
+    "status": "thin",
+    "at": "2026-12-08T17:01:43.363Z",
+    "retryAfter": "2026-12-15T17:01:43.363Z"
+  },
+  "iq-pazuzu": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:45.672Z",
+    "retryAfter": "2026-12-09T17:01:45.672Z"
+  },
+  "tt-la-diablesse": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:49.914Z",
+    "retryAfter": "2026-12-09T17:01:49.914Z"
+  },
+  "pe-amaru": {
+    "status": "thin",
+    "at": "2026-12-08T17:01:50.825Z",
+    "retryAfter": "2026-12-15T17:01:50.825Z"
+  },
+  "cl-caleuche": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:56.972Z",
+    "retryAfter": "2026-12-09T17:01:56.972Z"
+  },
+  "fi-liekki": {
+    "status": "no_source",
+    "at": "2026-12-08T17:01:57.871Z",
+    "retryAfter": "2026-12-15T17:01:57.871Z"
+  },
+  "cl-trauco": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:58.451Z",
+    "retryAfter": "2026-12-09T17:01:58.451Z"
+  },
+  "mx-cihuateteo": {
+    "status": "generated",
+    "at": "2026-12-08T17:01:58.913Z",
+    "retryAfter": "2026-12-09T17:01:58.913Z"
+  },
+  "rs-drekavac": {
+    "status": "generated",
+    "at": "2026-12-08T17:02:03.611Z",
+    "retryAfter": "2026-12-09T17:02:03.611Z"
   }
 }
