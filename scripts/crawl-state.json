@@ -1,20 +1,6 @@
 {
-  "lastCategoryIndex": 75,
+  "lastCategoryIndex": 78,
   "processedPageIds": [
-    2923204,
-    3792913,
-    487508,
-    2833925,
-    2992763,
-    143466,
-    282566,
-    285785,
-    488166,
-    7036255,
-    50654478,
-    8468850,
-    23194446,
-    5226277,
     291324,
     1880839,
     2651847,
@@ -8000,7 +7986,21 @@
     34038662,
     55184531,
     29691224,
-    25665675
+    25665675,
+    77578190,
+    674229,
+    82165667,
+    4854,
+    3563149,
+    263489,
+    2284788,
+    52175897,
+    525567,
+    29411462,
+    1647831,
+    37095497,
+    47210,
+    88039
   ],
   "discoveredCategories": [
     {
@@ -26490,10 +26490,18 @@
       "label": "Mythological paintings",
       "discoveredFrom": "Lady Lilith",
       "discoveredAt": 748
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Folklore of Virginia",
+      "iso": "_MULTI",
+      "label": "Folklore of Virginia",
+      "discoveredFrom": "Bunny Man",
+      "discoveredAt": 749
     }
   ],
-  "totalAdded": 4611,
-  "runs": 749,
-  "lastRun": "2026-12-07T17:56:41.141Z",
-  "lastDiscoveredIndex": 1002
+  "totalAdded": 4616,
+  "runs": 750,
+  "lastRun": "2026-12-08T05:57:31.719Z",
+  "lastDiscoveredIndex": 1005
 }
