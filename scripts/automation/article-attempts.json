@@ -3898,5 +3898,155 @@
     "status": "generated",
     "at": "2026-12-08T17:02:03.611Z",
     "retryAfter": "2026-12-09T17:02:03.611Z"
+  },
+  "mx-chirakan-ixmucane": {
+    "status": "thin",
+    "at": "2026-12-09T19:15:35.062Z",
+    "retryAfter": "2026-12-16T19:15:35.062Z"
+  },
+  "mx-tonacacihuatl": {
+    "status": "generated",
+    "at": "2026-12-09T19:15:47.344Z",
+    "retryAfter": "2026-12-10T19:15:47.344Z"
+  },
+  "mx-chac-chel": {
+    "status": "generated",
+    "at": "2026-12-09T19:15:49.805Z",
+    "retryAfter": "2026-12-10T19:15:49.805Z"
+  },
+  "tr-gun-ana": {
+    "status": "generated",
+    "at": "2026-12-09T19:15:50.033Z",
+    "retryAfter": "2026-12-10T19:15:50.033Z"
+  },
+  "cn-youchao": {
+    "status": "generated",
+    "at": "2026-12-09T19:15:59.843Z",
+    "retryAfter": "2026-12-10T19:15:59.843Z"
+  },
+  "se-ttebacka-spirit": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:00.714Z",
+    "retryAfter": "2026-12-16T19:16:00.714Z"
+  },
+  "cn-zhong-kui": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:04.022Z",
+    "retryAfter": "2026-12-10T19:16:04.022Z"
+  },
+  "fo-ni-agr-sur": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:04.735Z",
+    "retryAfter": "2026-12-16T19:16:04.735Z"
+  },
+  "cn-zhulong-mythology": {
+    "status": "thin",
+    "at": "2026-12-09T19:16:05.491Z",
+    "retryAfter": "2026-12-16T19:16:05.491Z"
+  },
+  "dk-ildv-tte": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:06.193Z",
+    "retryAfter": "2026-12-16T19:16:06.193Z"
+  },
+  "jp-hanako-san": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:06.909Z",
+    "retryAfter": "2026-12-10T19:16:06.909Z"
+  },
+  "kr-myodusa": {
+    "status": "thin",
+    "at": "2026-12-09T19:16:06.920Z",
+    "retryAfter": "2026-12-16T19:16:06.920Z"
+  },
+  "kr-gurendgi": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:07.625Z",
+    "retryAfter": "2026-12-16T19:16:07.625Z"
+  },
+  "kr-yaggwanggwi": {
+    "status": "thin",
+    "at": "2026-12-09T19:16:08.345Z",
+    "retryAfter": "2026-12-16T19:16:08.345Z"
+  },
+  "kr-noguwhwaho": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:09.049Z",
+    "retryAfter": "2026-12-16T19:16:09.049Z"
+  },
+  "kr-sugwoe": {
+    "status": "thin",
+    "at": "2026-12-09T19:16:10.483Z",
+    "retryAfter": "2026-12-16T19:16:10.483Z"
+  },
+  "kr-seonggwi": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:11.201Z",
+    "retryAfter": "2026-12-16T19:16:11.201Z"
+  },
+  "dk-valravn": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:14.447Z",
+    "retryAfter": "2026-12-10T19:16:14.447Z"
+  },
+  "se-n-cken": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:15.884Z",
+    "retryAfter": "2026-12-10T19:16:15.884Z"
+  },
+  "kr-samdaebong": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:16.593Z",
+    "retryAfter": "2026-12-16T19:16:16.593Z"
+  },
+  "kr-mongdalgwi": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:17.316Z",
+    "retryAfter": "2026-12-16T19:16:17.316Z"
+  },
+  "kr-geogugwi": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:18.027Z",
+    "retryAfter": "2026-12-16T19:16:18.027Z"
+  },
+  "is-nykur": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:21.266Z",
+    "retryAfter": "2026-12-10T19:16:21.266Z"
+  },
+  "kr-suryugyeon": {
+    "status": "no_source",
+    "at": "2026-12-09T19:16:21.993Z",
+    "retryAfter": "2026-12-16T19:16:21.993Z"
+  },
+  "cn-emperor-ku": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:34.596Z",
+    "retryAfter": "2026-12-10T19:16:34.596Z"
+  },
+  "is-lagarflj-tsormur": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:37.536Z",
+    "retryAfter": "2026-12-10T19:16:37.536Z"
+  },
+  "fi-hiisi": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:42.827Z",
+    "retryAfter": "2026-12-10T19:16:42.827Z"
+  },
+  "no-troll": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:44.623Z",
+    "retryAfter": "2026-12-10T19:16:44.623Z"
+  },
+  "no-huldra": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:53.380Z",
+    "retryAfter": "2026-12-10T19:16:53.380Z"
+  },
+  "no-lindworm": {
+    "status": "generated",
+    "at": "2026-12-09T19:16:58.993Z",
+    "retryAfter": "2026-12-10T19:16:58.993Z"
   }
 }
