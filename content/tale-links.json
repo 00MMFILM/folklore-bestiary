@@ -1663,6 +1663,18 @@
    "n": "칼비스"
   }
  ],
+ "mx-chac-chel": [
+  {
+   "id": "mx-chaac",
+   "n": "Chaac"
+  }
+ ],
+ "mx-chaac": [
+  {
+   "id": "mx-chac-chel",
+   "n": "Chac Chel"
+  }
+ ],
  "mx-huixtocihuatl": [
   {
    "id": "mx-chalchiuhtlicue",
@@ -1995,6 +2007,18 @@
   {
    "id": "th-phi-krahang",
    "n": "Phi Krahang"
+  }
+ ],
+ "tr-gun-ana": [
+  {
+   "id": "tr-ay-ata",
+   "n": "Ay Ata"
+  }
+ ],
+ "tr-ay-ata": [
+  {
+   "id": "tr-gun-ana",
+   "n": "Gun Ana"
   }
  ],
  "us-flying-africans": [

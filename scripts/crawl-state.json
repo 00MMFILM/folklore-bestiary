@@ -1,24 +1,6 @@
 {
-  "lastCategoryIndex": 84,
+  "lastCategoryIndex": 87,
   "processedPageIds": [
-    78158,
-    26448165,
-    71915268,
-    28858450,
-    58581269,
-    44464881,
-    44464882,
-    78535,
-    46441574,
-    895970,
-    27319637,
-    30628123,
-    2925145,
-    77362492,
-    15047082,
-    46506127,
-    29215780,
-    87669,
     2428753,
     2429521,
     88057,
@@ -8000,7 +7982,25 @@
     90182,
     67438150,
     48451626,
-    92245
+    92245,
+    27551093,
+    40572945,
+    37104611,
+    37157997,
+    37439317,
+    37364625,
+    37180194,
+    1588551,
+    6672740,
+    3867767,
+    425996,
+    253616,
+    1226956,
+    94736,
+    94703,
+    66717151,
+    95207,
+    30862945
   ],
   "discoveredCategories": [
     {
@@ -26498,10 +26498,26 @@
       "label": "Folklore of Virginia",
       "discoveredFrom": "Bunny Man",
       "discoveredAt": 749
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Korean shamans",
+      "iso": "KR",
+      "label": "Korean shamans",
+      "discoveredFrom": "Jung Ho-keun",
+      "discoveredAt": 752
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Toilet goddesses",
+      "iso": "_MULTI",
+      "label": "Toilet goddesses",
+      "discoveredFrom": "Cheuksin",
+      "discoveredAt": 752
     }
   ],
-  "totalAdded": 4626,
-  "runs": 752,
-  "lastRun": "2026-12-09T03:04:20.370Z",
-  "lastDiscoveredIndex": 1011
+  "totalAdded": 4631,
+  "runs": 753,
+  "lastRun": "2026-12-09T19:44:25.183Z",
+  "lastDiscoveredIndex": 1014
 }
