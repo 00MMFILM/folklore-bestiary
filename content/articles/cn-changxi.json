@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Changxi",
+ "sourceLang": "en",
+ "sourceChars": 2300,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Changxi",
+ "generatedAt": "2026-12-10T21:12:26.332Z",
+ "locales": {
+  "ko": {
+   "origin": "Changxi(常羲)의 가장 초기 언급은 신화적 텍스트인 '산해경'(Shan-hai Ching)에서 발견된다. 이 텍스트에는 '황제 준이 Changxi와 결혼하여 열두 개의 달을 낳았다'는 한 줄이 기록되어 있다.",
+   "legend": "동쪽 하늘의 신 디 준은 두 아내를 두었으며, 그 중 Changxi는 그의 첫 번째 아내인 시허(Xihe)의 서쪽 상대자로 여겨졌다. 시허가 태양을 낳은 반면, Changxi는 매일 하늘을 가로지르는 열두 개의 독특한 달의 딸들을 낳았다. 그녀는 자녀들을 물이 고인 곳에서 목욕시켰다. Changxi는 '중요한 초기 여신'으로 묘사되며, 신들 사이에서의 중요성은 점차 감소하여 결국 '부차적인 위치로 강등'되었다.",
+   "variants": "",
+   "culture": "Changxi와 그녀의 열두 개의 달은 중국의 음양을 나타내며, 시허와 그녀의 열 개의 태양은 각각 중국의 태양력과 달력을 대표한다. Changxi는 종종 같은 달의 여신인 창어(Chang'e)와 혼동되는데, 이는 두 이름의 발음이 유사하고 같은 어족에 속하기 때문이다. 그러나 Chang'e와 Changxi가 동일한 달의 여신에서 유래했을 가능성도 있다."
+  },
+  "en": {
+   "origin": "The earliest mention of Changxi (常羲) is found in the mythological text 'Shan-hai Ching' (山海經). This text records a line stating, 'The Yellow Emperor Jun married Changxi and gave birth to twelve moons.'",
+   "legend": "The god of the eastern sky, Di Jun, had two wives, among whom Changxi was considered the western counterpart of his first wife, Xihe (西河). While Xihe gave birth to the sun, Changxi bore twelve unique daughters who crossed the sky daily as moons. She bathed her children in places where water gathered. Changxi is described as an 'important early goddess,' but her significance among the gods gradually diminished, leading to her eventual 'demotion to a secondary position.'",
+   "variants": "",
+   "culture": "Changxi and her twelve moons represent the yin and yang of China, while Xihe and her ten suns represent the Chinese solar calendar and lunar calendar, respectively. Changxi is often confused with the moon goddess Chang'e (嫦娥), as the pronunciations of the two names are similar and belong to the same linguistic family. However, it is also possible that Chang'e and Changxi originated from the same moon goddess."
+  },
+  "zh": {
+   "origin": "Changxi(常羲)的最早提及出现在神话文本《山海经》(Shan-hai Ching)中。该文本中记录了一句‘黄帝俊与Changxi结婚，生下了十二个月亮’。",
+   "legend": "东方天空的神帝俊有两位妻子，其中Changxi被视为他的第一任妻子西河(Xihe)的西方对应者。西河生下了太阳，而Changxi则生下了每天横跨天空的十二个独特的月亮女儿。她在水洼中给孩子们洗澡。Changxi被描述为‘重要的早期女神’，但在神灵之间的重要性逐渐减弱，最终被‘降级为次要地位’。",
+   "variants": "",
+   "culture": "Changxi和她的十二个月亮代表了中国的阴阳，而西河和她的十个太阳则分别代表了中国的太阳历和月历。Changxi常常与同样是月亮女神的嫦娥(Chang'e)混淆，因为这两个名字的发音相似且属于同一语族。然而，Chang'e和Changxi可能源于同一位月亮女神。"
+  },
+  "ja": {
+   "origin": "Changxi(常羲)の最初の言及は神話的なテキスト『山海経』（Shan-hai Ching）で見つかります。このテキストには『黄帝の準がChangxiと結婚し、12の月を産んだ』という一文が記録されています。",
+   "legend": "東の空の神ディ・ジュンは二人の妻を持っており、その中でChangxiは彼の最初の妻であるシホ（Xihe）の西の相手と見なされていました。シホが太陽を産んだのに対し、Changxiは毎日空を横切る12の独特な月の娘たちを産みました。彼女は子供たちを水が溜まった場所で入浴させました。Changxiは『重要な初期の女神』として描かれ、神々の間での重要性は次第に減少し、最終的には『副次的な地位に格下げ』されました。",
+   "variants": "",
+   "culture": "Changxiと彼女の12の月は中国の陰陽を表し、シホと彼女の10の太陽はそれぞれ中国の太陽暦とカレンダーを代表します。Changxiはしばしば同じ月の女神であるチャンエ（Chang'e）と混同されますが、これは二つの名前の発音が似ており、同じ語族に属しているためです。しかし、Chang'eとChangxiが同一の月の女神から派生した可能性もあります。"
+  }
+ }
+}

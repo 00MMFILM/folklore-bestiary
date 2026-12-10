@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Lightning bird",
+ "sourceLang": "en",
+ "sourceChars": 4226,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Lightning%20bird",
+ "generatedAt": "2026-12-10T21:12:02.544Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "번개새(impundulu 또는 thekwane)는 줄루족의 전설 속 존재로, 사람 크기의 흑백 새 형태를 취하며, 날개와 발톱으로 천둥과 번개를 소환한다고 전해진다. 이 생물은 뱀파이어 같은 특성을 지닌 존재로, 마법과 관련이 있으며, 종종 마녀나 주술사의 하인으로서 마녀의 적을 공격한다. 번개새는 피에 대한 끝없는 욕망을 가지고 있으며, 때때로 아름다운 젊은 남성의 형태로 변신하여 여성을 유혹하기도 한다.",
+   "variants": "",
+   "culture": "번개새는 말론 제임스의 다크 스타 3부작에서 주요 적대자로 등장하며, '검은 표범, 붉은 늑대'와 '달의 마녀, 거미 왕' 두 권의 책에 등장한다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "The Lightning Bird (impundulu or thekwane) is a legendary creature of the Zulu people, taking the form of a black and white bird the size of a person, said to summon thunder and lightning with its wings and claws. This creature possesses vampire-like traits, is associated with magic, and often serves as a servant to witches or shamans, attacking the enemies of the witch. The Lightning Bird has an insatiable thirst for blood and sometimes transforms into the form of a beautiful young man to seduce women.",
+   "variants": "",
+   "culture": "The Lightning Bird appears as a major antagonist in Marlon James's Dark Star trilogy and is featured in the books 'Black Leopard, Red Wolf' and 'Moon Witch, Spider King.'"
+  },
+  "zh": {
+   "origin": "",
+   "legend": "闪电鸟（impundulu 或 thekwane）是祖鲁族的传说中的存在，呈现出人类大小的黑白鸟形，传说它通过翅膀和爪子召唤雷电。这种生物具有吸血鬼般的特性，与魔法有关，常常作为女巫或巫师的仆人攻击女巫的敌人。闪电鸟对血液有着无尽的渴望，有时会变身为美丽的年轻男性来诱惑女性。",
+   "variants": "",
+   "culture": "闪电鸟在马龙·詹姆斯的《黑暗星》三部曲中作为主要对手出现，并出现在《黑豹，红狼》和《月亮女巫，蜘蛛王》两本书中。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "雷鳥（impundulu または thekwane）は、ズールー族の伝説に登場する存在で、人間の大きさの白黒の鳥の形を取り、翼と爪で雷と稲妻を呼び寄せると伝えられています。この生物は吸血鬼のような特性を持つ存在で、魔法に関連しており、しばしば魔女や呪術師の使いとして魔女の敵を攻撃します。雷鳥は血に対する終わりなき欲望を持ち、時には美しい若い男性の姿に変身して女性を誘惑することもあります。",
+   "variants": "",
+   "culture": "雷鳥はマーロン・ジェームズのダーク・スター三部作において主要な敵対者として登場し、『黒豹、赤い狼』と『月の魔女、クモの王』の二冊の本に登場します。"
+  }
+ }
+}

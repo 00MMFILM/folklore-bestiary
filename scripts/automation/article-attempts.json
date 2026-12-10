@@ -4048,5 +4048,155 @@
     "status": "generated",
     "at": "2026-12-09T19:16:58.993Z",
     "retryAfter": "2026-12-10T19:16:58.993Z"
+  },
+  "au-birrangulu": {
+    "status": "thin",
+    "at": "2026-12-10T21:11:42.949Z",
+    "retryAfter": "2026-12-17T21:11:42.949Z"
+  },
+  "au-dilga": {
+    "status": "thin",
+    "at": "2026-12-10T21:11:43.633Z",
+    "retryAfter": "2026-12-17T21:11:43.633Z"
+  },
+  "au-gnowee": {
+    "status": "thin",
+    "at": "2026-12-10T21:11:44.344Z",
+    "retryAfter": "2026-12-17T21:11:44.344Z"
+  },
+  "no-raedieahkka": {
+    "status": "thin",
+    "at": "2026-12-10T21:11:45.060Z",
+    "retryAfter": "2026-12-17T21:11:45.060Z"
+  },
+  "de-alp": {
+    "status": "thin",
+    "at": "2026-12-10T21:11:46.475Z",
+    "retryAfter": "2026-12-17T21:11:46.475Z"
+  },
+  "kr-chwisengi": {
+    "status": "no_source",
+    "at": "2026-12-10T21:11:47.878Z",
+    "retryAfter": "2026-12-17T21:11:47.878Z"
+  },
+  "pa-tepesa": {
+    "status": "no_source",
+    "at": "2026-12-10T21:11:49.280Z",
+    "retryAfter": "2026-12-17T21:11:49.280Z"
+  },
+  "se-vittror": {
+    "status": "no_source",
+    "at": "2026-12-10T21:11:49.982Z",
+    "retryAfter": "2026-12-17T21:11:49.982Z"
+  },
+  "kr-cheonyeo-gwishin": {
+    "status": "thin",
+    "at": "2026-12-10T21:11:50.681Z",
+    "retryAfter": "2026-12-17T21:11:50.681Z"
+  },
+  "kr-dalgyal-gwishin": {
+    "status": "thin",
+    "at": "2026-12-10T21:11:51.423Z",
+    "retryAfter": "2026-12-17T21:11:51.423Z"
+  },
+  "uy-mboi-tui": {
+    "status": "no_source",
+    "at": "2026-12-10T21:11:52.124Z",
+    "retryAfter": "2026-12-17T21:11:52.124Z"
+  },
+  "rs-vila": {
+    "status": "generated",
+    "at": "2026-12-10T21:11:52.185Z",
+    "retryAfter": "2026-12-11T21:11:52.185Z"
+  },
+  "kr-쇠말뚝": {
+    "status": "thin",
+    "at": "2026-12-10T21:11:53.553Z",
+    "retryAfter": "2026-12-17T21:11:53.553Z"
+  },
+  "jm-duppy": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:02.286Z",
+    "retryAfter": "2026-12-11T21:12:02.286Z"
+  },
+  "bw-lightning-bird": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:02.545Z",
+    "retryAfter": "2026-12-11T21:12:02.545Z"
+  },
+  "de-nazi-gold-train": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:03.733Z",
+    "retryAfter": "2026-12-11T21:12:03.733Z"
+  },
+  "pr-gargoyle": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:08.635Z",
+    "retryAfter": "2026-12-11T21:12:08.635Z"
+  },
+  "bg-talasum": {
+    "status": "no_source",
+    "at": "2026-12-10T21:12:09.401Z",
+    "retryAfter": "2026-12-17T21:12:09.401Z"
+  },
+  "sv-siguanaba": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:14.712Z",
+    "retryAfter": "2026-12-11T21:12:14.712Z"
+  },
+  "mg-fanany": {
+    "status": "no_source",
+    "at": "2026-12-10T21:12:15.453Z",
+    "retryAfter": "2026-12-17T21:12:15.453Z"
+  },
+  "co-madremonte": {
+    "status": "no_source",
+    "at": "2026-12-10T21:12:16.160Z",
+    "retryAfter": "2026-12-17T21:12:16.160Z"
+  },
+  "ar-nahuelito": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:17.815Z",
+    "retryAfter": "2026-12-11T21:12:17.815Z"
+  },
+  "sr-azeman": {
+    "status": "no_source",
+    "at": "2026-12-10T21:12:18.509Z",
+    "retryAfter": "2026-12-17T21:12:18.509Z"
+  },
+  "jp-yuki-onna": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:20.117Z",
+    "retryAfter": "2026-12-11T21:12:20.117Z"
+  },
+  "pt-lobisomem": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:22.878Z",
+    "retryAfter": "2026-12-11T21:12:22.878Z"
+  },
+  "jp-ootakemaru": {
+    "status": "thin",
+    "at": "2026-12-10T21:12:23.621Z",
+    "retryAfter": "2026-12-17T21:12:23.621Z"
+  },
+  "cn-changxi": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:26.333Z",
+    "retryAfter": "2026-12-11T21:12:26.333Z"
+  },
+  "ro-iele": {
+    "status": "rejected",
+    "at": "2026-12-10T21:12:26.417Z",
+    "retryAfter": "2026-12-17T21:12:26.417Z"
+  },
+  "jp-mononoke": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:34.060Z",
+    "retryAfter": "2026-12-11T21:12:34.060Z"
+  },
+  "cn-tongtian-jiaozhu": {
+    "status": "generated",
+    "at": "2026-12-10T21:12:37.367Z",
+    "retryAfter": "2026-12-11T21:12:37.367Z"
   }
 }

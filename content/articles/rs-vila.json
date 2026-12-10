@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Vila",
+ "sourceLang": "en",
+ "sourceChars": 2696,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Vila",
+ "generatedAt": "2026-12-10T21:11:52.185Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Vila는 슬라브 신화에서 등장하는 요정으로, 일반적으로 아름다운 여성의 모습으로 묘사된다. 이들은 자연과 관련이 깊으며, 주로 숲이나 물가에 거주한다고 전해진다. Vila는 종종 인간과의 상호작용에서 도움을 주거나 해를 끼치는 존재로 여겨지며, 그들의 행동은 인간의 행동에 따라 달라진다고 한다. 이들은 특히 춤과 음악을 좋아하며, 인간을 유혹하여 그들과 함께 춤추게 하기도 한다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Vila is a fairy that appears in Slavic mythology, typically depicted as a beautiful woman. They are closely associated with nature and are said to primarily inhabit forests or riverbanks. Vila is often regarded as a being that can either help or harm humans in their interactions, and their actions are said to vary depending on human behavior. They particularly enjoy dance and music, and they sometimes entice humans to dance with them.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Vila是斯拉夫神话中的妖精，通常被描绘为美丽女性的形象。她们与自然关系密切，通常被认为居住在森林或水边。Vila常常被视为在与人类的互动中给予帮助或造成伤害的存在，她们的行为据说会根据人类的行为而变化。她们特别喜欢舞蹈和音乐，有时会诱惑人类与她们一起跳舞。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ヴィラ (Vila) はスラブ神話に登場する妖精で、一般的に美しい女性の姿で描かれます。彼女たちは自然と深く関わっており、主に森や水辺に住んでいると伝えられています。ヴィラはしばしば人間との相互作用において助けを与えたり、害を及ぼす存在と見なされ、その行動は人間の行動によって変わると言われています。彼女たちは特に踊りと音楽を好み、人間を誘惑して一緒に踊らせることもあります。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}
