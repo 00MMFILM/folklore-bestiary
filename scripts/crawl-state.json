@@ -1,16 +1,6 @@
 {
-  "lastCategoryIndex": 87,
+  "lastCategoryIndex": 90,
   "processedPageIds": [
-    2428753,
-    2429521,
-    88057,
-    342084,
-    87438,
-    28601,
-    4642330,
-    30676313,
-    2185587,
-    6048039,
     2809255,
     683317,
     2602561,
@@ -8000,7 +7990,17 @@
     94703,
     66717151,
     95207,
-    30862945
+    30862945,
+    24710432,
+    24690453,
+    24702145,
+    24418804,
+    65827147,
+    80171379,
+    80170956,
+    28959683,
+    80153070,
+    28960883
   ],
   "discoveredCategories": [
     {
@@ -26514,10 +26514,26 @@
       "label": "Toilet goddesses",
       "discoveredFrom": "Cheuksin",
       "discoveredAt": 752
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Demons of Sri Lanka",
+      "iso": "LK",
+      "label": "Demons of Sri Lanka",
+      "discoveredFrom": "Demons of Sri Lanka",
+      "discoveredAt": 753
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Sri Lankan folklore",
+      "iso": "LK",
+      "label": "Sri Lankan folklore",
+      "discoveredFrom": "Sanni Yakuma",
+      "discoveredAt": 753
     }
   ],
-  "totalAdded": 4631,
-  "runs": 753,
-  "lastRun": "2026-12-09T19:44:25.183Z",
-  "lastDiscoveredIndex": 1014
+  "totalAdded": 4636,
+  "runs": 754,
+  "lastRun": "2026-12-10T12:11:07.004Z",
+  "lastDiscoveredIndex": 1017
 }
