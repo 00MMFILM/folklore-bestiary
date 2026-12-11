@@ -111,6 +111,10 @@
    "n": "Hou Yi"
   },
   {
+   "id": "cn-changxi",
+   "n": "상희 (전설)"
+  },
+  {
    "id": "cn-서유기",
    "n": "서유기"
   }
@@ -122,6 +126,12 @@
   }
  ],
  "cn-hou-yi": [
+  {
+   "id": "cn-chang-e",
+   "n": "Chang'e"
+  }
+ ],
+ "cn-changxi": [
   {
    "id": "cn-chang-e",
    "n": "Chang'e"
