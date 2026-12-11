@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Inugami",
+ "sourceLang": "en",
+ "sourceChars": 11078,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Inugami",
+ "generatedAt": "2026-12-11T22:15:33.188Z",
+ "locales": {
+  "ko": {
+   "origin": "이누가미(犬神)는 개의 영혼에 의한 영적 소유 현상으로, 헤이안 시대에 이미 금지된 고주츠(코도 또는 코도쿠라고도 불림)와 관련이 있다. 이 의식은 굶주린 개의 머리를 잘라 교차로에 묻어 사람들의 발길이 그 머리 위를 지나가게 하여 원한을 불러일으키는 방식으로 이루어졌다. 또 다른 방법으로는 개를 살아있는 채로 묻고 머리만 밖으로 내놓거나, 개를 지지대에 묶고 음식 앞에 두어 굶주리게 한 후 목을 베어 그 머리가 음식에 물어보게 하는 방식이 있었다. 이러한 의식을 통해 사람에게 영적으로 소유되어 소원을 들어주는 존재로 여겨졌다.",
+   "legend": "이누가미는 일본 서부에서 널리 알려진 존재로, 감정적으로 불안정한 사람에게 쉽게 붙는다고 전해진다. 이누가미에 의해 소유된 사람은 가슴에 통증을 느끼고, 팔과 다리에 통증을 호소하며, 갑자기 흔들리거나 개처럼 짖는 증상을 보인다. 이누가미는 사람뿐만 아니라 소나 말, 심지어 무기와 같은 무생물에도 소유될 수 있다고 전해진다. 이누가미가 소유한 사람은 질병에 걸리면 의사로부터 치료받지 못하고, 마법사에 의해 이누가미를 제거해야 한다고 여겨진다.",
+   "variants": "이누가미는 일본의 여러 지역에서 다양한 이름으로 불리며, 예를 들어 미야자키현의 구마군에서는 '잉가미'로, 다네가시마에서는 '이리가미'로 불린다. 또한, 이누가미는 지역에 따라 외형이 다르게 묘사되며, 오이타현에서는 '디지즈미'와 유사하다고 전해진다. 이누가미의 외형에 대한 설명은 지역에 따라 다르며, 예를 들어 도쿠시마현의 이야야마 산에서는 '스이카즈라'라고 불리며, 쥐보다 약간 크고 불을 쬐며 따뜻해진다고 한다.",
+   "culture": "이누가미는 현대 대중문화에서도 여러 차례 등장한다. 만화 '이누가미'에서는 이누가미가 소년과 친구가 되는 이야기가 그려진다. CLAMP의 'X'에서는 이누가미가 등장하며, '그림' 시즌 5의 에피소드 17에서는 이누가미가 등장하여 두 소년의 생명을 위협하는 이야기가 펼쳐진다. '요괴 워치'에서는 이누가미가 회색과 은색의 여우 요괴로 등장하며, '이누야샤'에서는 주인공이 이누가미 가문 출신으로 설정되어 있다."
+  },
+  "en": {
+   "origin": "Inugami (犬神) is a spiritual possession phenomenon caused by the spirit of a dog, related to the forbidden gojutsu (also known as kodo or kodoku) from the Heian period. This ritual involved cutting off the head of a starving dog and burying it at a crossroads, allowing people's footsteps to pass over the head to invoke resentment. Another method involved burying the dog alive with only its head above ground, or tying the dog to a support and placing food in front of it to starve, then beheading it so that the head could ask the food. Through these rituals, it was believed to be a being that spiritually possessed people and granted wishes.",
+   "legend": "Inugami is widely known in western Japan and is said to easily attach to emotionally unstable individuals. A person possessed by Inugami experiences chest pain, complains of pain in their arms and legs, and may suddenly shake or bark like a dog. It is said that Inugami can possess not only humans but also animals like cattle and horses, and even inanimate objects such as weapons. A person possessed by Inugami is believed to be unable to receive treatment from a doctor if they fall ill and must have the Inugami removed by a sorcerer.",
+   "variants": "Inugami is known by various names in different regions of Japan; for example, it is called 'Ingami' in Kumagun, Miyazaki Prefecture, and 'Irigami' in Tanegashima. Additionally, Inugami is described differently depending on the region, and in Oita Prefecture, it is said to be similar to 'Dijizumi'. Descriptions of Inugami's appearance vary by region; for instance, in the story of Mount Yayayama in Tokushima Prefecture, it is referred to as 'Suikazura' and is said to be slightly larger than a rat and warms itself in the sun.",
+   "culture": "Inugami has appeared several times in modern popular culture. In the manga 'Inugami', the story depicts Inugami becoming friends with a boy. In CLAMP's 'X', Inugami appears, and in episode 17 of season 5 of 'Grimm', Inugami threatens the lives of two boys. In 'Yo-kai Watch', Inugami appears as a gray and silver fox yokai, and in 'Inuyasha', the protagonist is set to be from the Inugami clan."
+  },
+  "zh": {
+   "origin": "犬神（Inugami）是由狗的灵魂引起的灵性附身现象，与平安时代已被禁止的古术（也称为古道或古毒）有关。这一仪式是通过割下饥饿狗的头并埋在十字路口，让人们的脚步经过其头上，从而引发怨恨。另一种方法是将狗活埋，只露出头部，或者将狗绑在支架上，放在食物前让其饥饿后再斩首，让其头部去咬食物。通过这些仪式，犬神被认为是灵性附身于人类并满足愿望的存在。",
+   "legend": "犬神在日本西部广为人知，传说它容易附身于情绪不稳定的人。被犬神附身的人会感到胸口疼痛，抱怨手臂和腿部疼痛，表现出突然颤抖或像狗一样吠叫的症状。犬神不仅可以附身于人类，还可以附身于牛、马，甚至像武器这样的无生命物体。被犬神附身的人在生病时被认为无法接受医生的治疗，必须由巫师来驱除犬神。",
+   "variants": "犬神在日本的多个地区有不同的名称，例如在宫崎县的熊乡被称为“阴神”（Inugami），在种子岛被称为“狼神”（Irigami）。此外，犬神的外形在不同地区的描述也有所不同，在大分县被传说与“地狱之虫”（Dijizumi）相似。关于犬神外形的描述因地区而异，例如在德岛县的夜山山被称为“水葛”（Suikazura），据说比老鼠稍大，能晒太阳并变得温暖。",
+   "culture": "犬神在现代大众文化中也多次出现。在漫画《犬神》中，犬神与少年成为朋友的故事被描绘。CLAMP的《X》中也出现了犬神，而《图画》第五季的第17集则讲述了犬神出现并威胁两个少年的生命的故事。在《妖怪手表》中，犬神以灰色和银色的狐狸妖怪形象出现，而在《犬夜叉》中，主角被设定为犬神家族出身。"
+  },
+  "ja": {
+   "origin": "イヌガミ（犬神）は犬の魂による霊的所有現象で、平安時代にすでに禁止されていた呪術（コドまたはコドクとも呼ばれる）に関連している。この儀式は、飢えた犬の頭を切り落として交差点に埋め、人々の足がその頭の上を通るようにして恨みを呼び起こす方法で行われた。また別の方法としては、犬を生きたまま埋めて頭だけを外に出すか、犬を支柱に縛りつけて食べ物の前に置き、飢えさせた後に首を切り、その頭が食べ物に噛みつくようにする方法があった。このような儀式を通じて、人に霊的に所有され、願いをかなえてくれる存在と見なされた。",
+   "legend": "イヌガミは日本西部で広く知られている存在で、感情的に不安定な人に容易に取り憑くと伝えられている。イヌガミに取り憑かれた人は胸に痛みを感じ、腕や足に痛みを訴え、突然揺れたり犬のように吠えたりする症状を示す。イヌガミは人だけでなく、牛や馬、さらには武器のような無生物にも取り憑くことができると伝えられている。イヌガミに取り憑かれた人は病気になると医者から治療を受けられず、魔法使いによってイヌガミを取り除かなければならないと考えられている。",
+   "variants": "イヌガミは日本のさまざまな地域で異なる名前で呼ばれ、例えば宮崎県の熊群では「イングアミ」として、種子島では「イリガミ」と呼ばれる。また、イヌガミは地域によって外見が異なって描かれ、大分県では「ディジズミ」と類似していると伝えられている。イヌガミの外見に関する説明は地域によって異なり、例えば徳島県のイヤヤマ山では「スイカズラ」と呼ばれ、ネズミより少し大きく、火を浴びて温かくなると言われている。",
+   "culture": "イヌガミは現代の大衆文化でも何度か登場する。漫画『イヌガミ』ではイヌガミが少年と友達になる物語が描かれている。CLAMPの『X』ではイヌガミが登場し、『グリム』シーズン5のエピソード17ではイヌガミが登場して二人の少年の命を脅かす物語が展開される。『妖怪ウォッチ』ではイヌガミが灰色と銀色の狐妖怪として登場し、『犬夜叉』では主人公がイヌガミ家の出身として設定されている。"
+  }
+ }
+}

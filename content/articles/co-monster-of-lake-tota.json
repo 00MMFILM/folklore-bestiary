@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Monster of Lake Tota",
+ "sourceLang": "en",
+ "sourceChars": 11000,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Monster%20of%20Lake%20Tota",
+ "generatedAt": "2026-12-11T22:16:04.346Z",
+ "locales": {
+  "ko": {
+   "origin": "몬스터 오브 레이크 토타는 현재 콜롬비아에 위치한 토타 호수의 전설적인 수생 동물로, 무이스카족에 의해 전해진다. 이 전설은 스페인 정복자 곤살로 히메네스 데 케사다에 의해 현대 역사에서 처음 언급되었다. 그는 이 괴물을 '소와 같은 검은 머리를 가진 물고기이자 고래보다 큰 존재'로 묘사하였다.",
+   "legend": "레인 토타의 괴물은 '디아블로 발레나'로 알려져 있으며, 이는 '악마 고래'라는 뜻이다. 이 괴물은 역사적 참고문헌과 무이스카 신화 연구를 통해 제한적으로 알려져 있다. 1652년에 발생한 목격담이 전해지며, 이 괴물은 '검은 괴물' 또는 '신성한 동물의 원형'으로 정의되기도 하였다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "The Monster of Lake Tota is a legendary aquatic creature located in present-day Colombia, passed down by the Muisca people. This legend was first mentioned in modern history by the Spanish conqueror Gonzalo Jiménez de Quesada. He described this monster as 'a fish with a black head like a cow and larger than a whale.'",
+   "legend": "The monster of Lake Tota is known as 'Diablo Valena,' which means 'Devil Whale.' This creature is known to a limited extent through historical references and studies of Muisca mythology. Accounts of sightings from 1652 have been passed down, and this monster has also been defined as 'the black monster' or 'the archetype of a sacred animal.'",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "托塔湖的怪物（Lake Totta）是目前位于哥伦比亚的托塔湖的传说中的水生动物，源自穆伊斯卡族（Muisca）。这个传说首次在现代历史中被西班牙征服者冈萨洛·希梅内斯·德·凯萨达（Gonzalo Jiménez de Quesada）提及。他将这个怪物描述为“有着像牛一样的黑色头部的鱼，且比鲸鱼还要大”的存在。",
+   "legend": "雷恩托塔的怪物被称为“恶魔鲸”（Diablo Valena），意思是“恶魔鲸鱼”。这个怪物通过历史文献和穆伊斯卡神话研究被有限地了解。1652年发生的目击事件被传颂，这个怪物有时被定义为“黑色怪物”或“神圣动物的原型”。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "モンスター・オブ・レイク・トタは、現在コロンビアに位置するトタ湖の伝説的な水生動物で、ムイスカ族によって伝えられています。この伝説はスペインの征服者ゴンサロ・ヒメネス・デ・ケサダによって現代史で初めて言及されました。彼はこの怪物を「牛のような黒い頭を持つ魚であり、クジラよりも大きな存在」と描写しました。",
+   "legend": "レイン・トタの怪物は「ディアブロ・バレナ」として知られており、これは「悪魔のクジラ」という意味です。この怪物は歴史的な参考文献とムイスカ神話の研究を通じて限られた情報が知られています。1652年に発生した目撃談が伝えられ、この怪物は「黒い怪物」または「神聖な動物の原型」と定義されることもありました。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

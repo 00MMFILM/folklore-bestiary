@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Water horse",
+ "sourceLang": "en",
+ "sourceChars": 4435,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Water%20horse",
+ "generatedAt": "2026-12-11T22:15:58.612Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "물의 말(water horse)은 켈트 및 노르딕 민속에서 여러 형태로 나타나는 신화적 생물이다. 켈트 전통에서 물의 말은 웨일스의 세필 두르(Ceffyl Dŵr), 아일랜드의 이치 우이스케(each uisce), 스코틀랜드의 이치 우이스지(each-uisge)와 켈피(kelpie)로 알려져 있다. 노르딕 민속에서는 물의 말이 닉시(nixie)가 취하는 형태로, 스웨덴어로는 뱅카헤스텐(bäckahästen, '개울의 말'), 페로 제도 및 아이슬란드어로는 니쿠르(nykur, '닉시')라고 불린다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "The water horse is a mythical creature that appears in various forms in Celtic and Nordic folklore. In Celtic tradition, the water horse is known as Ceffyl Dŵr in Wales, each uisce in Ireland, each-uisge in Scotland, and kelpie. In Nordic folklore, the water horse takes the form of a nixie, referred to as bäckahästen ('stream horse') in Swedish, and nikur ('nixie') in the Faroe Islands and Icelandic.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "水马（water horse）是凯尔特和北欧民俗中以多种形式出现的神话生物。在凯尔特传统中，水马被称为威尔士的塞菲尔杜尔（Ceffyl Dŵr）、爱尔兰的伊奇乌伊斯凯（each uisce）、苏格兰的伊奇乌伊斯吉（each-uisge）和凯尔皮（kelpie）。在北欧民俗中，水马是尼克西（nixie）所采取的形态，瑞典语称为班卡赫斯滕（bäckahästen，'小溪的马'），法罗群岛和冰岛语称为尼库尔（nykur，'尼克西'）。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "水の馬（water horse）は、ケルトおよびノルディックの民俗でさまざまな形で現れる神話的生物である。ケルトの伝統では、水の馬はウェールズのセフィル・ドゥール（Ceffyl Dŵr）、アイルランドのイーチ・ウィスケ（each uisce）、スコットランドのイーチ・ウィスジ（each-uisge）およびケルピー（kelpie）として知られている。ノルディックの民俗では、水の馬はニクシー（nixie）が取る形で、スウェーデン語ではバッカヘステン（bäckahästen、'小川の馬'）、フェロー諸島およびアイスランド語ではニクル（nykur、'ニクシー'）と呼ばれる。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

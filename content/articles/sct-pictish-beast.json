@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Pictish Beast",
+ "sourceLang": "en",
+ "sourceChars": 3775,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Pictish%20Beast",
+ "generatedAt": "2026-12-11T22:16:12.473Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "픽트족의 짐승(Pictish Beast)은 스코틀랜드의 초기 중세 문화에서 독특하게 나타나는 동물의 전형적인 표현이다. 이 짐승은 픽트족의 석상에서 주로 발견되며, 전체 픽트 동물 묘사 중 약 40%를 차지하고 있어 중요한 의미를 지닌 것으로 보인다. 픽트족의 짐승은 수영하는 모습으로 묘사되며, 이는 돌고래, 물개 또는 신화 속 생물일 수 있다. 스코틀랜드 동부 해안에서는 고래목 동물들이 발견되며, 이들은 픽트족 수도원 근처에서 관찰할 수 있는 장소로 알려져 있다. 이 짐승은 또한 코끼리, 켈피(물의 정령), 해마 등으로도 해석되기도 한다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "The Pictish Beast is a distinctive representation of an animal that uniquely appears in early medieval Scottish culture. This beast is primarily found in Pictish sculptures, accounting for about 40% of all Pictish animal depictions, suggesting it holds significant meaning. The Pictish Beast is depicted swimming, which could represent a dolphin, seal, or a mythical creature. In the eastern coast of Scotland, cetaceans are found, and these are known to be observed near Pictish monasteries. This beast is also interpreted as an elephant, kelpie (a water spirit), or seahorse.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "皮克特族的野兽(Pictish Beast)是苏格兰早期中世纪文化中独特出现的动物典型表现。这种野兽主要出现在皮克特族的石像中，占据了整体皮克特动物描绘的约40%，因此被认为具有重要意义。皮克特族的野兽被描绘成游泳的姿态，这可能是海豚、海豹或神话中的生物。在苏格兰东部海岸发现了鲸目动物，它们被认为是可以在皮克特族修道院附近观察到的地方。这种野兽也被解读为大象、凯尔皮(Kelpie，水的精灵)、海马等。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ピクト族の獣 (Pictish Beast) は、スコットランドの初期中世文化において独特に現れる動物の典型的な表現である。この獣はピクト族の石像で主に見られ、全ピクト動物描写の約40%を占めており、重要な意味を持つと考えられている。ピクト族の獣は泳いでいる姿で描かれ、これはイルカ、アザラシ、または神話上の生物である可能性がある。スコットランド東部の海岸ではクジラ目の動物が発見されており、これらはピクト族の修道院の近くで観察できる場所として知られている。この獣はまた、象、ケルピー（水の精霊）、タツノオトシゴなどとしても解釈されることがある。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

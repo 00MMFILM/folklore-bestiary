@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Finfolk",
+ "sourceLang": "en",
+ "sourceChars": 5966,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Finfolk",
+ "generatedAt": "2026-12-11T22:15:23.517Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "핀폴크(Finfolk)는 오크니 전설에서 바다의 마법적인 변신 능력을 가진 존재로, 핀폴카힘(Finfolkaheem)이라는 신비로운 종족이다. 이들은 매년 봄과 여름에 오크니 제도로부터 바다 깊은 곳에서부터 아미비우스(amphibious)한 여행을 하며 인간 포로를 찾는다. 핀폴크는 무고한 어부나 해변에서 즐거운 시간을 보내는 젊은이들을 납치하여 평생의 배우자로 강제 노역을 시킨다. 핀폴크는 핀맨(Finman)과 핀와이프(Finwife)로 나뉘며, 이들은 각각 남성과 여성의 역할을 수행한다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Finfolk are beings from Orkney legend with magical transformation abilities related to the sea, belonging to a mysterious race known as Finfolkaheem. They embark on amphibious journeys from the depths of the sea near the Orkney Islands every spring and summer in search of human captives. Finfolk abduct innocent fishermen or young people enjoying their time on the beach, forcing them into lifelong servitude as spouses. Finfolk are divided into Finman and Finwife, who each fulfill the roles of male and female respectively.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "芬福克(Finfolk)是奥克尼传说中拥有海洋魔法变身能力的存在，属于神秘的芬福卡希姆(Finfolkaheem)种族。它们每年春夏季节从奥克尼群岛的海洋深处进行两栖旅行，寻找人类囚徒。芬福克会绑架无辜的渔夫或在海滩上享受快乐时光的年轻人，强迫他们成为终身伴侣并进行苦役。芬福克分为芬男(Finman)和芬妻(Finwife)，分别扮演男性和女性的角色。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "フィンフォーク(Finfolk)は、オークニーの伝説に登場する海の魔法的な変身能力を持つ存在で、フィンフォルカヒーム(Finfolkaheem)という神秘的な種族です。彼らは毎年春と夏にオークニー諸島の海の深いところからアミビウス(amphibious)な旅をし、人間の囚人を探します。フィンフォークは無実の漁師や海辺で楽しい時間を過ごしている若者たちを誘拐し、生涯の伴侶として強制労働をさせます。フィンフォークはフィンマン(Finman)とフィンワイフ(Finwife)に分かれ、それぞれ男性と女性の役割を果たします。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}
