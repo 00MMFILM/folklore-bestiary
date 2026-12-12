@@ -159,6 +159,28 @@
    "n": "사흉"
   }
  ],
+ "cn-xiangliu": [
+  {
+   "id": "cn-gonggong",
+   "n": "Gonggong"
+  },
+  {
+   "id": "cn-nuwa",
+   "n": "Nüwa"
+  }
+ ],
+ "cn-nuwa": [
+  {
+   "id": "cn-xiangliu",
+   "n": "상류 (전설)"
+  }
+ ],
+ "cn-gonggong": [
+  {
+   "id": "cn-xiangliu",
+   "n": "상류 (전설)"
+  }
+ ],
  "de-erlk-nig": [
   {
    "id": "de-erlking",
@@ -1805,6 +1827,18 @@
    "n": "쿤틸라낙"
   }
  ],
+ "ng-orangun": [
+  {
+   "id": "ng-oduduwa",
+   "n": "Oduduwa"
+  }
+ ],
+ "ng-oduduwa": [
+  {
+   "id": "ng-orangun",
+   "n": "Orangun"
+  }
+ ],
  "ng-sopona": [
   {
    "id": "ng-babalu-aye",
@@ -1961,6 +1995,38 @@
   {
    "id": "pe-staff-god",
    "n": "Staff God"
+  }
+ ],
+ "ph-dalaketnon": [
+  {
+   "id": "ph-amalanhig",
+   "n": "Amalanhig"
+  },
+  {
+   "id": "ph-bal-bal",
+   "n": "Bal-Bal"
+  },
+  {
+   "id": "ph-tiyanak",
+   "n": "Tiyanak"
+  }
+ ],
+ "ph-bal-bal": [
+  {
+   "id": "ph-dalaketnon",
+   "n": "Dalaketnon"
+  }
+ ],
+ "ph-amalanhig": [
+  {
+   "id": "ph-dalaketnon",
+   "n": "Dalaketnon"
+  }
+ ],
+ "ph-tiyanak": [
+  {
+   "id": "ph-dalaketnon",
+   "n": "Dalaketnon"
   }
  ],
  "ro-balaur": [

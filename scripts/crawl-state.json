@@ -1,26 +1,6 @@
 {
-  "lastCategoryIndex": 93,
+  "lastCategoryIndex": 96,
   "processedPageIds": [
-    59017566,
-    43362910,
-    985394,
-    81854382,
-    221604,
-    74875636,
-    45712300,
-    541448,
-    6873293,
-    5714228,
-    66511402,
-    5402523,
-    78228580,
-    2209524,
-    249328,
-    657318,
-    76063511,
-    415322,
-    79500119,
-    247174,
     70743851,
     245184,
     26540487,
@@ -8000,7 +7980,27 @@
     18506173,
     23943744,
     1881992,
-    9932703
+    9932703,
+    21228223,
+    28788497,
+    68634367,
+    43327497,
+    52468680,
+    4236996,
+    1668552,
+    488475,
+    95768,
+    67815706,
+    16191076,
+    95752,
+    61392921,
+    2224449,
+    53789796,
+    84886,
+    181591,
+    14354994,
+    8527,
+    79208
   ],
   "discoveredCategories": [
     {
@@ -26530,10 +26530,26 @@
       "label": "Sri Lankan folklore",
       "discoveredFrom": "Sanni Yakuma",
       "discoveredAt": 753
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Roman war goddesses",
+      "iso": "IT",
+      "label": "Roman war goddesses",
+      "discoveredFrom": "Discordia",
+      "discoveredAt": 755
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Bellona (goddess)",
+      "iso": "_MULTI",
+      "label": "Bellona (goddess)",
+      "discoveredFrom": "Enyo",
+      "discoveredAt": 755
     }
   ],
-  "totalAdded": 4641,
-  "runs": 755,
-  "lastRun": "2026-12-11T08:46:38.203Z",
-  "lastDiscoveredIndex": 1020
+  "totalAdded": 4646,
+  "runs": 756,
+  "lastRun": "2026-12-12T04:50:41.094Z",
+  "lastDiscoveredIndex": 1023
 }
