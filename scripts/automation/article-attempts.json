@@ -4348,5 +4348,155 @@
     "status": "generated",
     "at": "2026-12-11T22:16:27.134Z",
     "retryAfter": "2026-12-12T22:16:27.134Z"
+  },
+  "co-el-hombre-caiman": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:31.127Z",
+    "retryAfter": "2026-12-13T20:57:31.127Z"
+  },
+  "br-the-hairy-leg": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:32.553Z",
+    "retryAfter": "2026-12-13T20:57:32.553Z"
+  },
+  "jm-lusca": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:34.586Z",
+    "retryAfter": "2026-12-13T20:57:34.586Z"
+  },
+  "cl-warlocks-of-chiloe": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:38.624Z",
+    "retryAfter": "2026-12-13T20:57:38.624Z"
+  },
+  "jp-shikome": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:42.250Z",
+    "retryAfter": "2026-12-13T20:57:42.250Z"
+  },
+  "nz-sea-monster": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:42.926Z",
+    "retryAfter": "2026-12-13T20:57:42.926Z"
+  },
+  "in-lotan": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:45.309Z",
+    "retryAfter": "2026-12-13T20:57:45.309Z"
+  },
+  "ie-fionnuala": {
+    "status": "thin",
+    "at": "2026-12-12T20:57:45.999Z",
+    "retryAfter": "2026-12-19T20:57:45.999Z"
+  },
+  "cn-great-flood-and-procreation": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:46.133Z",
+    "retryAfter": "2026-12-13T20:57:46.133Z"
+  },
+  "no-b-yg": {
+    "status": "thin",
+    "at": "2026-12-12T20:57:47.501Z",
+    "retryAfter": "2026-12-19T20:57:47.501Z"
+  },
+  "no-loki": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:55.271Z",
+    "retryAfter": "2026-12-13T20:57:55.271Z"
+  },
+  "gb-ankou": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:58.897Z",
+    "retryAfter": "2026-12-13T20:57:58.897Z"
+  },
+  "ie-buggane": {
+    "status": "generated",
+    "at": "2026-12-12T20:57:59.983Z",
+    "retryAfter": "2026-12-13T20:57:59.983Z"
+  },
+  "gr-drakaina-mythology": {
+    "status": "thin",
+    "at": "2026-12-12T20:58:00.682Z",
+    "retryAfter": "2026-12-19T20:58:00.682Z"
+  },
+  "gb-cockatrice": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:05.635Z",
+    "retryAfter": "2026-12-13T20:58:05.635Z"
+  },
+  "sct-cu-sith": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:05.727Z",
+    "retryAfter": "2026-12-13T20:58:05.727Z"
+  },
+  "wls-welsh-dragon": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:11.563Z",
+    "retryAfter": "2026-12-13T20:58:11.563Z"
+  },
+  "us-sharlie": {
+    "status": "rejected",
+    "at": "2026-12-12T20:58:12.375Z",
+    "retryAfter": "2026-12-19T20:58:12.375Z"
+  },
+  "al-baloz": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:13.495Z",
+    "retryAfter": "2026-12-13T20:58:13.495Z"
+  },
+  "nz-waitoreke": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:14.678Z",
+    "retryAfter": "2026-12-13T20:58:14.678Z"
+  },
+  "lv-undead": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:24.649Z",
+    "retryAfter": "2026-12-13T20:58:24.649Z"
+  },
+  "nz-kaupe": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:24.956Z",
+    "retryAfter": "2026-12-13T20:58:24.956Z"
+  },
+  "cn-shuihu": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:25.461Z",
+    "retryAfter": "2026-12-13T20:58:25.461Z"
+  },
+  "np-murkatta": {
+    "status": "thin",
+    "at": "2026-12-12T20:58:26.154Z",
+    "retryAfter": "2026-12-19T20:58:26.154Z"
+  },
+  "jp-bancho-sarayashiki": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:28.928Z",
+    "retryAfter": "2026-12-13T20:58:28.928Z"
+  },
+  "iq-mukil-res-lemutti": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:33.330Z",
+    "retryAfter": "2026-12-13T20:58:33.330Z"
+  },
+  "iq-labasu": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:35.486Z",
+    "retryAfter": "2026-12-13T20:58:35.486Z"
+  },
+  "ir-azhdaha": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:39.460Z",
+    "retryAfter": "2026-12-13T20:58:39.460Z"
+  },
+  "th-women-in-black-of-wat-samian-nari": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:39.638Z",
+    "retryAfter": "2026-12-13T20:58:39.638Z"
+  },
+  "gb-revenant": {
+    "status": "generated",
+    "at": "2026-12-12T20:58:47.542Z",
+    "retryAfter": "2026-12-13T20:58:47.542Z"
   }
 }

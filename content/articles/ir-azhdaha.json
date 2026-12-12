@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Azhdaha",
+ "sourceLang": "en",
+ "sourceChars": 2494,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Azhdaha",
+ "generatedAt": "2026-12-12T20:58:39.460Z",
+ "locales": {
+  "ko": {
+   "origin": "Azhdaha는 인도-이란 신화에 뿌리를 두고 있으며, 초기 서면 기록은 아베스타 시대에 나타난다. 이란의 국가 서사시인 샤나메에서는 여러 이야기에서 Azhdaha가 등장하며, 영웅들인 사암, 로스탐, 에스판디아르, 바흐람 V(구르)에 의해 처치된다.",
+   "legend": "Azhdaha는 이란 신화에서 용에 해당하는 신화적 존재로, 거대한 날개를 가진 뱀으로 묘사된다. 전통적으로 Azhdaha는 거대한 몸체, 사나운 얼굴, 밝은 눈, 많은 이빨을 가진 넓은 입을 가지고 있다고 전해진다. 이란의 이슬람 기록에 따르면, Azhdaha는 하나님을 불쾌하게 한 평범한 뱀이었으며, 100년 이상 살면서 30가즈(약 1미터)보다 길어졌고, 다른 생물들을 괴롭힌 대가로 바다에 던져졌다. 바다에서 Azhdaha는 10,000가즈 이상으로 성장하고 지느러미 같은 날개를 발달시켜 파도를 일으켰다고 한다.",
+   "variants": "Nuzhat al-Qulub(1339-1340년)에서 저자이자 역사학자인 함달라 무스타위는 Azhdaha를 끔찍한 외모를 가진 존재로 묘사하며, 불타는 눈과 넓은 입, 거대한 길이의 몸체를 가지고 있다고 기록했다. 그는 Azhdaha가 처음에는 뱀이었고, 30야드 이상 자란 후에야 Azhdaha로 불리게 되었다고 주장한다.",
+   "culture": "Azhdaha는 비디오 게임 'Prince of Persia: The Lost Crown'의 주요 보스로 등장하며, 영원히 갇힌 뱀으로 묘사된다. 또한, 'Genshin Impact'에서는 주간 보스인 드래곤으로 등장한다."
+  },
+  "en": {
+   "origin": "Azhdaha has its roots in Indo-Iranian mythology, with the earliest written records appearing during the Avesta period. In the Iranian national epic Shahnameh, Azhdaha appears in several stories and is defeated by heroes such as Saam, Rostam, Espandiar, and Bahram V (Gur).",
+   "legend": "Azhdaha is a mythological being corresponding to a dragon in Iranian mythology, described as a giant winged serpent. Traditionally, Azhdaha is said to have a massive body, a fierce face, bright eyes, and a wide mouth filled with many teeth. According to Islamic records in Iran, Azhdaha was an ordinary snake that displeased God, living for over 100 years and growing longer than 30 gaz (about 1 meter), and was thrown into the sea as punishment for tormenting other creatures. In the sea, Azhdaha is said to have grown to over 10,000 gaz and developed fin-like wings, causing waves.",
+   "variants": "In Nuzhat al-Qulub (1339-1340), the author and historian Hamdallah Mustawfi describes Azhdaha as a being with a terrible appearance, having burning eyes, a wide mouth, and a body of enormous length. He claims that Azhdaha was initially a snake and was only called Azhdaha after growing more than 30 yards.",
+   "culture": "Azhdaha appears as a major boss in the video game 'Prince of Persia: The Lost Crown,' depicted as a snake trapped forever. Additionally, in 'Genshin Impact,' it appears as a dragon and serves as a weekly boss."
+  },
+  "zh": {
+   "origin": "Azhdaha（阿兹达哈）根植于印度-伊朗神话，最早的书面记录出现在阿维斯塔时代。在伊朗的国家史诗《沙纳梅》（Shahnameh）中，Azhdaha出现在多个故事中，并被英雄们萨姆（Sam）、鲁斯坦（Rostam）、埃斯潘迪亚尔（Espandiar）和巴赫拉姆V（Bahram V，古尔）所击败。",
+   "legend": "Azhdaha（阿兹达哈）在伊朗神话中是相当于龙的神话生物，被描绘为拥有巨大翅膀的蛇。传统上，Azhdaha被传说拥有庞大的身体、凶猛的面孔、明亮的眼睛和许多牙齿的宽大嘴巴。根据伊朗的伊斯兰记录，Azhdaha是一条让上帝不悦的普通蛇，活了超过100年，长度超过30卡兹（约1米），因折磨其他生物而被扔入海中。在海中，Azhdaha的体长增长到超过10,000卡兹，并发展出像鳍一样的翅膀，引起了波浪。",
+   "variants": "在《Nuzhat al-Qulub》（1339-1340年）中，作者和历史学家哈姆达拉·穆斯塔维（Hamdaallah Mustawī）将Azhdaha描述为一种外表可怕的存在，记录了它有燃烧的眼睛、宽大的嘴巴和巨大的身体长度。他声称Azhdaha最初是一条蛇，直到长到超过30码后才被称为Azhdaha。",
+   "culture": "Azhdaha（阿兹达哈）作为主要Boss出现在视频游戏《波斯王子：失落的王冠》中，被描绘为永远被困的蛇。此外，在《原神》中，它作为周常Boss的龙出现。"
+  },
+  "ja": {
+   "origin": "Azhdaha（アズダハ）はインド・イラン神話に根ざしており、初期の文献記録はアヴェスター時代に現れます。イランの国家叙事詩であるシャー・ナーメでは、いくつかの物語にAzhdahaが登場し、英雄たちであるサーム、ロスタム、エスパンダイアル、バフラームV（グール）によって討たれます。",
+   "legend": "Azhdaha（アズダハ）はイラン神話においてドラゴンに相当する神話的存在であり、巨大な翼を持つ蛇として描かれます。伝統的にAzhdahaは巨大な体、凶悪な顔、明るい目、多くの歯を持つ広い口を持っていると伝えられています。イランのイスラム記録によれば、Azhdahaは神を不快にさせた普通の蛇であり、100年以上生きて30ガズ（約1メートル）以上の長さになり、他の生物を苦しめた代償として海に投げ込まれました。海の中でAzhdahaは10,000ガズ以上に成長し、ひれのような翼を発達させて波を起こしたと言われています。",
+   "variants": "Nuzhat al-Qulub（ヌズハト・アル・クルーブ、1339-1340年）で著者であり歴史家のハムダラ・ムスタウィは、Azhdahaを恐ろしい外見を持つ存在として描写し、燃えるような目と広い口、巨大な長さの体を持っていると記録しました。彼はAzhdahaが最初は蛇であり、30ヤード以上成長した後にAzhdahaと呼ばれるようになったと主張しています。",
+   "culture": "Azhdaha（アズダハ）はビデオゲーム『Prince of Persia: The Lost Crown』（プリンス・オブ・ペルシャ：ロストクラウン）の主要ボスとして登場し、永遠に閉じ込められた蛇として描かれています。また、『Genshin Impact』（原神）では週ボスのドラゴンとして登場します。"
+  }
+ }
+}

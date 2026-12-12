@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Sea monster",
+ "sourceLang": "en",
+ "sourceChars": 8413,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Sea%20monster",
+ "generatedAt": "2026-12-12T20:57:42.926Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "바다 괴물은 전설 속 존재로, 바다에 살고 있으며 종종 거대한 크기로 상상된다. 바다 괴물은 바다 용, 바다 뱀, 또는 촉수가 있는 괴물 등 다양한 형태를 취할 수 있다. 이들은 미끄럽고 비늘이 있으며, 종종 배를 위협하거나 물줄기를 뿜어내는 모습으로 묘사된다. '괴물'의 정의는 주관적이며, 일부 바다 괴물은 고래나 거대 오징어와 같은 과학적으로 인정된 생물에서 유래했을 가능성이 있다.",
+   "variants": "",
+   "culture": "바다 괴물에 대한 이야기는 바다와 접촉하는 거의 모든 문화에서 발견된다. 예를 들어, 카르타고 탐험가 히밀코의 항해에 대한 아비에니우스의 기록에서는 '깊은 바다의 괴물과 느리게 기어가는 배들 사이에서 헤엄치는 짐승들'에 대해 언급하고 있다. 1583년, 험프리 길버트 경은 뉴펀들랜드의 세인트 존스를 공식적으로 영국에 귀속시킨 후 귀항 중 '눈이 번쩍이는 사자 같은 괴물'을 만났다고 주장했다. 1734년 7월, 덴마크-노르웨이 선교사 한스 에게데는 그린란드 서부의 고드호브로 항해 중 '그들이 본 적 없는 끔찍한 생물'을 목격했다고 보고했다. 이 괴물은 머리를 매우 높이 들어 올려 주돛의 조타대보다 높아 보였고, 몸은 짧고 주름이 많았으며, 거대한 지느러미로 물속을 헤엄쳤다고 한다. 이 괴물은 배보다 길었다고 전해진다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "The sea monster is a legendary being that lives in the ocean and is often imagined to be of gigantic size. Sea monsters can take various forms, such as sea dragons, sea serpents, or tentacled creatures. They are described as slippery and scaly, often threatening ships or spewing jets of water. The definition of 'monster' is subjective, and some sea monsters may have originated from scientifically recognized creatures like whales or giant squids.",
+   "variants": "",
+   "culture": "Stories of sea monsters can be found in nearly every culture that comes into contact with the sea. For example, in the records of the Carthaginian explorer Himilco by Avienius, there is mention of 'beasts swimming between the monsters of the deep sea and the slowly crawling ships.' In 1583, Sir Humphrey Gilbert claimed to have encountered a 'lion-like monster with shining eyes' on his return after officially claiming St. John's in Newfoundland for England. In July 1734, Danish-Norwegian missionary Hans Egede reported witnessing 'a terrible creature they had never seen before' while sailing in Godthåb, western Greenland. This monster was said to have raised its head very high, appearing taller than the steering wheel of the main sail, with a short, wrinkled body, and it swam through the water with enormous fins. It is said that this monster was longer than the ship."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "海怪是传说中的存在，生活在海洋中，通常被想象成巨大的尺寸。海怪可以采取多种形式，如海龙、海蛇或触手怪物等。它们滑腻且有鳞，常常被描述为威胁船只或喷出水流的样子。'怪物'的定义是主观的，一些海怪可能源于科学上认可的生物，如鲸鱼或巨型鱿鱼。",
+   "variants": "",
+   "culture": "关于海怪的故事几乎在所有与海洋接触的文化中都能找到。例如，卡尔塔戈探险家希米尔科的航行记录中提到过'在深海的怪物与缓慢爬行的船只之间游动的野兽'。1583年，亨弗里·吉尔伯特爵士在正式将纽芬兰的圣约翰归属英国后，声称在归航途中遇到了'眼睛闪烁的狮子般的怪物'。1734年7月，丹麦-挪威传教士汉斯·埃盖德在格林兰西部的戈德霍布航行时报告目击了'他们从未见过的可怕生物'。这个怪物的头部被抬得非常高，看起来比主帆的舵高，身体短且皱纹很多，用巨大的鳍在水中游动。据说这个怪物比船还要长。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "海の怪物は伝説の存在であり、海に住んでいて、しばしば巨大なサイズで想像される。海の怪物は海竜、海蛇、または触手のある怪物など、さまざまな形を取ることができる。これらは滑らかで鱗があり、しばしば船を脅かしたり、水流を吹き出す姿で描写される。「怪物」の定義は主観的であり、一部の海の怪物はクジラや巨大イカのような科学的に認められた生物に由来している可能性がある。",
+   "variants": "",
+   "culture": "海の怪物に関する物語は、海と接触するほぼすべての文化で見られる。例えば、カルタゴの探検家ヒミルコの航海に関するアビエニウスの記録では、「深い海の怪物とゆっくり這う船の間で泳ぐ獣たち」について言及されている。1583年、ハンプリー・ギルバート卿はニューファンドランドのセントジョンズを正式にイギリスに帰属させた後、帰航中に「目が光るライオンのような怪物」に出会ったと主張した。1734年7月、デンマーク-ノルウェーの宣教師ハンス・エゲデはグリーンランド西部のゴッドホープでの航海中に「彼らが見たことのない恐ろしい生物」を目撃したと報告した。この怪物は頭を非常に高く持ち上げており、主帆の舵よりも高く見え、体は短くしわが多く、巨大なひれで水中を泳いでいたと言われている。この怪物は船よりも長かったと伝えられている。"
+  }
+ }
+}

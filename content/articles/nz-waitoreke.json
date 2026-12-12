@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Waitoreke",
+ "sourceLang": "en",
+ "sourceChars": 10326,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Waitoreke",
+ "generatedAt": "2026-12-12T20:58:14.678Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Waitoreke는 뉴질랜드 전설에 등장하는 수달과 비슷한 생물로, 주로 뉴질랜드 남섬에서 발견된다고 전해진다. 이 생물은 보통 고양이 크기의 작은 수달 같은 동물로 묘사되며, 갈색 털과 짧은 다리를 가지고 있다고 한다. Waitoreke의 존재에 대한 증거는 드물지만, 1868년 Julius von Haast가 Waitoreke의 가죽을 얻었다고 전해지며, 이 가죽은 갈색에 흰 반점이 있었고 발가락에는 물갈퀴가 없었다고 한다. 그러나 이 증거는 결론적이지 않으며, 가죽은 쿨의 것과 유사한 것으로 보인다.",
+   "variants": "",
+   "culture": "Waitoreke는 현대 대중문화에서도 언급되며, 뉴질랜드의 전설적인 생물로서 관심을 받고 있다. 이 생물에 대한 다양한 이론과 설명은 뉴질랜드의 자연사와 생물 다양성에 대한 탐구의 일환으로 여전히 연구되고 있다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Waitoreke is a creature similar to an otter that appears in New Zealand folklore, primarily said to be found in the South Island of New Zealand. This creature is usually described as a small otter-like animal the size of a cat, with brown fur and short legs. Evidence of the existence of the Waitoreke is rare, but it is said that in 1868, Julius von Haast obtained a skin of the Waitoreke, which was brown with white spots and had no webbing on its toes. However, this evidence is inconclusive, and the skin appears to be similar to that of a cool (kūl).",
+   "variants": "",
+   "culture": "The Waitoreke is also mentioned in modern popular culture and continues to attract interest as a legendary creature of New Zealand. Various theories and explanations about this creature are still being researched as part of the exploration of New Zealand's natural history and biodiversity."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Waitoreke是新西兰传说中出现的一种类似水獺的生物，主要在新西兰南岛被发现。这个生物通常被描述为猫大小的小水獺，拥有棕色的毛发和短腿。据说Waitoreke的存在证据很少，但在1868年，Julius von Haast据说获得了Waitoreke的皮毛，这种皮毛是棕色的，有白色斑点，脚趾没有蹼。然而，这一证据并不决定性，皮毛似乎与水獺的皮毛相似。",
+   "variants": "",
+   "culture": "Waitoreke在现代大众文化中也被提及，作为新西兰的传奇生物引起了人们的关注。关于这种生物的各种理论和解释仍然作为对新西兰自然历史和生物多样性的探索的一部分而进行研究。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "Waitoreke（ワイトレケ）はニュージーランドの伝説に登場するカワウソに似た生物で、主にニュージーランド南島で発見されると伝えられている。この生物は通常、猫の大きさの小さなカワウソのような動物として描写され、茶色の毛と短い足を持っていると言われている。Waitorekeの存在に関する証拠は稀であるが、1868年にユリウス・フォン・ハースト（Julius von Haast）がWaitorekeの皮を手に入れたとされ、この皮は茶色に白い斑点があり、足の指には水かきがなかったと言われている。しかし、この証拠は決定的ではなく、皮はクール（Kool）のものに似ているようだ。",
+   "variants": "",
+   "culture": "Waitorekeは現代の大衆文化でも言及され、ニュージーランドの伝説的な生物として関心を集めている。この生物に関するさまざまな理論や説明は、ニュージーランドの自然史と生物多様性に関する探求の一環として今も研究されている。"
+  }
+ }
+}

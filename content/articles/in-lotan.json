@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Lotan",
+ "sourceLang": "en",
+ "sourceChars": 2354,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Lotan",
+ "generatedAt": "2026-12-12T20:57:45.309Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Lotan(우가리트어: 𐎍𐎚𐎐 LTN, 의미: '휘감긴')은 바다의 신 야므의 하인으로, 폭풍의 신 하다드-바알에 의해 패배한 존재로 전해진다. Lotan은 기원전 18세기에서 16세기 사이의 시리아 인장에 나타나는 뱀 테므툼(Têmtum)에 의해 미리 형상화된 것으로 보이며, 후에 성경의 욥기와 이사야서 27:1에서 언급되는 바다 괴물 레비아탄(Leviathan)으로 반영된다. 이사야서 27:1은 우가리트어 텍스트에서 직접 인용된 것이라는 주장을 한 연구자도 있다.",
+   "variants": "",
+   "culture": "레바논의 베카 계곡을 흐르는 리타니 강(Litani River)은 Lotan의 이름을 따서 명명되었으며, 이 강은 신의 의인화로 여겨졌다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Lotan (Ugaritic: 𐎍𐎚𐎐 LTN, meaning: 'twisted') is said to be a servant of the sea god Yam, defeated by the storm god Hadad-Baal. Lotan appears to have been prefigured by the serpent Têmtum, which is found in Syrian seals from the 18th to 16th centuries BCE, and later reflected in the biblical sea monster Leviathan, mentioned in the Book of Job and Isaiah 27:1. Some researchers argue that Isaiah 27:1 is a direct quotation from Ugaritic texts.",
+   "variants": "",
+   "culture": "The Litani River, flowing through the Bekaa Valley in Lebanon, is named after Lotan, and this river was considered an embodiment of the god."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Lotan（乌加里特语：𐎍𐎚𐎐 LTN，意义：'缠绕'）是海神亚姆（Yam）的仆人，被暴风神哈达德-巴尔（Hadad-Baal）打败的存在。Lotan似乎是由公元前18世纪到16世纪之间的叙利亚印章上的蛇特姆图姆（Têmtum）预先形象化的，后来反映在圣经的约伯记和以赛亚书27:1中提到的海怪利维坦（Leviathan）。也有研究者认为以赛亚书27:1是直接引用乌加里特语文本。",
+   "variants": "",
+   "culture": "流经黎巴嫩贝卡谷（Beka Valley）的利塔尼河（Litani River）以Lotan的名字命名，这条河被视为神的拟人化。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "Lotan（ウガリト語: 𐎍𐎚𐎐 LTN, 意味: '巻きついた'）は海の神ヤム（Yam）の従者であり、嵐の神ハダド-バアル（Hadad-Baal）によって敗北した存在として伝えられています。Lotanは紀元前18世紀から16世紀の間のシリアの印章に現れる蛇テムトゥム（Têmtum）によって事前に形象化されたと考えられ、後に聖書のヨブ記とイザヤ書27:1で言及される海の怪物レヴィアタン（Leviathan）に反映されます。イザヤ書27:1はウガリト語のテキストから直接引用されたという主張をした研究者もいます。",
+   "variants": "",
+   "culture": "レバノンのベカー渓谷を流れるリタニ川（Litani River）はLotanの名前にちなんで名付けられ、この川は神の擬人化と見なされていました。"
+  }
+ }
+}

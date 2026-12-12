@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Loki",
+ "sourceLang": "en",
+ "sourceChars": 47444,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Loki",
+ "generatedAt": "2026-12-12T20:57:55.271Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "로키는 노르웨이 신화의 신으로, 사랑받는 신 발드르의 죽음을 계획하고 신들에 의해 결박되어 뱀의 독으로 고통받습니다. 그의 아내 시귄은 독을 그릇에 모으지만, 그릇이 가득 차면 비워야 하므로 그 사이에 떨어지는 독이 로키를 고통스럽게 하여 지진을 일으킵니다. 로키는 라그나로크의 사건의 일환으로 결국 그의 결박에서 풀려나 거인들과 함께 신들과 전투를 벌일 것으로 예언되며, 이 과정에서 그의 괴물 같은 자식들이 인류의 멸망에 중요한 역할을 합니다. 로키는 신 헤임달과 특별한 적대 관계에 있으며, 라그나로크 동안 서로를 죽일 것으로 예언됩니다.",
+   "variants": "",
+   "culture": "로키는 현대 대중문화에서 다양한 매체에 등장하거나 언급되었습니다. 그는 종종 속임수의 신으로 묘사되며, 여러 작품에서 그의 복잡한 성격과 신화적 역할이 탐구됩니다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Loki is a god in Norse mythology who planned the death of the beloved god Baldr and was bound by the gods, suffering from the venom of a snake. His wife Sigyn collects the venom in a bowl, but when the bowl is full, she must empty it, causing the venom that falls to torment Loki and create earthquakes. Loki is prophesied to eventually be freed from his bindings as part of the events of Ragnarok and will battle the gods alongside giants, during which his monstrous children play a significant role in the destruction of humanity. Loki has a special antagonistic relationship with the god Heimdall, and it is foretold that they will kill each other during Ragnarok.",
+   "variants": "",
+   "culture": "Loki has appeared or been mentioned in various media in modern popular culture. He is often depicted as the god of mischief, and his complex personality and mythological role are explored in several works."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "洛基（Loki）是挪威神话中的神，他策划了受人爱戴的神巴尔德（Baldur）的死亡，并被众神束缚，遭受蛇毒的折磨。他的妻子西根（Sigyn）将毒液收集在碗中，但碗满了就必须倒掉，因此在这期间落下的毒液让洛基痛苦不堪，引发地震。洛基最终被预言将在诸神黄昏（Ragnarök）事件中从束缚中解脱，与巨人们一起与神明展开战斗，在这个过程中，他的怪物般的孩子们将在人类的灭亡中扮演重要角色。洛基与神海姆达尔（Heimdall）有着特殊的敌对关系，并被预言将在诸神黄昏期间互相杀死。",
+   "variants": "",
+   "culture": "洛基在现代大众文化中以各种媒介出现或被提及。他常常被描绘为欺骗之神，许多作品探讨了他的复杂性格和神话角色。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ロキはノルウェー神話の神で、愛される神バルドルの死を計画し、神々によって束縛され、蛇の毒で苦しむ。彼の妻シグンは毒を器に集めるが、器が満杯になると空にしなければならず、その間に落ちる毒がロキを苦しめ、地震を引き起こす。ロキはラグナロクの事件の一環として最終的に彼の束縛から解放され、巨人たちと共に神々と戦うと予言されており、この過程で彼の怪物のような子供たちが人類の滅亡に重要な役割を果たす。ロキは神ヘイムダルと特別な敵対関係にあり、ラグナロクの間に互いに殺し合うと予言されている。",
+   "variants": "",
+   "culture": "ロキは現代の大衆文化でさまざまなメディアに登場したり言及されたりしている。彼はしばしば欺きの神として描かれ、さまざまな作品で彼の複雑な性格と神話的役割が探求されている。"
+  }
+ }
+}
