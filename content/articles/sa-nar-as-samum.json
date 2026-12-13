@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Nar as-samum",
+ "sourceLang": "en",
+ "sourceChars": 4230,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Nar%20as-samum",
+ "generatedAt": "2026-12-13T20:13:31.959Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Nār as-samūm은 이슬람에서 지옥의 불 또는 뜨거운 바람을 나타내는 개념으로, 아라비아 반도의 사막에서 발견되는 특정한 유형의 폭풍인 시무움(simoom)과 관련이 있다. 꾸란에 따르면, 저주받은 자들은 samūm에서 고통받으며, 악마는 samūm에서 창조된 것으로 전해진다.",
+   "variants": "",
+   "culture": "2008년 터키 공포 영화 'Semum'은 이 불의 이름을 따서 명명되었다. 이 영화는 이븐 아바스의 해석에 따라 이블리스와 그의 부족을 아담에게 절하지 않아서 하나님과의 교제를 잃은 천사로 묘사한다. 이슬람의 아가다 전통과는 달리, 이 천사/악마들은 그들의 기원인 불(samūm)의 이름을 따서 명명되었다. 저자는 꾸란의 samūm이라는 용어의 의미가 '고통'에 있으며, 이 악마들이 '지옥에서 죄인들을 괴롭힌다'고 주장한다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Nār as-samūm is a concept in Islam that represents the fire of hell or a hot wind, related to a specific type of storm found in the deserts of the Arabian Peninsula known as simoom. According to the Quran, the cursed suffer in the samūm, and it is said that demons were created from the samūm.",
+   "variants": "",
+   "culture": "The 2008 Turkish horror film 'Semum' is named after this fire. The film depicts Iblis and his tribe as angels who lost communion with God for not bowing to Adam, according to Ibn Abbas's interpretation. Unlike the Islamic agada tradition, these angels/demons are named after the fire (samūm) from which they originated. The author claims that the meaning of the term samūm in the Quran is 'suffering' and that these demons 'torment sinners in hell.'"
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Nār as-samūm是伊斯兰教中表示地狱之火或热风的概念，与阿拉伯半岛沙漠中特定类型的风暴simoom有关。根据《古兰经》，被诅咒的人在samūm中受苦，而恶魔被传说为在samūm中创造的。",
+   "variants": "",
+   "culture": "2008年土耳其恐怖电影《Semum》以这个火的名字命名。根据伊本·阿巴斯的解释，这部电影将伊布利斯和他的部落描绘为因不向亚当跪拜而失去与上帝的交流的天使。与伊斯兰的阿卡达传统不同，这些天使/恶魔以其起源火焰(samūm)的名字命名。作者声称《古兰经》中samūm一词的含义是“痛苦”，这些恶魔“在地狱中折磨罪人”。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "Nār as-samūm（ナー・アスサムーム）は、イスラム教において地獄の火または熱風を表す概念であり、アラビア半島の砂漠で見られる特定のタイプの嵐であるシムーム（simoom）に関連しています。クルアーンによれば、呪われた者たちはsamūmで苦しみ、悪魔はsamūmで創造されたと伝えられています。",
+   "variants": "",
+   "culture": "2008年のトルコのホラー映画『Semum』は、この火の名前にちなんで名付けられました。この映画は、イブン・アバスの解釈に従い、イブリースと彼の部族をアダムにひれ伏さなかったために神との交わりを失った天使として描いています。イスラムのアガダ伝統とは異なり、これらの天使/悪魔は彼らの起源である火（samūm）の名前にちなんで名付けられました。著者は、クルアーンのsamūmという用語の意味が「苦痛」にあり、これらの悪魔が「地獄で罪人を苦しめる」と主張しています。"
+  }
+ }
+}

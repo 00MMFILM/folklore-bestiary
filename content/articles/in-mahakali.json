@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Mahakali",
+ "sourceLang": "en",
+ "sourceChars": 11626,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Mahakali",
+ "generatedAt": "2026-12-13T20:12:40.706Z",
+ "locales": {
+  "ko": {
+   "origin": "Mahakali의 기원은 다양한 푸라나 및 탄트라 힌두 경전에서 찾아볼 수 있다. 샥티즘의 텍스트에서 그녀는 우주의 원초적 힘인 아디 샥티(Adi-Shakti)로 묘사되며, 궁극적 현실인 브라만(Brahman)과 동일시된다. 또한 그녀는 남성인 프루샤(Purusha)와 대비되는 여성적인 프라크리티(Prakriti)로 알려져 있으며, 삼카(삼성) 철학에서 세 가지 속성을 나타내는 마하데비(Mahadevi)의 세 가지 화신 중 하나로 간주된다. 이러한 해석에서 마하칼리는 타마스(Tamas), 즉 관성의 힘을 나타낸다.",
+   "legend": "마하칼리는 보편적인 힘, 시간, 생명, 죽음, 그리고 재탄생과 해방과 관련된 강력한 여신으로 알려져 있다. 그녀는 의식의 신인 마하칼라(Mahakala)의 배우자이며, 현실과 존재의 기초로 여겨진다. 산스크리트어에서 마하칼리는 마하칼라의 여성형 변형으로, '위대한 시간' 또는 '죽음'으로 해석될 수 있다.",
+   "variants": "",
+   "culture": "마하칼리의 영향력은 네팔 군대의 전투 구호인 '자야 마하칼리, 아요 고르칼리!'를 통해 확장된다. 이는 힘과 악의 파괴와 관련된 강력한 전사 여신인 마하칼리를 부르는 것으로, 네팔 군대 내에서 오랜 역사를 지닌 전투 구호로 사용되어 왔다."
+  },
+  "en": {
+   "origin": "The origin of Mahakali can be found in various Puranas and Tantra Hindu scriptures. In Shaktism texts, she is described as Adi Shakti (आदि शक्ति), the primordial force of the universe, and is identified with Brahman (ब्रह्मन्), the ultimate reality. She is also known as Prakriti (प्रकृति), the feminine counterpart to the masculine Purusha (पुरुष), and is considered one of the three manifestations of Mahadevi (महादेवी), representing the three qualities in Samkhya (सांख्य) philosophy. In this interpretation, Mahakali represents Tamas (तमस), the force of inertia.",
+   "legend": "Mahakali is known as a powerful goddess associated with universal power, time, life, death, and rebirth and liberation. She is the consort of Mahakala (महाकाल), the god of consciousness, and is considered the foundation of reality and existence. In Sanskrit, Mahakali is the feminine form of Mahakala, which can be interpreted as 'Great Time' or 'Death'.",
+   "variants": "",
+   "culture": "The influence of Mahakali extends through the battle cry of the Nepalese army, 'Jaya Mahakali, Ayo Gorkhali!' This invokes Mahakali, the powerful warrior goddess associated with strength and the destruction of evil, and has been used as a battle cry with a long history within the Nepalese army."
+  },
+  "zh": {
+   "origin": "Mahakali的起源可以在各种普拉那和坦特拉印度经典中找到。在Shaktism的文本中，她被描绘为宇宙的原初力量Adi-Shakti，并与终极现实Brahman同一。此外，她被称为与男性Purusha对立的女性Prakriti，并被视为三卡（三星）哲学中代表三种属性的Mahadevi的三种化身之一。在这种解释中，Mahakali代表Tamas，即惯性的力量。",
+   "legend": "Mahakali被认为是与普遍力量、时间、生命、死亡以及再生和解放相关的强大女神。她是意识之神Mahakala的配偶，被视为现实和存在的基础。在梵语中，Mahakali是Mahakala的女性变体，可以解释为'伟大的时间'或'死亡'。",
+   "variants": "",
+   "culture": "Mahakali的影响力通过尼泊尔军队的战斗口号'Jaya Mahakali, Ayo Gorkhali!'得以扩展。这是呼唤与力量和邪恶的毁灭相关的强大战士女神Mahakali的口号，已在尼泊尔军队中使用了很长时间。"
+  },
+  "ja": {
+   "origin": "Mahakaliの起源は様々なプラーナやタントラのヒンドゥー経典に見られる。シャクティズムのテキストでは、彼女は宇宙の原初的な力であるアディ・シャクティ（Adi-Shakti）として描かれ、究極的な現実であるブラフマン（Brahman）と同一視される。また、彼女は男性のプルシャ（Purusha）と対比される女性的なプラクリティ（Prakriti）として知られ、サンカ（サムサラ）哲学において三つの属性を表すマハーデーヴィ（Mahadevi）の三つの化身の一つと見なされる。この解釈において、マハーカリはタマス（Tamas）、すなわち慣性の力を表す。",
+   "legend": "マハーカリは普遍的な力、時間、生命、死、そして再生と解放に関連する強力な女神として知られている。彼女は意識の神であるマハーカラ（Mahakala）の配偶者であり、現実と存在の基礎と見なされる。サンスクリット語でマハーカリはマハーカラの女性形変種であり、「偉大な時間」または「死」と解釈されることができる。",
+   "variants": "",
+   "culture": "マハーカリの影響力はネパール軍の戦闘スローガン「ジャヤ・マハーカリ、アヨ・ゴルカリ！」を通じて広がる。これは力と悪の破壊に関連する強力な戦士女神であるマハーカリを呼ぶもので、ネパール軍内で長い歴史を持つ戦闘スローガンとして使用されてきた。"
+  }
+ }
+}

@@ -4498,5 +4498,155 @@
     "status": "generated",
     "at": "2026-12-12T20:58:47.542Z",
     "retryAfter": "2026-12-13T20:58:47.542Z"
+  },
+  "ca-sedna-mythology": {
+    "status": "thin",
+    "at": "2026-12-13T20:12:28.774Z",
+    "retryAfter": "2026-12-20T20:12:28.774Z"
+  },
+  "gr-maenad": {
+    "status": "generated",
+    "at": "2026-12-13T20:12:40.233Z",
+    "retryAfter": "2026-12-14T20:12:40.233Z"
+  },
+  "in-mahakali": {
+    "status": "generated",
+    "at": "2026-12-13T20:12:40.707Z",
+    "retryAfter": "2026-12-14T20:12:40.707Z"
+  },
+  "fi-lalli": {
+    "status": "generated",
+    "at": "2026-12-13T20:12:43.715Z",
+    "retryAfter": "2026-12-14T20:12:43.715Z"
+  },
+  "gr-callisto-mythology": {
+    "status": "thin",
+    "at": "2026-12-13T20:12:44.410Z",
+    "retryAfter": "2026-12-20T20:12:44.410Z"
+  },
+  "wls-cath-palug": {
+    "status": "generated",
+    "at": "2026-12-13T20:12:46.594Z",
+    "retryAfter": "2026-12-14T20:12:46.594Z"
+  },
+  "ru-abere": {
+    "status": "thin",
+    "at": "2026-12-13T20:12:47.289Z",
+    "retryAfter": "2026-12-20T20:12:47.289Z"
+  },
+  "fr-ogre": {
+    "status": "generated",
+    "at": "2026-12-13T20:12:51.021Z",
+    "retryAfter": "2026-12-14T20:12:51.021Z"
+  },
+  "ru-devil-s-furrow": {
+    "status": "generated",
+    "at": "2026-12-13T20:12:57.701Z",
+    "retryAfter": "2026-12-14T20:12:57.701Z"
+  },
+  "wls-afanc": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:02.734Z",
+    "retryAfter": "2026-12-14T20:13:02.734Z"
+  },
+  "es-sugaar": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:02.927Z",
+    "retryAfter": "2026-12-14T20:13:02.927Z"
+  },
+  "nz-pahuanui": {
+    "status": "thin",
+    "at": "2026-12-13T20:13:03.429Z",
+    "retryAfter": "2026-12-20T20:13:03.429Z"
+  },
+  "ru-krepel-mythology": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:05.615Z",
+    "retryAfter": "2026-12-14T20:13:05.615Z"
+  },
+  "jp-samebito": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:15.296Z",
+    "retryAfter": "2026-12-14T20:13:15.296Z"
+  },
+  "jp-hell-courtesan": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:17.778Z",
+    "retryAfter": "2026-12-14T20:13:17.778Z"
+  },
+  "nz-kurangaituku": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:18.841Z",
+    "retryAfter": "2026-12-14T20:13:18.841Z"
+  },
+  "jp-kasha-folklore": {
+    "status": "rejected",
+    "at": "2026-12-13T20:13:19.055Z",
+    "retryAfter": "2026-12-20T20:13:19.055Z"
+  },
+  "th-gajasimha": {
+    "status": "thin",
+    "at": "2026-12-13T20:13:20.247Z",
+    "retryAfter": "2026-12-20T20:13:20.247Z"
+  },
+  "jp-noppera-bo": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:22.312Z",
+    "retryAfter": "2026-12-14T20:13:22.312Z"
+  },
+  "jp-teke-teke": {
+    "status": "rejected",
+    "at": "2026-12-13T20:13:22.713Z",
+    "retryAfter": "2026-12-20T20:13:22.713Z"
+  },
+  "mm-pyinsarupa": {
+    "status": "thin",
+    "at": "2026-12-13T20:13:22.995Z",
+    "retryAfter": "2026-12-20T20:13:22.995Z"
+  },
+  "iq-six-headed-wild-ram": {
+    "status": "thin",
+    "at": "2026-12-13T20:13:24.314Z",
+    "retryAfter": "2026-12-20T20:13:24.314Z"
+  },
+  "ph-sigbin": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:27.536Z",
+    "retryAfter": "2026-12-14T20:13:27.536Z"
+  },
+  "sa-nar-as-samum": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:31.959Z",
+    "retryAfter": "2026-12-14T20:13:31.959Z"
+  },
+  "gb-golden-hair-fairy-tale": {
+    "status": "thin",
+    "at": "2026-12-13T20:13:32.671Z",
+    "retryAfter": "2026-12-20T20:13:32.671Z"
+  },
+  "ie-fear-gorta": {
+    "status": "thin",
+    "at": "2026-12-13T20:13:33.346Z",
+    "retryAfter": "2026-12-20T20:13:33.346Z"
+  },
+  "ie-abcan": {
+    "status": "thin",
+    "at": "2026-12-13T20:13:34.027Z",
+    "retryAfter": "2026-12-20T20:13:34.027Z"
+  },
+  "iq-4q510-511": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:34.756Z",
+    "retryAfter": "2026-12-14T20:13:34.756Z"
+  },
+  "cn-xiaotian-quan": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:39.541Z",
+    "retryAfter": "2026-12-14T20:13:39.541Z"
+  },
+  "il-belphegor": {
+    "status": "generated",
+    "at": "2026-12-13T20:13:41.771Z",
+    "retryAfter": "2026-12-14T20:13:41.771Z"
   }
 }

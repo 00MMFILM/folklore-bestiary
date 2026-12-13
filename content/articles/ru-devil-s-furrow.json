@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Devil's Furrow",
+ "sourceLang": "en",
+ "sourceChars": 10777,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Devil's%20Furrow",
+ "generatedAt": "2026-12-13T20:12:57.701Z",
+ "locales": {
+  "ko": {
+   "origin": "체코의 전설에 따르면, '악마의 고랑'(체코어: Čertova brázda)은 성 프로코피우스가 활동했던 사자바 수도원과 그의 출생지인 초투니(Chotouň) 사이를 연결하는 뚜렷한 지형선으로 전해진다. 이 고랑은 더 이상 지형에서 보이지 않으며, 그 경로를 따라 발견된 다양한 유물의 해석은 논란의 여지가 있다. 최근 연구에 따르면, 이 전설의 기초는 초기 중세 또는 그 이전에 중요한 동서 교통로를 통제하기 위해 만들어진 5.5km 길이의 직선 형태의 토목 구조물에 있는 것으로 보인다.",
+   "legend": "전설에 따르면, 악마의 고랑은 성 프로코피우스가 악마와 함께 고랑을 갈았다는 이야기와 관련이 있다. 프로코피우스는 1천년 경의 역사적 인물로, 그의 삶은 초투니(출생지)와 사자바(활동지 및 사망지)를 연결한다. 전설에 따르면, 악마가 성인을 자극하였고, 프로코피우스는 악마를 쟁기에 매어 자신의 고향인 초투니까지 고랑을 갈았다고 전해진다. 이 과정에서 고랑과 초투니의 언덕이 만들어졌다고 한다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "According to a Czech legend, 'Devil's Furrow' (Czech: Čertova brázda) is said to be a distinct geographical line connecting the monastery of Sázava, where Saint Procopius was active, and his birthplace, Chotouň. This furrow is no longer visible in the landscape, and the interpretation of various artifacts found along its path is subject to controversy. Recent studies suggest that the basis of this legend lies in a 5.5 km long linear earthwork constructed to control an important east-west trade route during the early Middle Ages or even earlier.",
+   "legend": "According to the legend, the Devil's Furrow is associated with the story of Saint Procopius plowing the furrow with the Devil. Procopius is a historical figure from around the year 1000, and his life connects his birthplace Chotouň and the places where he was active and died, Sázava. The legend states that the Devil provoked the saint, and Procopius is said to have harnessed the Devil to a plow and plowed the furrow all the way to his hometown of Chotouň. It is said that during this process, the furrow and the hills of Chotouň were created.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "根据捷克的传说，'恶魔的沟壑'（捷克语：Čertova brázda）被认为是连接圣普罗科皮乌斯活动的萨扎瓦修道院与他的出生地乔图尼（Chotouň）之间的明显地形线。这条沟壑在地形上已不再可见，沿途发现的各种遗物的解释存在争议。最近的研究表明，这个传说的基础可能是为了控制早期中世纪或更早时期的重要东西方交通路线而建造的5.5公里长的直线形土木结构。",
+   "legend": "传说中，恶魔的沟壑与圣普罗科皮乌斯与恶魔一起耕作沟壑的故事有关。普罗科皮乌斯是公元1000年左右的历史人物，他的生活连接着乔图尼（出生地）和萨扎瓦（活动地及死亡地）。传说中，恶魔刺激了圣人，普罗科皮乌斯将恶魔绑在犁上，耕作到他的故乡乔图尼。这个过程中，沟壑和乔图尼的山丘被创造出来。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "チェコの伝説によれば、「悪魔の溝」（チェコ語: Čertova brázda）は、聖プロコピウスが活動していたサザバ修道院と彼の出生地であるチョトゥニ（Chotouň）を結ぶ明確な地形線として伝えられています。この溝はもはや地形には見えず、その経路に沿って発見されたさまざまな遺物の解釈には議論の余地があります。最近の研究によれば、この伝説の基礎は初期中世またはそれ以前に重要な東西交通路を制御するために作られた5.5kmの直線形の土木構造物にあるようです。",
+   "legend": "伝説によれば、悪魔の溝は聖プロコピウスが悪魔と共に溝を掘ったという話に関連しています。プロコピウスは1000年頃の歴史的人物で、彼の生涯はチョトゥニ（出生地）とサザバ（活動地および死亡地）を結びます。伝説によれば、悪魔が聖人を刺激し、プロコピウスは悪魔を鋤に繋いで自分の故郷であるチョトゥニまで溝を掘ったと伝えられています。この過程で溝とチョトゥニの丘が作られたと言われています。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

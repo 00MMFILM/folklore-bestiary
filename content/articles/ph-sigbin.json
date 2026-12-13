@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Sigbin",
+ "sourceLang": "en",
+ "sourceChars": 2070,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Sigbin",
+ "generatedAt": "2026-12-13T20:13:27.536Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Sigbin 또는 Sigben은 필리핀 신화에 등장하는 생물로, 밤에 나와 희생자의 그림자에서 피를 빨아먹는다고 전해진다. 이 생물은 머리를 뒷다리 사이에 낮추고 뒤로 걷는 것으로 묘사되며, 특히 인간과 같은 다른 생물에게는 보이지 않는 능력을 가지고 있다고 한다. 외형은 뿔이 없는 염소와 비슷하지만, 손처럼 박수를 칠 수 있는 매우 큰 귀와 채찍처럼 사용할 수 있는 긴 유연한 꼬리를 가지고 있다. Sigbin은 구역질 나는 냄새를 발산한다고 전해진다. 또한, 성주간 동안 자신의 은신처에서 나와 아이들을 찾아 심장을 죽여서 부적을 만든다고 믿어진다.",
+   "variants": "이 전설은 비사야 제도와 민다나오에서 널리 알려져 있으며, 특히 농촌 지역에서 더욱 그렇다. Sigbin은 개와 비슷하게 생겼으며, 부유한 사람들이 이 생물을 항아리에 숨겨 두었다고도 전해진다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Sigbin is a creature from Philippine mythology that is said to come out at night and suck the blood from the shadows of its victims. This creature is described as walking backward with its head lowered between its hind legs and is believed to possess an ability to remain invisible to other beings, especially humans. Its appearance is similar to that of a hornless goat, but it has very large ears that can clap like hands and a long, flexible tail that can be used like a whip. Sigbin is said to emit a nauseating smell. Additionally, it is believed that during Holy Week, it comes out of its hiding place to find children and kills their hearts to make amulets.",
+   "variants": "This legend is widely known in the Visayas and Mindanao regions, particularly in rural areas. Sigbin is said to resemble a dog, and it is also told that wealthy people have hidden this creature in jars.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Sigbin 或 Sigben 是菲律宾神话中的生物，传说它在夜间出现，从受害者的阴影中吸取血液。这个生物被描述为将头低垂在后腿之间并向后行走，特别是据说它拥有对人类等其他生物不可见的能力。外形类似于没有角的山羊，但拥有非常大的耳朵，可以像手一样拍手，并且有一条可以像鞭子一样使用的长而灵活的尾巴。Sigbin 被传说散发出令人作呕的气味。此外，人们相信在圣周期间，它会从自己的藏身处出来寻找孩子，杀死他们的心脏以制作护身符。",
+   "variants": "这个传说在比萨亚群岛和棉兰老岛广为流传，尤其是在农村地区。Sigbin 的外形类似于狗，传说富人们将这种生物藏在罐子里。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "Sigbin（シグビン）はフィリピン神話に登場する生物で、夜に現れ、犠牲者の影から血を吸うと言われています。この生物は頭を後ろ足の間に下げて後ろに歩く様子で描写されており、特に人間のような他の生物には見えない能力を持っていると言われています。外見は角のないヤギに似ていますが、手のように拍手できる非常に大きな耳と、むちのように使える長く柔軟な尾を持っています。Sigbinは吐き気を催す臭いを発すると言われています。また、聖週間の間に自分の隠れ家から出てきて子供たちを探し、心臓を殺してお守りを作ると信じられています。",
+   "variants": "この伝説はビサヤ諸島とミンダナオで広く知られており、特に農村地域でより顕著です。Sigbinは犬に似た外見をしており、裕福な人々がこの生物を壺に隠していたとも伝えられています。",
+   "culture": ""
+  }
+ }
+}

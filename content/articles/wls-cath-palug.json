@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Cath Palug",
+ "sourceLang": "en",
+ "sourceChars": 11505,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Cath%20Palug",
+ "generatedAt": "2026-12-13T20:12:46.594Z",
+ "locales": {
+  "ko": {
+   "origin": "Cath Palug는 웨일스 신화에서 아서 전설과 관련된 괴물 고양이로, 코넬의 돼지 헨웬에 의해 기원되었으며, 그곳은 그윈네드에서 태어났다고 전해진다.",
+   "legend": "Cath Palug는 앵글시 섬을 괴롭히며, 카이가 이 고양이를 사냥하기 위해 섬으로 간 이야기로 유명하다. 웨일스 외부에서는 아서 왕이나 때때로 다른 전설적인 영웅들과 대결하는 모습이 전해진다.",
+   "variants": "Cath Palug의 이름은 프랑스 문헌에서 Chapalu로 나타나며, 고대 프랑스어 및 변형된 현대 형태로는 Capalu, Capalus가 있다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Cath Palug is a monstrous cat related to the Arthurian legend in Welsh mythology, said to have originated from Henwen, the pig of Cornel, and is believed to have been born in Gwynedd.",
+   "legend": "Cath Palug is known for tormenting Anglesey Island, and the story of Cai going to the island to hunt this cat is famous. Outside of Wales, it is said that he confronts King Arthur or sometimes other legendary heroes.",
+   "variants": "The name Cath Palug appears as Chapalu in French literature, with ancient French and modified modern forms being Capalu and Capalus.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "Cath Palug是威尔士神话中与亚瑟传说相关的怪物猫，传说它是由科内尔的猪亨温（Henwen）所生，出生于格温内德（Gwynedd）。",
+   "legend": "Cath Palug以骚扰安格尔西岛（Anglesey）而闻名，凯（Kai）为了捕猎这只猫而前往岛上的故事也广为流传。在威尔士以外的地方，它与亚瑟王（King Arthur）或其他传奇英雄对抗的情节也被传颂。",
+   "variants": "Cath Palug的名字在法国文献中出现为Chapalu，古法语及其变体现代形式为Capalu、Capalus。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "キャス・パルグ（Cath Palug）はウェールズ神話においてアーサー伝説に関連する怪物猫で、コーネルの豚ヘンウェンによって生まれたとされ、そこはグウィネズ（Gwynedd）であると言われている。",
+   "legend": "キャス・パルグはアンギルシー島を悩ませており、カイ（Kai）がこの猫を狩るために島に向かった話が有名である。ウェールズの外ではアーサー王や時には他の伝説的な英雄たちと対決する姿が伝えられている。",
+   "variants": "キャス・パルグの名前はフランス文献でシャパル（Chapalu）として現れ、古代フランス語および変形された現代形ではカパル（Capalu）、カパルス（Capalus）がある。",
+   "culture": ""
+  }
+ }
+}
