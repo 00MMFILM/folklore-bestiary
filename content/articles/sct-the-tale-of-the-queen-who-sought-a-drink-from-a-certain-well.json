@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "The Tale of the Queen Who Sought a Drink From a Certain Well",
+ "sourceLang": "en",
+ "sourceChars": 1534,
+ "sourceUrl": "https://en.wikipedia.org/wiki/The%20Tale%20of%20the%20Queen%20Who%20Sought%20a%20Drink%20From%20a%20Certain%20Well",
+ "generatedAt": "2026-12-14T23:09:32.810Z",
+ "locales": {
+  "ko": {
+   "origin": "이 이야기는 스코틀랜드의 동화로, 존 프랜시스 캠벨이 'Popular Tales of the West Highlands'에서 수집하였다. 이 이야기는 1548년으로 거슬러 올라갈 수 있다.",
+   "legend": "이 이야기는 아픈 여왕이 치유의 물을 찾기 위해 각 딸을 우물로 보낸다는 내용이다. 각 딸은 물을 얻기 위해 결혼해달라는 요청을 하는 losgann(개구리 또는 두꺼비)와 마주친다. 첫 두 딸은 그의 외모 때문에 거절하고 물을 얻지 못하지만, 막내딸은 그의 제안을 수락하고 물을 가져와 어머니를 치유한다. 이후 losgann은 그녀에게 자신의 약속을 기억하라고 말하며, 결국 그녀는 그의 머리를 베어주고 그가 잘생긴 젊은 왕자로 변하게 된다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "This story is a Scottish fairy tale collected by John Francis Campbell in 'Popular Tales of the West Highlands.' It can be traced back to 1548.",
+   "legend": "The story is about a sick queen who sends each of her daughters to a well to find healing water. Each daughter encounters a losgann (frog or toad) who asks them to marry him in exchange for the water. The first two daughters refuse due to his appearance and fail to obtain the water, but the youngest daughter accepts his proposal and brings the water back to heal her mother. Afterwards, the losgann tells her to remember her promise, and eventually, she beheads him, transforming him into a handsome young prince.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "这个故事是苏格兰的童话，由约翰·弗朗西斯·坎贝尔（John Francis Campbell）在《西高地的流行故事》（Popular Tales of the West Highlands）中收集。这个故事可以追溯到1548年。",
+   "legend": "这个故事讲述了一位生病的女王为了寻找治愈之水而派她的每个女儿去井边。每个女儿都遇到了一个请求她们嫁给他的losgann（青蛙或蟾蜍）以获得水的生物。前两个女儿因为他的外貌而拒绝了他，未能获得水，但最小的女儿接受了他的提议，带回水来治愈了母亲。之后，losgann告诉她要记住自己的承诺，最终她为他斩下了头颅，他变成了一位英俊的年轻王子。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "この話はスコットランドの民話で、ジョン・フランシス・キャンベルが『Popular Tales of the West Highlands』で収集しました。この話は1548年に遡ることができます。",
+   "legend": "この話は、病気の女王が癒しの水を探すために各娘を井戸に送るという内容です。各娘は水を得るために結婚を求めるlosgann（カエルまたはヒキガエル）と出会います。最初の二人の娘は彼の外見のために断りますが、水を得ることができません。しかし、末娘は彼の提案を受け入れ、水を持ち帰って母親を癒します。その後、losgannは彼女に自分の約束を覚えておくように言い、最終的に彼女は彼の頭を切り落とし、彼はハンサムな若い王子に変わります。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

@@ -4648,5 +4648,155 @@
     "status": "generated",
     "at": "2026-12-13T20:13:41.771Z",
     "retryAfter": "2026-12-14T20:13:41.771Z"
+  },
+  "gr-artemiche": {
+    "status": "thin",
+    "at": "2026-12-14T23:09:00.334Z",
+    "retryAfter": "2026-12-21T23:09:00.334Z"
+  },
+  "gr-assaon": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:07.154Z",
+    "retryAfter": "2026-12-15T23:09:07.154Z"
+  },
+  "gr-eileithyia": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:09.256Z",
+    "retryAfter": "2026-12-15T23:09:09.256Z"
+  },
+  "de-death-s-messengers": {
+    "status": "thin",
+    "at": "2026-12-14T23:09:09.959Z",
+    "retryAfter": "2026-12-21T23:09:09.959Z"
+  },
+  "gr-genetyllides": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:09.970Z",
+    "retryAfter": "2026-12-15T23:09:09.970Z"
+  },
+  "de-drude": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:12.232Z",
+    "retryAfter": "2026-12-15T23:09:12.232Z"
+  },
+  "de-flogdrake": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:15.646Z",
+    "retryAfter": "2026-12-15T23:09:15.646Z"
+  },
+  "no-jesper-who-herded-the-hares": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:22.818Z",
+    "retryAfter": "2026-12-15T23:09:22.818Z"
+  },
+  "no-elves-in-fiction": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:23.057Z",
+    "retryAfter": "2026-12-15T23:09:23.057Z"
+  },
+  "de-godfather-death": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:26.231Z",
+    "retryAfter": "2026-12-15T23:09:26.231Z"
+  },
+  "fi-the-gifts-of-the-magician": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:31.625Z",
+    "retryAfter": "2026-12-15T23:09:31.625Z"
+  },
+  "gr-gorgons": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:32.185Z",
+    "retryAfter": "2026-12-15T23:09:32.185Z"
+  },
+  "sct-the-tale-of-the-queen-who-sought-a-drink-from-a-certain-well": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:32.810Z",
+    "retryAfter": "2026-12-15T23:09:32.810Z"
+  },
+  "ru-dhampir": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:38.958Z",
+    "retryAfter": "2026-12-15T23:09:38.958Z"
+  },
+  "es-cuelebre": {
+    "status": "thin",
+    "at": "2026-12-14T23:09:39.681Z",
+    "retryAfter": "2026-12-21T23:09:39.681Z"
+  },
+  "es-carbuncle-legendary-creature": {
+    "status": "thin",
+    "at": "2026-12-14T23:09:40.381Z",
+    "retryAfter": "2026-12-21T23:09:40.381Z"
+  },
+  "ru-the-tale-about-baba-yaga": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:41.050Z",
+    "retryAfter": "2026-12-15T23:09:41.050Z"
+  },
+  "ua-vedmak": {
+    "status": "thin",
+    "at": "2026-12-14T23:09:41.071Z",
+    "retryAfter": "2026-12-21T23:09:41.071Z"
+  },
+  "lt-iron-wolf-character": {
+    "status": "thin",
+    "at": "2026-12-14T23:09:41.783Z",
+    "retryAfter": "2026-12-21T23:09:41.783Z"
+  },
+  "es-luison": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:45.902Z",
+    "retryAfter": "2026-12-15T23:09:45.902Z"
+  },
+  "ru-tsarevitch-ivan-the-firebird-and-the-gray-wolf": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:50.561Z",
+    "retryAfter": "2026-12-15T23:09:50.561Z"
+  },
+  "co-mohan-legendary": {
+    "status": "rejected",
+    "at": "2026-12-14T23:09:52.204Z",
+    "retryAfter": "2026-12-21T23:09:52.204Z"
+  },
+  "cl-pincoy": {
+    "status": "thin",
+    "at": "2026-12-14T23:09:52.899Z",
+    "retryAfter": "2026-12-21T23:09:52.899Z"
+  },
+  "br-white-lady": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:55.197Z",
+    "retryAfter": "2026-12-15T23:09:55.197Z"
+  },
+  "ng-madam-koi-koi": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:55.290Z",
+    "retryAfter": "2026-12-15T23:09:55.290Z"
+  },
+  "us-underwater-panther": {
+    "status": "generated",
+    "at": "2026-12-14T23:09:59.232Z",
+    "retryAfter": "2026-12-15T23:09:59.232Z"
+  },
+  "au-wagyl": {
+    "status": "rejected",
+    "at": "2026-12-14T23:10:01.804Z",
+    "retryAfter": "2026-12-21T23:10:01.804Z"
+  },
+  "au-blue-mountains-panther": {
+    "status": "generated",
+    "at": "2026-12-14T23:10:04.117Z",
+    "retryAfter": "2026-12-15T23:10:04.117Z"
+  },
+  "nz-moehau": {
+    "status": "generated",
+    "at": "2026-12-14T23:10:06.162Z",
+    "retryAfter": "2026-12-15T23:10:06.162Z"
+  },
+  "ee-the-dragon-of-the-north": {
+    "status": "generated",
+    "at": "2026-12-14T23:10:14.097Z",
+    "retryAfter": "2026-12-15T23:10:14.097Z"
   }
 }

@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Gorgons",
+ "sourceLang": "en",
+ "sourceChars": 31705,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Gorgons",
+ "generatedAt": "2026-12-14T23:09:32.185Z",
+ "locales": {
+  "ko": {
+   "origin": "고대 그리스 신화에서 고르곤은 바다의 원시 신 포르쿠스와 바다 괴물 케토의 딸들로 전해진다. 이들은 세 자매로, 스테노, 유리알레, 메두사로 구성되어 있다. 이들은 그들의 자매인 그라이아이와 가까운 곳에 살았으며, 이들을 바라보는 누구든지 돌로 변하게 할 수 있는 능력을 지니고 있었다. 유리알레와 스테노는 불사의 존재였지만, 메두사는 그렇지 않아 영웅 페르세우스에 의해 죽임을 당했다.",
+   "legend": "고르곤은 무서운 눈을 가진 괴물들로 묘사된다. 고르곤의 머리는 아테나의 에이지스에 장식되어 있어, 그녀를 어떤 무기에서도 보호하고 적에게 큰 두려움을 주는 힘을 지닌 것으로 알려져 있다. 고르곤의 피는 치유와 해를 모두 가져오는 힘이 있다고 전해진다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "In ancient Greek mythology, the Gorgons are said to be the daughters of the primordial sea god Phorcys and the sea monster Ceto. They are three sisters, consisting of Stheno, Euryale, and Medusa. They lived close to their sister, the Graeae, and had the ability to turn anyone who looked at them into stone. Euryale and Stheno were immortal, but Medusa was not and was killed by the hero Perseus.",
+   "legend": "The Gorgons are depicted as monsters with terrifying eyes. The head of a Gorgon is adorned on Athena's aegis, known to protect her from any weapon and instill great fear in her enemies. The blood of the Gorgon is said to possess the power of both healing and harm.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "在古希腊神话中，戈尔贡是海洋原始神波尔库斯（Porcus）和海怪凯托（Keto）的女儿。她们是三姐妹，分别是斯特诺（Steno）、尤里阿勒（Euryale）和美杜莎（Medusa）。她们住在与她们的姐妹格赖艾（Graiæ）相近的地方，拥有让任何注视她们的人变成石头的能力。尤里阿勒和斯特诺是永生的存在，但美杜莎则不是，最终被英雄珀尔修斯（Perseus）杀死。",
+   "legend": "戈尔贡被描绘为拥有可怕眼睛的怪物。戈尔贡的头颅装饰在雅典娜（Athena）的埃吉斯（Aegis）上，已知能保护她免受任何武器的伤害，并给敌人带来巨大的恐惧。戈尔贡的血据说具有治愈和伤害的双重力量。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "古代ギリシャ神話において、ゴルゴンは海の原始神ポルクスと海の怪物ケートの娘たちとして伝えられています。彼女たちは三姉妹で、ステノ、ユリャレ、メデューサで構成されています。彼女たちは彼女たちの姉妹であるグライアイに近い場所に住んでおり、彼女たちを見つめる者は誰でも石に変える能力を持っていました。ユリャレとステノは不死の存在でしたが、メデューサはそうではなく、英雄ペルセウスによって殺されました。",
+   "legend": "ゴルゴンは恐ろしい目を持つ怪物として描かれています。ゴルゴンの頭はアテナのエイジスに飾られており、彼女をどんな武器からも守り、敵に大きな恐怖を与える力を持っていると知られています。ゴルゴンの血は治癒と害の両方をもたらす力があると伝えられています。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

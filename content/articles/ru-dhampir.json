@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Dhampir",
+ "sourceLang": "en",
+ "sourceChars": 9992,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Dhampir",
+ "generatedAt": "2026-12-14T23:09:38.958Z",
+ "locales": {
+  "ko": {
+   "origin": "발칸 민속에서, dhampir는 뱀파이어와 인간의 결합으로 태어난 하이브리드 자손으로 전해진다. 이 결합은 일반적으로 남성 뱀파이어와 여성 인간 사이에서 이루어지며, 여성 뱀파이어와 남성 인간의 이야기는 드물다. 슬라브어에서 '뱀파이어'라는 용어는 '죽은 자의 영혼'을 의미하며, 대중적으로 알려진 피를 마시는 뱀파이어와는 구별된다. 슬라브 뱀파이어 용어와 신념은 로마니의 이주로 인해 발칸 및 기타 지역에 전파된 것으로 여겨진다.",
+   "legend": "dhampir는 일반적으로 지역 사회의 정상적인 구성원으로 여겨지며, 뱀파이어와 여성 사이에서 태어난 첫 번째 세대의 dhampir는 보통 남자 아이로 태어난다. 이 dhampir는 뱀파이어의 존재를 감지하고 이를 파괴할 수 있는 능력을 개발하며, 이 능력은 아버지에게서 아들로 전해질 수 있다. 세르비아의 로마니 사이에서는 dhampir가 뱀파이어를 찾고 처치할 수 있는 능력을 가진 존재로 여겨졌다.",
+   "variants": "dhampir와 같은 신화적 존재는 발칸 민속에서 널리 연관되어 있으며, 세르비아어에서는 vampirović, vampirdžija, vampirče, vampirić와 같은 용어가 사용된다. 불가리아 민속에서는 vampirdzhiya, vampirar와 같은 용어가 뱀파이어의 자손을 지칭하는 데 사용되며, 이들은 뱀파이어를 발견하고 처치할 수 있는 유일한 존재로 여겨진다.",
+   "culture": "현대 대중문화에서 dhampir는 다양한 매체에 등장한다. Marvel Comics의 'Blade' 시리즈는 dhampir 캐릭터가 등장하는 가장 성공적인 작품으로 묘사되며, 이 캐릭터는 뱀파이어 사냥꾼으로 그려진다. 또한 Scott Baker, Nancy A. Collins, Barb Hendee, Richelle Mead, Stephenie Meyer의 작품에서도 dhampir가 등장한다."
+  },
+  "en": {
+   "origin": "In Balkan folklore, dhampir is said to be a hybrid offspring born from the union of a vampire and a human. This union typically occurs between a male vampire and a female human, while stories of female vampires and male humans are rare. In Slavic languages, the term 'vampire' means 'soul of the dead' and is distinguished from the popularly known blood-drinking vampire. The Slavic vampire terminology and beliefs are thought to have spread to the Balkans and other regions due to the migration of the Romani.",
+   "legend": "Dhampir is generally considered a normal member of the community, and the first generation of dhampir born from a vampire and a woman is usually a male child. This dhampir develops the ability to sense and destroy vampires, a skill that can be passed from father to son. Among the Romani in Serbia, dhampir was regarded as a being capable of seeking out and eliminating vampires.",
+   "variants": "Mythical beings like dhampir are widely associated in Balkan folklore, with terms such as vampirović, vampirdžija, vampirče, and vampirić used in Serbian. In Bulgarian folklore, terms like vampirdzhiya and vampirar are used to refer to the offspring of vampires, who are considered the only beings capable of discovering and eliminating vampires.",
+   "culture": "In modern popular culture, dhampir appears in various media. The 'Blade' series from Marvel Comics is depicted as the most successful work featuring a dhampir character, who is portrayed as a vampire hunter. Additionally, dhampir appears in the works of Scott Baker, Nancy A. Collins, Barb Hendee, Richelle Mead, and Stephenie Meyer."
+  },
+  "zh": {
+   "origin": "在巴尔干民俗中，dhampir被传说为吸血鬼与人类结合而生的混血后代。这种结合通常发生在男性吸血鬼与女性人类之间，而女性吸血鬼与男性人类的故事则较为罕见。在斯拉夫语中，'吸血鬼'一词意为'死者的灵魂'，与大众所熟知的饮血吸血鬼有所区别。斯拉夫吸血鬼的术语和信仰被认为是由于罗马尼的迁移而传播到巴尔干及其他地区。",
+   "legend": "dhampir通常被视为社区的正常成员，出生于吸血鬼与女性之间的第一代dhampir通常是男孩。这种dhampir发展出感知并消灭吸血鬼的能力，这种能力可以从父亲传给儿子。在塞尔维亚的罗马尼人中，dhampir被视为能够寻找并消灭吸血鬼的存在。",
+   "variants": "像dhampir这样的神话生物在巴尔干民俗中广泛相关，在塞尔维亚语中使用vampirović、vampirdžija、vampirče、vampirić等术语。在保加利亚民俗中，使用vampirdzhiya、vampirar等术语来指代吸血鬼的后代，这些后代被认为是唯一能够发现并消灭吸血鬼的存在。",
+   "culture": "在现代大众文化中，dhampir出现在各种媒体中。Marvel Comics的'Blade'系列被描述为dhampir角色出现的最成功作品，该角色被描绘为吸血鬼猎人。此外，Scott Baker、Nancy A. Collins、Barb Hendee、Richelle Mead、Stephenie Meyer的作品中也出现了dhampir。"
+  },
+  "ja": {
+   "origin": "バルカン民俗において、dhampirは吸血鬼と人間の結合から生まれたハイブリッドの子孫として伝えられています。この結合は一般的に男性吸血鬼と女性人間の間で行われ、女性吸血鬼と男性人間の物語は稀です。スラブ語で「吸血鬼」という用語は「死者の魂」を意味し、一般的に知られている血を吸う吸血鬼とは区別されます。スラブの吸血鬼に関する用語と信念は、ロマの移住によってバルカンおよびその他の地域に広まったと考えられています。",
+   "legend": "dhampirは一般的に地域社会の正常な構成員と見なされ、吸血鬼と女性の間に生まれた第一世代のdhampirは通常男の子として生まれます。このdhampirは吸血鬼の存在を感知し、それを破壊する能力を発展させ、この能力は父親から息子へと受け継がれることがあります。セルビアのロマの間では、dhampirは吸血鬼を探し、排除する能力を持つ存在と見なされていました。",
+   "variants": "dhampirのような神話的存在はバルカン民俗で広く関連付けられており、セルビア語ではvampirović、vampirdžija、vampirče、vampirićなどの用語が使用されます。ブルガリア民俗ではvampirdzhiya、vampirarなどの用語が吸血鬼の子孫を指すために使用され、これらは吸血鬼を発見し、排除できる唯一の存在と見なされています。",
+   "culture": "現代ポップカルチャーにおいて、dhampirはさまざまなメディアに登場します。Marvel Comicsの『Blade』シリーズは、dhampirキャラクターが登場する最も成功した作品として描かれ、このキャラクターは吸血鬼ハンターとして描かれています。また、Scott Baker、Nancy A. Collins、Barb Hendee、Richelle Mead、Stephenie Meyerの作品にもdhampirが登場します。"
+  }
+ }
+}

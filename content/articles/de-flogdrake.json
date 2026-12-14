@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Flogdrake",
+ "sourceLang": "en",
+ "sourceChars": 6344,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Flogdrake",
+ "generatedAt": "2026-12-14T23:09:15.646Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "플로그드레이크(Flogdrake)는 스웨덴 민속에서 등장하는 드래곤의 일종으로, 비행 능력이 있는 날개 없는 뱀 드래곤이다. 이 드래곤은 하늘을 가로질러 빛나며, 유성처럼 불꽃이나 빛의 줄기로 보인다. 플로그드레이크는 산속의 터널에 살며, 이 터널을 파고 들어간다. 이와 유사한 신화는 북독일에서도 존재하며, 예를 들어 슈라트(Schrat)와 같은 존재가 있다. 플로그드레이크는 보물이나 드래곤의 둥지를 가리키는 불꽃 현상으로 해석되기도 한다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Flogdrake is a type of dragon that appears in Swedish folklore, characterized as a wingless serpent dragon with the ability to fly. This dragon shines across the sky, appearing like a meteor with streams of fire or light. Flogdrake lives in tunnels within the mountains, burrowing into them. Similar myths exist in northern Germany, with beings such as Schrat. Flogdrake is sometimes interpreted as a fiery phenomenon that indicates treasure or a dragon's nest.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "弗洛格德雷克(Flogdrake)是瑞典民俗中出现的一种龙，是一种没有翅膀的蛇形龙，具有飞行能力。这条龙在天空中闪烁，像流星一样呈现出火焰或光线的形态。弗洛格德雷克生活在山中的隧道里，并在其中挖掘。类似的神话在北德也存在，例如有施拉特(Schrat)这样的存在。弗洛格德雷克有时被解读为指向宝藏或龙巢的火焰现象。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "フロッグドレイク(Flogdrake)は、スウェーデンの民俗に登場するドラゴンの一種で、飛行能力を持つ翼のない蛇のドラゴンです。このドラゴンは空を横切って輝き、流星のように炎や光の筋のように見えます。フロッグドレイクは山の中のトンネルに住んでおり、このトンネルを掘り進んでいきます。このような神話は北ドイツにも存在し、例えばシュラット(Schrat)のような存在があります。フロッグドレイクは宝物やドラゴンの巣を指し示す炎の現象として解釈されることもあります。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "The Tale About Baba-Yaga",
+ "sourceLang": "en",
+ "sourceChars": 21201,
+ "sourceUrl": "https://en.wikipedia.org/wiki/The%20Tale%20About%20Baba-Yaga",
+ "generatedAt": "2026-12-14T23:09:41.050Z",
+ "locales": {
+  "ko": {
+   "origin": "이 이야기는 18세기 후반에 출판된 동화 모음집의 일부로, 문헌 연구자 B. I. Chernyshev에 따르면 P. A. Efremov에 의해 편집되었다.",
+   "legend": "이 이야기는 마녀 바바 야가가 주인공의 시어머니로 등장하여, 그녀의 며느리를 끔찍하게 괴롭히는 내용이다. 바바 야가는 며느리에게 위험한 임무를 부여하며, 며느리는 남편의 조언을 통해 이를 극복한다. 이야기는 며느리가 바바 야가의 동생에게 가서 직조용 갈대를 요청하는 과정에서 여러 마법적인 요소가 등장하며, 결국 며느리는 바바 야가의 집에서 탈출하게 된다.",
+   "variants": "이 이야기는 동슬라브 민속 이야기 분류에서 유형 SUS 428로 분류되며, 여러 지역에서 다양한 변형이 존재한다. 러시아의 민속학자 이반 후디야코프는 'Сноха'라는 제목의 이야기를 발표하였고, 이 이야기는 며느리가 시어머니에게서 부여받은 위험한 임무를 수행하는 내용을 담고 있다. 또한, 드미트리 젤레닌은 'Коровы-медвѣди, волки-овцы и баба Яга'라는 제목의 이야기를 수집하였으며, 이 이야기에서도 유사한 주제가 나타난다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "This story is part of a collection of fairy tales published in the late 18th century, edited by P. A. Efremov according to literary researcher B. I. Chernyshev.",
+   "legend": "This story features the witch Baba Yaga as the protagonist's mother-in-law, who horrifically torments her daughter-in-law. Baba Yaga assigns a dangerous task to the daughter-in-law, who overcomes it with her husband's advice. The story introduces various magical elements as the daughter-in-law goes to Baba Yaga's sister to request weaving reeds, and ultimately, the daughter-in-law escapes from Baba Yaga's house.",
+   "variants": "This story is classified as type SUS 428 in the East Slavic folklore story classification, with various adaptations existing in different regions. Russian folklorist Ivan Khudyakov published a story titled 'Сноха' (Snokha), which contains the narrative of a daughter-in-law performing a dangerous task assigned by her mother-in-law. Additionally, Dmitry Zelenin collected a story titled 'Коровы-медвѣди, волки-овцы и баба Яга' (Korovy-medvedi, volki-ovtsy i Baba Yaga), which also features a similar theme.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "这个故事是18世纪后半期出版的童话集的一部分，根据文献研究者B. I. Chernyshev的说法，由P. A. Efremov编辑。",
+   "legend": "这个故事中，女巫巴巴雅加（Baba Yaga）作为主角的岳母出现，内容是她可怕地折磨她的儿媳。巴巴雅加给儿媳布置了危险的任务，而儿媳通过丈夫的建议克服了这些困难。故事中，儿媳向巴巴雅加的妹妹请求编织用的芦苇的过程中出现了许多魔法元素，最终儿媳成功逃离了巴巴雅加的家。",
+   "variants": "这个故事在东斯拉夫民俗故事分类中被归类为类型SUS 428，并且在多个地区存在不同的变体。俄罗斯民俗学家伊万·胡迪亚科夫（Ivan Khudyakov）发表了题为《Сноха》的故事，该故事讲述了儿媳执行岳母布置的危险任务的内容。此外，德米特里·杰列宁（Dmitry Zelenin）收集了题为《Коровы-медвѣди, волки-овцы и баба Яга》的故事，这个故事中也出现了类似的主题。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "この話は18世紀後半に出版された童話集の一部で、文献研究者B. I. ChernyshevによればP. A. Efremovによって編集された。",
+   "legend": "この話では魔女バーバ・ヤーガ（Baba Yaga）が主人公の義母として登場し、彼女の嫁をひどく苦しめる内容である。バーバ・ヤーガは嫁に危険な任務を与え、嫁は夫の助言を通じてこれを克服する。話は嫁がバーバ・ヤーガの妹のところに行き、織り用の葦を求める過程でいくつかの魔法的な要素が登場し、最終的に嫁はバーバ・ヤーガの家から脱出する。",
+   "variants": "この話は東スラブ民俗物語の分類でタイプSUS 428に分類され、さまざまな地域でさまざまな変種が存在する。ロシアの民俗学者イワン・フディヤコフ（Ivan Khudyakov）は『Сноха』というタイトルの話を発表し、この話は嫁が義母から与えられた危険な任務を遂行する内容を含んでいる。また、ドミトリー・ゼレーニン（Dmitry Zelinin）は『Коровы-медвѣди, волки-овцы и баба Яга』というタイトルの話を収集し、この話でも類似のテーマが現れる。",
+   "culture": ""
+  }
+ }
+}
