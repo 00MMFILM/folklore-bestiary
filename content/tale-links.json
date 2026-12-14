@@ -241,6 +241,18 @@
    "n": "Erlking"
   }
  ],
+ "de-flogdrake": [
+  {
+   "id": "de-schrat",
+   "n": "Schrat"
+  }
+ ],
+ "de-schrat": [
+  {
+   "id": "de-flogdrake",
+   "n": "Flogdrake"
+  }
+ ],
  "de-gudrun": [
   {
    "id": "de-brunhild",
@@ -699,6 +711,18 @@
   {
    "id": "gr-eurytus-and-cteatus",
    "n": "Eurytus and Cteatus"
+  }
+ ],
+ "gr-genetyllides": [
+  {
+   "id": "gr-eileithyia",
+   "n": "Eileithyia"
+  }
+ ],
+ "gr-eileithyia": [
+  {
+   "id": "gr-genetyllides",
+   "n": "Genetyllides"
   }
  ],
  "gr-labyrinth": [

@@ -1,26 +1,6 @@
 {
-  "lastCategoryIndex": 105,
+  "lastCategoryIndex": 108,
   "processedPageIds": [
-    1917222,
-    73515846,
-    40747645,
-    67759963,
-    54705522,
-    18301791,
-    68313841,
-    1791292,
-    2017492,
-    868191,
-    848053,
-    2412797,
-    1031292,
-    6274017,
-    74876041,
-    74919573,
-    74875242,
-    666091,
-    6104538,
-    59998311,
     74883578,
     100316,
     20737087,
@@ -8000,7 +7980,27 @@
     735600,
     3032902,
     72662332,
-    80884258
+    80884258,
+    89159,
+    89028,
+    89515,
+    38599451,
+    8934704,
+    1606162,
+    14385720,
+    79628756,
+    6582952,
+    6720319,
+    31966969,
+    6583842,
+    236876,
+    1168366,
+    2626,
+    78170,
+    59437013,
+    77274,
+    83178,
+    77927438
   ],
   "discoveredCategories": [
     {
@@ -26594,10 +26594,26 @@
       "label": "Mythological Lydians",
       "discoveredFrom": "Assaon",
       "discoveredAt": 758
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Deaths by drowning in Greek mythology",
+      "iso": "GR",
+      "label": "Deaths by drowning in Greek mythology",
+      "discoveredFrom": "Aegeus",
+      "discoveredAt": 759
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Mythological Iolcians",
+      "iso": "_MULTI",
+      "label": "Mythological Iolcians",
+      "discoveredFrom": "Alcestis",
+      "discoveredAt": 759
     }
   ],
-  "totalAdded": 4661,
-  "runs": 759,
-  "lastRun": "2026-12-14T02:58:24.850Z",
-  "lastDiscoveredIndex": 1032
+  "totalAdded": 4666,
+  "runs": 760,
+  "lastRun": "2026-12-14T23:58:09.812Z",
+  "lastDiscoveredIndex": 1035
 }
