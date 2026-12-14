@@ -123,12 +123,20 @@
   {
    "id": "cn-chang-e",
    "n": "Chang'e"
+  },
+  {
+   "id": "cn-xiaotian-quan",
+   "n": "Xiaotian Quan"
   }
  ],
  "cn-hou-yi": [
   {
    "id": "cn-chang-e",
    "n": "Chang'e"
+  },
+  {
+   "id": "cn-xiaotian-quan",
+   "n": "Xiaotian Quan"
   }
  ],
  "cn-changxi": [
@@ -179,6 +187,36 @@
   {
    "id": "cn-xiangliu",
    "n": "상류 (전설)"
+  }
+ ],
+ "cn-xiaotian-quan": [
+  {
+   "id": "cn-hou-yi",
+   "n": "Hou Yi"
+  },
+  {
+   "id": "cn-서유기",
+   "n": "서유기"
+  },
+  {
+   "id": "cn-erlang-shen",
+   "n": "이랑진군"
+  },
+  {
+   "id": "cn-tiangou",
+   "n": "천구"
+  }
+ ],
+ "cn-tiangou": [
+  {
+   "id": "cn-xiaotian-quan",
+   "n": "Xiaotian Quan"
+  }
+ ],
+ "cn-erlang-shen": [
+  {
+   "id": "cn-xiaotian-quan",
+   "n": "Xiaotian Quan"
   }
  ],
  "de-erlk-nig": [
@@ -279,6 +317,18 @@
   {
    "id": "eg-sekhmet",
    "n": "세크메트"
+  }
+ ],
+ "es-sugaar": [
+  {
+   "id": "es-herensuge",
+   "n": "Herensuge"
+  }
+ ],
+ "es-herensuge": [
+  {
+   "id": "es-sugaar",
+   "n": "Sugaar"
   }
  ],
  "fi-antero-vipunen": [
@@ -2217,6 +2267,16 @@
   {
    "id": "wls-addanc",
    "n": "Addanc"
+  },
+  {
+   "id": "wls-afanc",
+   "n": "Afanc"
+  }
+ ],
+ "wls-afanc": [
+  {
+   "id": "wls-merlin",
+   "n": "Merlin"
   }
  ],
  "wls-gilfaethwy": [
