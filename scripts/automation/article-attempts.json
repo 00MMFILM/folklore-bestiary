@@ -4818,5 +4818,25 @@
     "status": "error",
     "at": "2026-12-16T01:27:36.418Z",
     "retryAfter": "2026-12-17T01:27:36.418Z"
+  },
+  "ee-baltic-finnic-creation-myths": {
+    "status": "error",
+    "at": "2026-12-16T16:13:45.099Z",
+    "retryAfter": "2026-12-17T16:13:45.099Z"
+  },
+  "jp-akugyo": {
+    "status": "error",
+    "at": "2026-12-16T16:13:45.329Z",
+    "retryAfter": "2026-12-17T16:13:45.329Z"
+  },
+  "jp-aka-manto": {
+    "status": "error",
+    "at": "2026-12-16T16:13:45.654Z",
+    "retryAfter": "2026-12-17T16:13:45.654Z"
+  },
+  "jp-jikininki": {
+    "status": "error",
+    "at": "2026-12-16T16:13:46.363Z",
+    "retryAfter": "2026-12-17T16:13:46.363Z"
   }
 }
