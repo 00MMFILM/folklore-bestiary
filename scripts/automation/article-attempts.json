@@ -4798,5 +4798,25 @@
     "status": "generated",
     "at": "2026-12-14T23:10:14.097Z",
     "retryAfter": "2026-12-15T23:10:14.097Z"
+  },
+  "it-acestes": {
+    "status": "error",
+    "at": "2026-12-16T01:27:34.604Z",
+    "retryAfter": "2026-12-17T01:27:34.604Z"
+  },
+  "gr-alcestis": {
+    "status": "error",
+    "at": "2026-12-16T01:27:36.145Z",
+    "retryAfter": "2026-12-17T01:27:36.145Z"
+  },
+  "gr-aesacus": {
+    "status": "error",
+    "at": "2026-12-16T01:27:36.282Z",
+    "retryAfter": "2026-12-17T01:27:36.282Z"
+  },
+  "gr-athena-phevos-and-proteas": {
+    "status": "error",
+    "at": "2026-12-16T01:27:36.418Z",
+    "retryAfter": "2026-12-17T01:27:36.418Z"
   }
 }
