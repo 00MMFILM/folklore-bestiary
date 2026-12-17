@@ -4838,5 +4838,25 @@
     "status": "error",
     "at": "2026-12-16T16:13:46.363Z",
     "retryAfter": "2026-12-17T16:13:46.363Z"
+  },
+  "jp-mazoku": {
+    "status": "error",
+    "at": "2026-12-17T11:54:00.267Z",
+    "retryAfter": "2026-12-18T11:54:00.267Z"
+  },
+  "cn-erlang-shen": {
+    "status": "error",
+    "at": "2026-12-17T11:54:00.469Z",
+    "retryAfter": "2026-12-18T11:54:00.469Z"
+  },
+  "mn-erlik": {
+    "status": "error",
+    "at": "2026-12-17T11:54:00.959Z",
+    "retryAfter": "2026-12-18T11:54:00.959Z"
+  },
+  "ph-bal-bal": {
+    "status": "thin",
+    "at": "2026-12-17T11:54:01.603Z",
+    "retryAfter": "2026-12-24T11:54:01.603Z"
   }
 }
