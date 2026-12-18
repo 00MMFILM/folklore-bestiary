@@ -1,13 +1,13 @@
 {
-  "lastRun": "2026-12-17T11:30:55.860Z",
-  "runs": 35,
+  "lastRun": "2026-12-18T11:01:35.882Z",
+  "runs": 36,
   "lastProductiveRun": "2026-12-16T01:05:28.438Z",
-  "zeroStreak": 2,
+  "zeroStreak": 3,
   "lastResult": {
     "attempted": 1,
     "generated": 0,
     "errors": 1,
     "remaining": 10
   },
-  "runUrl": "https://github.com/00MMFILM/folklore-bestiary/actions/runs/50042576881"
+  "runUrl": "https://github.com/00MMFILM/folklore-bestiary/actions/runs/50281315706"
 }
