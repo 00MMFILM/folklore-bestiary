@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 
 type GuideLocale = "en" | "ko";
 const GUIDE_ID = "korean-folklore";
-const RELEASE_URL = "https://www.threads.com/@mythoriaworldatlas";
+const PURCHASE_URL = "https://leechan0415.itch.io/korean-folklore-beyond-the-screen";
 
 function record(name: string, locale: GuideLocale, action: string) {
   try {
@@ -32,8 +32,8 @@ export function GuideDownloadLink({ locale, className, children }: { locale: Gui
   return <a href="/samples/korean-folklore-preview.pdf" download="korean-folklore-preview.pdf" className={className} onClick={() => record("guide_preview_click", locale, "download_click")}>{children}</a>;
 }
 
-export function GuideReleaseLink({ locale, className, children }: { locale: GuideLocale; className?: string; children: ReactNode }) {
-  return <a href={RELEASE_URL} target="_blank" rel="noopener noreferrer" className={className} onClick={() => record("guide_release_click", locale, "outbound_click")}>{children}</a>;
+export function GuidePurchaseLink({ locale, placement, className, children }: { locale: GuideLocale; placement: "hero" | "full_guide"; className?: string; children: ReactNode }) {
+  return <a href={PURCHASE_URL} target="_blank" rel="noopener noreferrer" className={className} onClick={() => record("guide_purchase_click", locale, `${placement}_outbound_click`)}>{children}</a>;
 }
 
 export function GuideShareButton({ locale, url, className }: { locale: GuideLocale; url: string; className?: string }) {
