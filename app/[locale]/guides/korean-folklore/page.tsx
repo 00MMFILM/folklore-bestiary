@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { isValidLocale } from "@/lib/i18n";
-import { GuideDownloadLink, GuideReleaseLink, GuideShareButton, GuideView } from "@/components/GuideActions";
+import { GuideDownloadLink, GuidePurchaseLink, GuideShareButton, GuideView } from "@/components/GuideActions";
 import guideData from "@/content/guides/korean-folklore.json";
 import styles from "./guide.module.css";
 
@@ -48,6 +48,7 @@ export default async function KoreanFolkloreGuide({ params }: { params: Promise<
   if (!preview) notFound();
   const sources = guide.sources.filter((source) => preview.sourceIds.includes(source.id));
   const title = ko ? "화면 너머의\n한국 설화" : "Korean folklore.\nBeyond the screen.";
+  const purchaseLabel = ko ? "전체 영문 가이드 구매 · $5" : "Get the full guide · $5";
   const downloadLabel = ko ? "무료 영문 미리보기 PDF" : "Download the free preview";
 
   return <div className={styles.page} lang={locale}>
@@ -65,9 +66,9 @@ export default async function KoreanFolkloreGuide({ params }: { params: Promise<
           <h1 id="guide-title">{title.split("\n").map((line) => <span key={line}>{line}</span>)}</h1>
           <p className={styles.lede}>{ko ? "드라마에서 만난 이름들이 궁금해졌다면. 도깨비의 장난, 여우의 구슬, 저승으로 가는 길을 따라 한국 설화를 읽습니다." : "A familiar name on screen. A much older story behind it. Follow six figures into a world of bargains, transformations and journeys beyond this life."}</p>
           <p className={styles.languageNote}>{ko ? "가이드 본문과 PDF는 영어입니다. 이 페이지는 한국어 소개와 영문 도깨비 미리보기를 제공합니다." : "An English-language introduction for the folklore-curious. No background knowledge needed."}</p>
-          <div className={styles.actions}><GuideDownloadLink locale={locale} className={styles.primary}>{downloadLabel}<span aria-hidden="true">↓</span></GuideDownloadLink><a className={styles.textLink} href="#dokkaebi-preview">{ko ? "웹에서 먼저 읽기" : "Read a little first"}<span aria-hidden="true">↘</span></a></div>
+          <div className={styles.actions}><GuidePurchaseLink locale={locale} placement="hero" className={styles.primary}>{purchaseLabel}<span aria-hidden="true">↗</span></GuidePurchaseLink><GuideDownloadLink locale={locale} className={styles.textLink}>{downloadLabel}<span aria-hidden="true">↓</span></GuideDownloadLink><a className={styles.textLink} href="#dokkaebi-preview">{ko ? "웹에서 먼저 읽기" : "Read a little first"}<span aria-hidden="true">↘</span></a></div>
           <p className={styles.small}>{ko ? "도깨비 미리보기와 읽는 방법 · 가입 없이 무료" : "Dokkaebi preview & reading notes · Free, no sign-up"}</p>
-          <div className={styles.edition}><span>FIELD NOTES / 01</span><span>{ko ? "전체 가이드 출시 준비 중" : "Full guide in preparation"}</span></div>
+          <div className={styles.edition}><span>FIELD NOTES / 01</span><span>{ko ? "전체 영문 가이드 판매 중" : "Full guide available"}</span></div>
         </div>
         <figure className={styles.atlas}>
           <Image src="/guides/korean-folklore/atlas.png" width={1024} height={1536} alt={ko ? "도깨비, 구미호, 저승사자, 불가사리, 해태, 이무기를 그린 여섯 칸의 편집 삽화" : "Six editorial illustrations: Dokkaebi, Gumiho, Jeoseung Saja, Bulgasari, Haetae and Imugi"} sizes="(max-width: 760px) 92vw, 43vw" priority />
@@ -81,7 +82,7 @@ export default async function KoreanFolkloreGuide({ params }: { params: Promise<
       </section>
 
       <section className={styles.contents} aria-labelledby="contents-title">
-        <div className={styles.sectionHeading}><div><p className={styles.sectionNumber}>02 / {ko ? "여섯 존재" : "The six figures"}</p><h2 id="contents-title">{ko ? "어디서 시작할까요?" : "Who will you meet?"}</h2></div><p>{ko ? "전체 가이드에서 다룰 여섯 존재입니다. 이름을 누르면 기존 도감 항목으로 이동합니다." : "The six subjects of the full guide. Follow a name to its existing bestiary entry."}</p></div>
+        <div className={styles.sectionHeading}><div><p className={styles.sectionNumber}>02 / {ko ? "여섯 존재" : "The six figures"}</p><h2 id="contents-title">{ko ? "어디서 시작할까요?" : "Who will you meet?"}</h2></div><p>{ko ? "전체 가이드에 수록된 여섯 존재입니다. 이름을 누르면 기존 도감 항목으로 이동합니다." : "The six subjects of the full guide. Follow a name to its existing bestiary entry."}</p></div>
         <div className={styles.entries}>{guide.entries.map((entry, index) => <article className={styles.entry} key={entry.id} lang="en"><span className={styles.entryNumber}>{String(index + 1).padStart(2, "0")}</span><div><p className={styles.kind}>{entry.kind}</p><h3><Link href={`/${locale}/creatures/${entry.id.startsWith("kr-") ? entry.id : `kr-${entry.id}`}`}>{entry.english}<span aria-hidden="true">↗</span></Link></h3><p className={styles.korean} lang="ko">{entry.korean}</p><p className={styles.tagline}>{entry.tagline}</p><p className={styles.summary}>{entry.summary}</p></div></article>)}</div>
       </section>
 
@@ -92,7 +93,7 @@ export default async function KoreanFolkloreGuide({ params }: { params: Promise<
         </article>
       </section>
 
-      <section className={styles.fullGuide} aria-labelledby="full-title"><div><p className={styles.sectionNumber}>04 / {ko ? "다음 장" : "The next chapter"}</p><h2 id="full-title">{ko ? "더 깊이 읽는\n여섯 개의 이야기." : "Six figures.\nMore to discover."}</h2><p className={styles.bookTitle} lang="en">{guide.title}</p><p lang="en">{guide.subtitle}</p></div><div><p>{ko ? "전체 영문 가이드는 여섯 존재의 이야기, 전승의 차이, 화면 속 표현을 읽는 관점, 용어 설명과 출처를 함께 담도록 준비하고 있습니다." : "The full English guide brings together all six entries, variations in the traditions, ways to read their screen appearances, a glossary and source notes."}</p><ul className={styles.includes}><li>{ko ? "여섯 존재의 소개와 맥락" : "Six illustrated introductions"}</li><li>{ko ? "전승과 현대 해석을 구분하는 설명" : "Tradition, variation and modern interpretation"}</li><li>{ko ? "다시 찾아볼 수 있는 출처와 용어" : "Sources to follow and terms to keep"}</li></ul><p className={styles.availability}>{ko ? "전체 가이드는 아직 판매하지 않습니다. 가격과 출시일은 확정되지 않았습니다. 현재 받을 수 있는 파일은 무료 미리보기입니다." : "The full guide is not on sale yet. Price and release date are not confirmed. The available download is the free preview."}</p><GuideReleaseLink locale={locale} className={styles.primary}>{ko ? "Threads에서 출시 소식 보기" : "Follow release updates"}<span aria-hidden="true">↗</span></GuideReleaseLink><p className={styles.small}>{ko ? "@mythoriaworldatlas · 새 탭에서 열립니다" : "@mythoriaworldatlas on Threads · Opens in a new tab"}</p></div></section>
+      <section className={styles.fullGuide} aria-labelledby="full-title"><div><p className={styles.sectionNumber}>04 / {ko ? "다음 장" : "The next chapter"}</p><h2 id="full-title">{ko ? "더 깊이 읽는\n여섯 개의 이야기." : "Six figures.\nMore to discover."}</h2><p className={styles.bookTitle} lang="en">{guide.title}</p><p lang="en">{guide.subtitle}</p></div><div><p>{ko ? "전체 영문 가이드는 여섯 존재의 이야기, 전승의 차이, 화면 속 표현을 읽는 관점, 용어 설명과 출처를 함께 담았습니다." : "The full English guide brings together all six entries, variations in the traditions, ways to read their screen appearances, a glossary and source notes."}</p><ul className={styles.includes}><li>{ko ? "여섯 존재의 소개와 맥락" : "Six illustrated introductions"}</li><li>{ko ? "전승과 현대 해석을 구분하는 설명" : "Tradition, variation and modern interpretation"}</li><li>{ko ? "다시 찾아볼 수 있는 출처와 용어" : "Sources to follow and terms to keep"}</li></ul><p className={styles.availability}>{ko ? "25페이지 영문 삽화 PDF와 수정 가능한 HTML 스토리 카드 6종을 $5에 구매할 수 있습니다." : "Get the 25-page illustrated English PDF and six editable HTML story cards for $5."}</p><GuidePurchaseLink locale={locale} placement="full_guide" className={styles.primary}>{purchaseLabel}<span aria-hidden="true">↗</span></GuidePurchaseLink><p className={styles.small}>{ko ? "itch.io에서 구매 · 새 탭에서 열립니다" : "Purchase on itch.io · Opens in a new tab"}</p></div></section>
 
       <section className={styles.editorial} aria-labelledby="editorial-title"><p className={styles.sectionNumber}>05 / {ko ? "편집 노트" : "How this was made"}</p><div><h2 id="editorial-title">{ko ? "이야기와 출처 사이에서" : "Curiosity, with a paper trail."}</h2><p lang="en">{guide.editorialNote}</p><p>{ko ? "글과 현대 편집 삽화는 AI의 도움을 받아 제작했습니다. 이 가이드는 어느 박물관의 공식 출판물도 아니며, 삽화는 역사적 모습을 확정하는 자료가 아닙니다." : "Text and contemporary editorial illustrations were developed with AI assistance. This is an independent guide, not an official museum publication; its illustrations do not establish a definitive historical appearance."}</p><GuideShareButton locale={locale} url={route(locale)} className={styles.textLink} /></div></section>
     </main>
