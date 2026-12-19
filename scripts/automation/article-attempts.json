@@ -4878,5 +4878,25 @@
     "status": "error",
     "at": "2026-12-18T11:31:32.442Z",
     "retryAfter": "2026-12-19T11:31:32.442Z"
+  },
+  "iq-dimmeku": {
+    "status": "error",
+    "at": "2026-12-19T10:56:04.052Z",
+    "retryAfter": "2026-12-20T10:56:04.052Z"
+  },
+  "iq-kilili": {
+    "status": "error",
+    "at": "2026-12-19T10:56:04.093Z",
+    "retryAfter": "2026-12-20T10:56:04.093Z"
+  },
+  "iq-namtar": {
+    "status": "error",
+    "at": "2026-12-19T10:56:04.786Z",
+    "retryAfter": "2026-12-20T10:56:04.786Z"
+  },
+  "gb-double-headed-serpent": {
+    "status": "error",
+    "at": "2026-12-19T10:56:06.094Z",
+    "retryAfter": "2026-12-20T10:56:06.094Z"
   }
 }
