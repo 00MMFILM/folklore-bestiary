@@ -4898,5 +4898,25 @@
     "status": "error",
     "at": "2026-12-19T10:56:06.094Z",
     "retryAfter": "2026-12-20T10:56:06.094Z"
+  },
+  "ie-bean-nighe": {
+    "status": "error",
+    "at": "2026-12-20T11:00:40.002Z",
+    "retryAfter": "2026-12-21T11:00:40.002Z"
+  },
+  "ie-cat-sith": {
+    "status": "error",
+    "at": "2026-12-20T11:00:40.122Z",
+    "retryAfter": "2026-12-21T11:00:40.122Z"
+  },
+  "ie-latoon-fairy-bush": {
+    "status": "error",
+    "at": "2026-12-20T11:00:40.544Z",
+    "retryAfter": "2026-12-21T11:00:40.544Z"
+  },
+  "ie-the-greek-princess-and-the-young-gardener": {
+    "status": "error",
+    "at": "2026-12-20T11:00:41.298Z",
+    "retryAfter": "2026-12-21T11:00:41.298Z"
   }
 }
