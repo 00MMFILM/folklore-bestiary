@@ -4978,5 +4978,35 @@
     "status": "error",
     "at": "2026-12-23T12:35:10.949Z",
     "retryAfter": "2026-12-24T12:35:10.949Z"
+  },
+  "es-cuegle": {
+    "status": "thin",
+    "at": "2026-12-24T12:43:25.267Z",
+    "retryAfter": "2026-12-31T12:43:25.267Z"
+  },
+  "es-hombre-gato": {
+    "status": "thin",
+    "at": "2026-12-24T12:43:25.957Z",
+    "retryAfter": "2026-12-31T12:43:25.957Z"
+  },
+  "es-the-sprig-of-rosemary": {
+    "status": "error",
+    "at": "2026-12-24T12:43:27.444Z",
+    "retryAfter": "2026-12-25T12:43:27.444Z"
+  },
+  "us-horned-serpent": {
+    "status": "error",
+    "at": "2026-12-24T12:43:27.598Z",
+    "retryAfter": "2026-12-25T12:43:27.598Z"
+  },
+  "us-barometer-question": {
+    "status": "error",
+    "at": "2026-12-24T12:43:28.506Z",
+    "retryAfter": "2026-12-25T12:43:28.506Z"
+  },
+  "us-the-princess-that-wore-a-rabbit-skin-dress": {
+    "status": "error",
+    "at": "2026-12-24T12:43:28.971Z",
+    "retryAfter": "2026-12-25T12:43:28.971Z"
   }
 }
