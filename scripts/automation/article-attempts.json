@@ -5008,5 +5008,30 @@
     "status": "error",
     "at": "2026-12-24T12:43:28.971Z",
     "retryAfter": "2026-12-25T12:43:28.971Z"
+  },
+  "pe-willka-raymi": {
+    "status": "thin",
+    "at": "2026-12-25T12:31:14.339Z",
+    "retryAfter": "2027-01-01T12:31:14.339Z"
+  },
+  "tt-lagahoo": {
+    "status": "error",
+    "at": "2026-12-25T12:31:14.410Z",
+    "retryAfter": "2026-12-26T12:31:14.410Z"
+  },
+  "pe-mama-killa": {
+    "status": "error",
+    "at": "2026-12-25T12:31:15.788Z",
+    "retryAfter": "2026-12-26T12:31:15.788Z"
+  },
+  "au-wihwin": {
+    "status": "thin",
+    "at": "2026-12-25T12:31:16.429Z",
+    "retryAfter": "2027-01-01T12:31:16.429Z"
+  },
+  "nz-kumi-lizard": {
+    "status": "thin",
+    "at": "2026-12-25T12:31:17.444Z",
+    "retryAfter": "2027-01-01T12:31:17.444Z"
   }
 }
