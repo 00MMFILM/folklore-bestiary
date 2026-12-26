@@ -5033,5 +5033,25 @@
     "status": "thin",
     "at": "2026-12-25T12:31:17.444Z",
     "retryAfter": "2027-01-01T12:31:17.444Z"
+  },
+  "lb-shalim": {
+    "status": "error",
+    "at": "2026-12-26T11:51:01.889Z",
+    "retryAfter": "2026-12-27T11:51:01.889Z"
+  },
+  "lv-lemures": {
+    "status": "error",
+    "at": "2026-12-26T11:51:02.139Z",
+    "retryAfter": "2026-12-27T11:51:02.139Z"
+  },
+  "jp-raiju": {
+    "status": "error",
+    "at": "2026-12-26T11:51:02.836Z",
+    "retryAfter": "2026-12-27T11:51:02.836Z"
+  },
+  "jp-futakuchi-onna": {
+    "status": "error",
+    "at": "2026-12-26T11:51:03.575Z",
+    "retryAfter": "2026-12-27T11:51:03.575Z"
   }
 }
