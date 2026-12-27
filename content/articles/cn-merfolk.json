@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Merfolk",
+ "sourceLang": "en",
+ "sourceChars": 9209,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Merfolk",
+ "generatedAt": "2026-12-27T11:58:08.538Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Merfolk, 또는 Merpeople은 전설적인 수중 거주자이자 인간과 유사한 존재로, 세계 여러 지역의 민속과 신화에서 나타난다. 이들은 일반적으로 인어, 사이렌, 세카리아 등과 같은 깊은 물속에 사는 인간형 생물로 묘사된다. 영어에서 여성 merfolk는 인어(mermaid)라고 불리며, 남성 merfolk는 인어(merman)라고 불린다. 이야기의 내용에 따라 이들은 추하거나 아름답게 묘사될 수 있다.",
+   "variants": "",
+   "culture": "Merfolk는 Dungeons & Dragons와 같은 판타지 게임에서 수중에 사는 인간형 종족으로 등장한다. Magic: The Gathering과 Spectromancer에서도 물고기와 유사한 특성을 가진 인간형 수중 생물로 묘사된다. 애니메이션 One Piece에서는 Merfolk가 다양한 종족 중 하나로 등장하며, 물속에 사는 두 가지 유형 중 하나이다. Monster Musume에서는 Meroune Lorelei라는 고딕 로리타 의상을 입은 인어 공주가 등장하며, 물속에 있을 때 휠체어를 사용한다. Trolls World Tour에 등장하는 Techno Trolls는 인어와 유사한 외모를 가지고 있지만, 다른 트롤 종족처럼 육지에서도 살아갈 수 있다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Merfolk, or Merpeople, are legendary underwater dwellers and humanoid beings that appear in folklore and mythology from various regions of the world. They are generally depicted as human-like creatures living in deep waters, such as mermaids, sirens, and seacreatures. In English, female merfolk are called mermaids, while male merfolk are referred to as mermen. Depending on the story, they can be described as either ugly or beautiful.",
+   "variants": "",
+   "culture": "Merfolk appear as humanoid species living underwater in fantasy games like Dungeons & Dragons. They are also depicted as humanoid aquatic creatures with fish-like characteristics in Magic: The Gathering and Spectromancer. In the anime One Piece, Merfolk are featured as one of the various races and are one of the two types that live underwater. In Monster Musume, a mermaid princess named Meroune Lorelei, dressed in a gothic lolita outfit, is introduced, and she uses a wheelchair when underwater. The Techno Trolls in Trolls World Tour have a similar appearance to mermaids but can live on land like other troll species."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "美人鱼（Merfolk）或美人族（Merpeople）是传说中的水下居民，类似于人类的存在，出现在世界各地的民俗和神话中。它们通常被描绘为生活在深水中的人形生物，如人鱼（mermaid）、塞壬（siren）、塞卡里亚（sekarian）等。在英语中，女性美人鱼被称为人鱼（mermaid），男性美人鱼被称为人鱼（merman）。根据故事的内容，它们可以被描绘得丑陋或美丽。",
+   "variants": "",
+   "culture": "美人鱼作为生活在水中的人形种族出现在《龙与地下城》（Dungeons & Dragons）等幻想游戏中。在《万智牌》（Magic: The Gathering）和《光谱法师》（Spectromancer）中，它们也被描绘为具有鱼类特征的人形水下生物。在动画《海贼王》（One Piece）中，美人鱼作为多种族之一出现，是生活在水中的两种类型之一。在《怪物娘》（Monster Musume）中，出现了一位名为梅露娜·洛蕾莱（Meroune Lorelei）的穿着哥特式洛丽塔服装的人鱼公主，她在水中时使用轮椅。在《 trolls 世界巡演》（Trolls World Tour）中出现的科技巨魔（Techno Trolls）具有类似人鱼的外貌，但像其他巨魔种族一样也能在陆地上生存。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "マーフォーク（Merfolk）、またはマーピープル（Merpeople）は、伝説的な水中居住者であり、人間に似た存在で、世界のさまざまな地域の民俗や神話に登場します。彼らは一般的に人魚（にんぎょ）、サイレン、セカリアなどの深い水の中に住む人型生物として描かれます。英語では女性のマーフォークは人魚（mermaid）と呼ばれ、男性のマーフォークは人魚（merman）と呼ばれます。物語の内容によって、彼らは醜いまたは美しいと描写されることがあります。",
+   "variants": "",
+   "culture": "マーフォークは『ダンジョンズ＆ドラゴンズ』（Dungeons & Dragons）などのファンタジーゲームにおいて、水中に住む人型種族として登場します。『マジック：ザ・ギャザリング』（Magic: The Gathering）や『スペクトロマンサー』（Spectromancer）でも、魚に似た特性を持つ人型水中生物として描かれています。アニメ『ワンピース』（One Piece）では、マーフォークがさまざまな種族の一つとして登場し、水中に住む二つのタイプのうちの一つです。『モンスター娘のいる日常』（Monster Musume）では、マルーン・ロレライ（Meroune Lorelei）というゴシックロリータの衣装を着た人魚の姫が登場し、水中にいるときは車椅子を使用します。『トロールズ ワールドツアー』（Trolls World Tour）に登場するテクノトロール（Techno Trolls）は人魚に似た外見を持っていますが、他のトロール種族のように陸上でも生きることができます。"
+  }
+ }
+}

@@ -5053,5 +5053,155 @@
     "status": "error",
     "at": "2026-12-26T11:51:03.575Z",
     "retryAfter": "2026-12-27T11:51:03.575Z"
+  },
+  "jp-gazu-hyakki-tsurezure-bukuro": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:07.151Z",
+    "retryAfter": "2026-12-28T11:58:07.151Z"
+  },
+  "cn-merfolk": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:08.539Z",
+    "retryAfter": "2026-12-28T11:58:08.539Z"
+  },
+  "id-suanggi": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:09.853Z",
+    "retryAfter": "2026-12-28T11:58:09.853Z"
+  },
+  "id-antaboga": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:11.482Z",
+    "retryAfter": "2026-12-28T11:58:11.482Z"
+  },
+  "sa-zaratan": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:19.562Z",
+    "retryAfter": "2026-12-28T11:58:19.562Z"
+  },
+  "de-devil-s-grandmother": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:25.544Z",
+    "retryAfter": "2026-12-28T11:58:25.544Z"
+  },
+  "ie-abhartach": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:25.872Z",
+    "retryAfter": "2026-12-28T11:58:25.872Z"
+  },
+  "sa-iblis": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:26.504Z",
+    "retryAfter": "2026-12-28T11:58:26.504Z"
+  },
+  "no-buttercup-fairy-tale": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:34.165Z",
+    "retryAfter": "2026-12-28T11:58:34.165Z"
+  },
+  "gr-gryneus": {
+    "status": "thin",
+    "at": "2026-12-27T11:58:34.949Z",
+    "retryAfter": "2027-01-03T11:58:34.949Z"
+  },
+  "ru-firedrake-folklore": {
+    "status": "thin",
+    "at": "2026-12-27T11:58:35.654Z",
+    "retryAfter": "2027-01-03T11:58:35.654Z"
+  },
+  "ro-solomonari": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:36.024Z",
+    "retryAfter": "2026-12-28T11:58:36.024Z"
+  },
+  "sct-how-ian-direach-got-the-blue-falcon": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:36.068Z",
+    "retryAfter": "2026-12-28T11:58:36.068Z"
+  },
+  "ru-maruda-slavic-demon": {
+    "status": "thin",
+    "at": "2026-12-27T11:58:37.067Z",
+    "retryAfter": "2027-01-03T11:58:37.067Z"
+  },
+  "gh-mebege": {
+    "status": "thin",
+    "at": "2026-12-27T11:58:38.554Z",
+    "retryAfter": "2027-01-03T11:58:38.554Z"
+  },
+  "al-ora-mythology": {
+    "status": "rejected",
+    "at": "2026-12-27T11:58:39.049Z",
+    "retryAfter": "2027-01-03T11:58:39.049Z"
+  },
+  "se-the-giant-who-had-no-heart-in-his-body": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:39.117Z",
+    "retryAfter": "2026-12-28T11:58:39.117Z"
+  },
+  "us-ball-tailed-cat": {
+    "status": "thin",
+    "at": "2026-12-27T11:58:39.974Z",
+    "retryAfter": "2027-01-03T11:58:39.974Z"
+  },
+  "jm-madre-de-aguas": {
+    "status": "thin",
+    "at": "2026-12-27T11:58:41.392Z",
+    "retryAfter": "2027-01-03T11:58:41.392Z"
+  },
+  "tt-mama-d-leau": {
+    "status": "thin",
+    "at": "2026-12-27T11:58:42.103Z",
+    "retryAfter": "2027-01-03T11:58:42.103Z"
+  },
+  "us-amemasu": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:47.039Z",
+    "retryAfter": "2026-12-28T11:58:47.039Z"
+  },
+  "ru-slavic-dragon": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:50.676Z",
+    "retryAfter": "2026-12-28T11:58:50.676Z"
+  },
+  "nz-tikokura": {
+    "status": "thin",
+    "at": "2026-12-27T11:58:51.393Z",
+    "retryAfter": "2027-01-03T11:58:51.393Z"
+  },
+  "br-capelobo": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:51.571Z",
+    "retryAfter": "2026-12-28T11:58:51.571Z"
+  },
+  "jp-aoandon": {
+    "status": "thin",
+    "at": "2026-12-27T11:58:52.157Z",
+    "retryAfter": "2027-01-03T11:58:52.157Z"
+  },
+  "us-little-catskin": {
+    "status": "generated",
+    "at": "2026-12-27T11:58:53.978Z",
+    "retryAfter": "2026-12-28T11:58:53.978Z"
+  },
+  "au-queensland-tiger": {
+    "status": "generated",
+    "at": "2026-12-27T11:59:01.586Z",
+    "retryAfter": "2026-12-28T11:59:01.586Z"
+  },
+  "in-kaliya": {
+    "status": "generated",
+    "at": "2026-12-27T11:59:04.259Z",
+    "retryAfter": "2026-12-28T11:59:04.259Z"
+  },
+  "in-ghatotkacha": {
+    "status": "generated",
+    "at": "2026-12-27T11:59:07.227Z",
+    "retryAfter": "2026-12-28T11:59:07.227Z"
+  },
+  "jp-hungry-ghost": {
+    "status": "generated",
+    "at": "2026-12-27T11:59:09.614Z",
+    "retryAfter": "2026-12-28T11:59:09.614Z"
   }
 }

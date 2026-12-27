@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Amemasu",
+ "sourceLang": "en",
+ "sourceChars": 2233,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Amemasu",
+ "generatedAt": "2026-12-27T11:58:47.039Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "아메마스(雨鱒, 아메마스)는 아이누 민속에서 등장하는 거대한 고래 또는 물고기와 같은 생물이다. 홋카이도의 마슈 호수와 시코쓰 호수에는 가장 큰 아메마스가 살고 있으며, 일본 본토의 북부 지역의 호수에도 작은 아메마스가 서식한다고 전해진다. 아메마스는 배를 전복시키고, 지진을 일으키며, 기타 자연 재해를 초래하는 것으로 알려져 있다. 아메마스는 인간의 모습을 취할 수 있으며, 보통 아름다운 여성의 형태로 나타나 젊은 남성들을 유혹하여 죽음으로 이끈다고 한다. 이들의 피부는 차갑고 축축하여 물고기 피부와 유사하며, 이는 아메마스가 인간 형태일 때 식별할 수 있는 방법이 된다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Amemasu (雨鱒, Amemasu) is a giant whale or fish-like creature that appears in Ainu folklore. The largest Amemasu is said to inhabit Lake Mashu and Lake Shikotsu in Hokkaido, while smaller Amemasu are believed to reside in lakes in the northern regions of the Japanese mainland. Amemasu is known to capsize boats, cause earthquakes, and bring about other natural disasters. It can take on a human form, usually appearing as a beautiful woman who lures young men to their deaths. Their skin is cold and damp, resembling that of a fish, which serves as a way to identify Amemasu when in human form.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "阿梅马斯（雨鳟，Ameamasu）是阿伊努（Ainu）民俗中出现的巨大鲸鱼或鱼类生物。北海道的玛修湖（Mashu）和支笏湖（Shikotsu）中生活着最大的阿梅马斯，而日本本土北部地区的湖泊中也传说有小型阿梅马斯。阿梅马斯被认为能够翻覆船只，引发地震，并导致其他自然灾害。阿梅马斯可以采取人类的形态，通常以美丽女性的形象出现，诱惑年轻男性走向死亡。她们的皮肤冰冷潮湿，类似鱼类的皮肤，这成为识别阿梅马斯人形的一个方法。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "アメマス（雨鱒、アメマス）はアイヌ民俗に登場する巨大なクジラまたは魚のような生物である。北海道のマシュ湖とシコツ湖には最も大きなアメマスが住んでおり、日本本土の北部地域の湖にも小さなアメマスが生息していると伝えられている。アメマスは船をひっくり返し、地震を引き起こし、その他の自然災害を引き起こすことで知られている。アメマスは人間の姿を取ることができ、通常は美しい女性の形で現れ、若い男性を誘惑して死に導くと言われている。彼らの肌は冷たく湿っており、魚の皮に似ているため、アメマスが人間の形をしているときに識別する方法となる。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

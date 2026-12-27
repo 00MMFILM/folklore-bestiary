@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Capelobo",
+ "sourceLang": "en",
+ "sourceChars": 3186,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Capelobo",
+ "generatedAt": "2026-12-27T11:58:51.571Z",
+ "locales": {
+  "ko": {
+   "origin": "Capelobo는 브라질 신화에서 유래한 테리안트로픽 생물로, 지역에 따라 길고 뾰족한 주둥이를 가진 돼지, 개 또는 거대한 개미핥기와 같은 형태로 묘사된다. 이 전설은 파라주와 마라냥주에서 전해진다.",
+   "legend": "Capelobo는 동물 형태와 인간 형태 두 가지로 존재한다고 전해진다. 동물 형태는 긴 검은 털을 가진 개미핥기와 비슷한 모습으로, 둥근 발을 가지고 있다. 인간 형태는 나이가 많은 인디오가 이 괴물로 변신한다는 믿음이 있으며, 전해지는 이야기에서는 Mapinguari 또는 Quibungo와 유사하다고 묘사된다. Capelobo는 사람을 잡아먹는 것으로 두려움의 대상이며, 특히 혈액을 빨아먹고 뇌를 먹는 것으로 알려져 있다. 이 생물은 밤에 숲을 돌아다니며 새끼 강아지와 고양이를 낚아채는 것으로도 유명하다.",
+   "variants": "마라냥주에서는 Cupelobo라는 이름으로 알려져 있으며, 거대한 개미핥기의 주둥이를 가진 것으로 전해진다. 이 버전은 털이 많은 인간 같은 몸체를 가졌는지, 털이 많은 타피르 같은 몸체를 가졌는지에 대한 의견이 분분하다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Capelobo is a therianthropic creature originating from Brazilian mythology, described in various regions as resembling a pig, dog, or giant anteater with a long, pointed snout. This legend is passed down in Pará and Maranhão.",
+   "legend": "Capelobo is said to exist in two forms: animal and human. The animal form resembles an anteater with long black fur and has round feet. The human form is believed to be an elderly Indian who transforms into this monster, and in the stories told, it is described as similar to Mapinguari or Quibungo. Capelobo is feared for its habit of eating people, particularly known for sucking blood and consuming brains. This creature is also famous for roaming the forests at night, snatching up puppies and kittens.",
+   "variants": "In Maranhão, it is known by the name Cupelobo and is said to have the snout of a giant anteater. There are differing opinions on whether this version has a hairy human-like body or a hairy tapir-like body.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "Capelobo是源于巴西神话的兽人类生物，根据地区的不同，它被描述为拥有长而尖的嘴的猪、狗或巨型食蚁兽。这一传说在帕拉州和马拉尼昂州流传。",
+   "legend": "据说Capelobo以动物形态和人类形态存在。动物形态类似于长着黑色毛发的食蚁兽，拥有圆形的脚。人类形态则相信是年长的印第安人变身为这种怪物，传说中的故事描述它与Mapinguari或Quibungo相似。Capelobo因捕食人类而成为恐惧的对象，特别是以吸食血液和吃脑闻名。这种生物在夜间游荡于森林中，以捕捉小狗和小猫而闻名。",
+   "variants": "在马拉尼昂州，它被称为Cupelobo，传说中拥有巨型食蚁兽的嘴。关于这个版本是否拥有毛茸茸的人类身体或毛茸茸的貘身体，意见不一。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "Capeloboはブラジルの神話に由来するテリアントロピック生物で、地域によっては長く尖った口を持つ豚、犬、または巨大なアリクイのような形で描かれています。この伝説はパラ州とマラニャン州で伝えられています。",
+   "legend": "Capeloboは動物の形と人間の形の二つの形態で存在すると伝えられています。動物の形は長い黒い毛を持つアリクイに似た姿で、丸い足を持っています。人間の形は年老いたインディオがこの怪物に変身するという信念があり、伝えられる物語ではMapinguariまたはQuibungoに似ていると描写されています。Capeloboは人を捕まえて食べることで恐れられており、特に血を吸い、脳を食べることで知られています。この生物は夜に森を徘徊し、子犬や猫を捕まえることで有名です。",
+   "variants": "マラニャン州ではCupeloboという名前で知られており、巨大なアリクイの口を持つと伝えられています。このバージョンは毛のある人間のような体を持っているのか、毛のあるタピールのような体を持っているのかについて意見が分かれています。",
+   "culture": ""
+  }
+ }
+}

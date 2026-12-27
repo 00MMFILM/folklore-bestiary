@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Queensland tiger",
+ "sourceLang": "en",
+ "sourceChars": 6056,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Queensland%20tiger",
+ "generatedAt": "2026-12-27T11:59:01.586Z",
+ "locales": {
+  "ko": {
+   "origin": "퀸즐랜드 호랑이의 최초 문서화된 목격 보고는 1871년으로 거슬러 올라가며, 원주민 전통인 '야리'는 이보다 앞선 시기에 존재했다. 자연주의자 칼 룸홀츠는 1878년에 '야리'라는 이름으로 불리는 동물에 대한 설명을 남겼다. 그는 이 동물이 딩고와 비슷한 크기였으며, 다리가 짧고 꼬리가 길고 매우 사나운 성격을 가지고 있다고 기록했다. 룸홀츠는 이 동물이 나무에 오르는 능력이 뛰어나며, 주로 북부 퀸즐랜드의 작은 갈색 왈라비를 먹고 살았다고 전했다.",
+   "legend": "퀸즐랜드 호랑이는 호주 동부 퀸즐랜드 지역에 살고 있다고 전해지는 생물로, 원주민 이름인 '야리'로도 알려져 있다. 이 생물은 개 크기의 고양이와 비슷하며 줄무늬가 있고 긴 꼬리, 두드러진 앞니, 폭력적인 성격을 가진 것으로 묘사된다. 과거에는 대형 육식 유대류인 '틸라콜레오'의 생존자 또는 후손일 가능성이 제기되었으며, 또는 큰 야생 고양이의 변종일 수도 있다고 추측되었다.",
+   "variants": "엘리스 트라우튼은 1965년 '호주의 털이 있는 동물들'의 개정판에서 퀸즐랜드 호랑이가 사실상 틸라신의 본토 변종이라고 제안했다. 퀸즐랜드 호랑이와 틸라신에 대한 논의는 어느 정도 겹치는 부분이 있지만, 두 생물 간의 형태적 특징에서 일관된 차이가 관찰되었다.",
+   "culture": "틸라콜레오의 존재와 틸라신의 생존에 대한 이론은 내셔널 지오그래픽 채널과 동물 행성의 'Animal X'와 같은 여러 텔레비전 프로그램에서 다루어졌다. 1970년대에 자연주의자 제이니스 플렁킷은 '호랑이'의 목격 또는 사냥에 대한 100건 이상의 보고서를 수집했으며, 일부 작가들은 이 동물이 과거에 존재했다면 현재는 멸종했을 가능성이 있다고 믿고 있다."
+  },
+  "en": {
+   "origin": "The first documented sighting report of the Queensland Tiger dates back to 1871, and the Indigenous tradition known as 'Yari' existed prior to this. Naturalist Karl Lumholtz left a description of the animal referred to as 'Yari' in 1878. He recorded that this animal was similar in size to a dingo, had short legs, a long tail, and a very fierce temperament. Lumholtz reported that this animal had excellent climbing abilities and primarily fed on the small brown wallabies of northern Queensland.",
+   "legend": "The Queensland Tiger is said to inhabit the eastern Queensland region of Australia and is also known by the Indigenous name 'Yari'. This creature is described as being similar to a cat the size of a dog, with stripes, a long tail, prominent front teeth, and a violent temperament. In the past, it has been suggested that it could be a survivor or descendant of the large carnivorous marsupial 'Thylacoleo', or possibly a variant of a large wild cat.",
+   "variants": "Alice Trauhten proposed in the 1965 revised edition of 'Furry Animals of Australia' that the Queensland Tiger is essentially a mainland variant of the Thylacine. While there is some overlap in the discussion of the Queensland Tiger and the Thylacine, consistent differences in morphological characteristics have been observed between the two creatures.",
+   "culture": "The existence of Thylacoleo and theories about the survival of the Thylacine have been covered in various television programs such as the National Geographic Channel and Animal Planet's 'Animal X'. In the 1970s, naturalist Janice Plunkett collected over 100 reports of sightings or hunts of the 'Tiger', and some writers believe that if this animal existed in the past, it is likely extinct today."
+  },
+  "zh": {
+   "origin": "昆士兰虎的首次文献记录目击报告可以追溯到1871年，而土著传统的“雅里”（Yari）在此之前就已经存在。自然主义者卡尔·鲁姆霍尔茨（Carl Lumholtz）在1878年留下了对被称为“雅里”的动物的描述。他记录称这种动物与丁狗（Dingo）大小相似，腿短，尾巴长，性格非常凶猛。鲁姆霍尔茨还提到这种动物擅长爬树，主要以北昆士兰的小棕色袋鼠为食。",
+   "legend": "昆士兰虎被传说为生活在澳大利亚东部昆士兰地区的生物，也被称为土著名字“雅里”（Yari）。这种生物被描述为与狗大小相似的猫，具有条纹、长尾巴、突出的犬齿和暴力的性格。过去曾提出它可能是大型肉食性有袋类动物“蒂拉科利奥”（Thylacoleo）的幸存者或后代，或者可能是大型野生猫的变种。",
+   "variants": "埃莉斯·特劳顿（Ellis Troughton）在1965年修订版的《澳大利亚的毛茸茸动物》中提出昆士兰虎实际上是蒂拉辛（Thylacine）的本土变种。关于昆士兰虎和蒂拉辛的讨论在某种程度上有重叠，但在这两种生物的形态特征中观察到了明显的差异。",
+   "culture": "关于蒂拉科利奥的存在和蒂拉辛的生存理论在国家地理频道和动物星球的《Animal X》等多个电视节目中被讨论。1970年代，自然主义者贾尼斯·弗朗基特（Janice Plunkett）收集了关于“虎”的目击或猎杀的100多份报告，一些作者相信如果这种动物曾经存在，那么现在可能已经灭绝。"
+  },
+  "ja": {
+   "origin": "クイーンズランド・タイガーの最初の文書化された目撃報告は1871年に遡り、先住民の伝統である「ヤリ」はそれよりも前の時期に存在していた。自然主義者カール・ルームホルツは1878年に「ヤリ」と呼ばれる動物についての説明を残した。彼はこの動物がディンゴと同じくらいの大きさで、足が短く尾が長く非常に凶暴な性格を持っていると記録した。ルームホルツはこの動物が木に登る能力に優れており、主に北部クイーンズランドの小さな茶色のワラビーを食べて生活していたと伝えた。",
+   "legend": "クイーンズランド・タイガーはオーストラリア東部クイーンズランド地域に生息しているとされる生物で、先住民の名前である「ヤリ」とも知られている。この生物は犬の大きさの猫に似ており、縞模様があり、長い尾、目立つ前歯、暴力的な性格を持つと描写される。過去には大型肉食有袋類である「ティラコレオ」の生存者または子孫である可能性が提起されており、または大きな野生猫の変種である可能性も推測されていた。",
+   "variants": "エリス・トラウトンは1965年に「オーストラリアの毛のある動物たち」の改訂版でクイーンズランド・タイガーが実質的にタスマニアタイガーの本土変種であると提案した。クイーンズランド・タイガーとタスマニアタイガーに関する議論はある程度重なる部分があるが、二つの生物間の形態的特徴には一貫した違いが観察された。",
+   "culture": "ティラコレオの存在とタスマニアタイガーの生存に関する理論は、ナショナルジオグラフィックチャンネルや動物プラネットの「Animal X」などのいくつかのテレビ番組で取り上げられた。1970年代に自然主義者ジェイニス・フランキットは「タイガー」の目撃または狩猟に関する100件以上の報告書を収集しており、一部の作家はこの動物が過去に存在していた場合、現在は絶滅している可能性があると信じている。"
+  }
+ }
+}
