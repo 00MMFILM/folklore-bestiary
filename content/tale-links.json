@@ -927,6 +927,18 @@
    "n": "발로르"
   }
  ],
+ "in-aghasura": [
+  {
+   "id": "in-krishna",
+   "n": "Krishna"
+  }
+ ],
+ "in-krishna": [
+  {
+   "id": "in-aghasura",
+   "n": "Aghasura"
+  }
+ ],
  "in-atharvan": [
   {
    "id": "in-manasa",
