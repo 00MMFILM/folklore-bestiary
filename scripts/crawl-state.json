@@ -1,17 +1,6 @@
 {
-  "lastCategoryIndex": 111,
+  "lastCategoryIndex": 114,
   "processedPageIds": [
-    6159931,
-    37961296,
-    53869348,
-    2525251,
-    5975680,
-    52733522,
-    1399633,
-    600444,
-    867937,
-    7377747,
-    7405362,
     79691200,
     2401599,
     79553,
@@ -8000,7 +7989,18 @@
     890978,
     21218684,
     9537367,
-    84969
+    84969,
+    50220362,
+    12274826,
+    27684871,
+    4093615,
+    8014645,
+    43181183,
+    8620,
+    54662741,
+    90191,
+    181657,
+    68500473
   ],
   "discoveredCategories": [
     {
@@ -26610,10 +26610,26 @@
       "label": "Mythological Iolcians",
       "discoveredFrom": "Alcestis",
       "discoveredAt": 759
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Feminist spirituality",
+      "iso": "_MULTI",
+      "label": "Feminist spirituality",
+      "discoveredFrom": "Dianic Wicca",
+      "discoveredAt": 761
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Magic (supernatural)",
+      "iso": "_MULTI",
+      "label": "Magic (supernatural)",
+      "discoveredFrom": "Dianism",
+      "discoveredAt": 761
     }
   ],
-  "totalAdded": 4671,
-  "runs": 761,
-  "lastRun": "2026-12-15T18:14:14.334Z",
-  "lastDiscoveredIndex": 1038
+  "totalAdded": 4676,
+  "runs": 762,
+  "lastRun": "2026-12-27T12:23:29.654Z",
+  "lastDiscoveredIndex": 1041
 }

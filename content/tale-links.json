@@ -47,7 +47,17 @@
    "n": "Anchancho (안찬초)"
   }
  ],
+ "br-capelobo": [
+  {
+   "id": "br-mapinguari",
+   "n": "Mapinguari (마핑구아리)"
+  }
+ ],
  "br-mapinguari": [
+  {
+   "id": "br-capelobo",
+   "n": "Capelobo"
+  },
   {
    "id": "br-curupira",
    "n": "Curupira (쿠루피라)"
@@ -847,6 +857,18 @@
    "n": "Camazotz (카마소츠)"
   }
  ],
+ "id-antaboga": [
+  {
+   "id": "id-dewi-sri",
+   "n": "Dewi Sri"
+  }
+ ],
+ "id-dewi-sri": [
+  {
+   "id": "id-antaboga",
+   "n": "Antaboga"
+  }
+ ],
  "id-batara-kala": [
   {
    "id": "id-setesuyara",
@@ -975,6 +997,18 @@
   {
    "id": "in-kali",
    "n": "Kali"
+  }
+ ],
+ "in-kaliya": [
+  {
+   "id": "in-naga",
+   "n": "Nāga"
+  }
+ ],
+ "in-naga": [
+  {
+   "id": "in-kaliya",
+   "n": "Kaliya"
   }
  ],
  "in-asura": [
@@ -1199,6 +1233,28 @@
   {
    "id": "jp-shikome",
    "n": "Shikome"
+  }
+ ],
+ "jp-gazu-hyakki-tsurezure-bukuro": [
+  {
+   "id": "jp-hyakki-yagyo",
+   "n": "Hyakki Yagyō"
+  },
+  {
+   "id": "jp-gazu-hyakki-yagyo",
+   "n": "화도 백귀야행"
+  }
+ ],
+ "jp-gazu-hyakki-yagyo": [
+  {
+   "id": "jp-gazu-hyakki-tsurezure-bukuro",
+   "n": "Gazu Hyakki Tsurezure Bukuro"
+  }
+ ],
+ "jp-hyakki-yagyo": [
+  {
+   "id": "jp-gazu-hyakki-tsurezure-bukuro",
+   "n": "Gazu Hyakki Tsurezure Bukuro"
   }
  ],
  "jp-inugami-gyobu": [
