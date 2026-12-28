@@ -1041,6 +1041,18 @@
    "n": "Sharabha"
   }
  ],
+ "in-vinayakas": [
+  {
+   "id": "in-ganesha",
+   "n": "Ganesha"
+  }
+ ],
+ "in-ganesha": [
+  {
+   "id": "in-vinayakas",
+   "n": "Vinayakas"
+  }
+ ],
  "iq-ereshkigal": [
   {
    "id": "iq-inanna",
@@ -2015,6 +2027,36 @@
    "n": "Sopona"
   }
  ],
+ "no-brokkr": [
+  {
+   "id": "no-loki",
+   "n": "Loki"
+  },
+  {
+   "id": "no-sons-of-ivaldi",
+   "n": "이발디의 아들들"
+  }
+ ],
+ "no-loki": [
+  {
+   "id": "no-brokkr",
+   "n": "Brokkr"
+  }
+ ],
+ "no-sons-of-ivaldi": [
+  {
+   "id": "no-brokkr",
+   "n": "Brokkr"
+  },
+  {
+   "id": "no-draupnir",
+   "n": "Draupnir"
+  },
+  {
+   "id": "no-gullinbursti",
+   "n": "Gullinbursti"
+  }
+ ],
  "no-freyja": [
   {
    "id": "no-brisingamen",
@@ -2117,27 +2159,7 @@
    "n": "Sköll"
   }
  ],
- "no-sons-of-ivaldi": [
-  {
-   "id": "no-brokkr",
-   "n": "Brokkr"
-  },
-  {
-   "id": "no-draupnir",
-   "n": "Draupnir"
-  },
-  {
-   "id": "no-gullinbursti",
-   "n": "Gullinbursti"
-  }
- ],
  "no-gullinbursti": [
-  {
-   "id": "no-sons-of-ivaldi",
-   "n": "이발디의 아들들"
-  }
- ],
- "no-brokkr": [
   {
    "id": "no-sons-of-ivaldi",
    "n": "이발디의 아들들"
@@ -2307,6 +2329,28 @@
   {
    "id": "us-malsumis",
    "n": "Malsumis"
+  }
+ ],
+ "us-yei-tso": [
+  {
+   "id": "us-anaye",
+   "n": "Anaye"
+  },
+  {
+   "id": "us-dine-bahane",
+   "n": "Diné Bahaneʼ"
+  }
+ ],
+ "us-anaye": [
+  {
+   "id": "us-yei-tso",
+   "n": "Yei Tso"
+  }
+ ],
+ "us-dine-bahane": [
+  {
+   "id": "us-yei-tso",
+   "n": "Yei Tso"
   }
  ],
  "vn-au-co": [
