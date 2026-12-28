@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Hansel and Gretel",
+ "sourceLang": "en",
+ "sourceChars": 24499,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Hansel%20and%20Gretel",
+ "generatedAt": "2026-12-28T14:43:36.913Z",
+ "locales": {
+  "ko": {
+   "origin": "《헨젤과 그레텔》은 1812년 형제 그리므에 의해 수집된 독일의 동화로, 그들의 동화집인 《그림 동화》의 일부로 출판되었다. 이 이야기는 중세 독일을 배경으로 하며, 헨젤과 그레텔이 숲에서 버려지고, 빵과 케이크, 설탕으로 만들어진 집에 사는 마녀의 손에 떨어지는 내용을 담고 있다. 이 이야기는 1809년 Wilhelm의 친구이자 미래의 아내인 Dortchen Wild의 가족으로부터 들었다고 알려져 있으며, 그리므 형제는 이 이야기를 여러 출처에서 수집했다고 주장했다.",
+   "legend": "헨젤과 그레텔은 가난한 나무꾼의 어린 자녀들로, 그들의 어머니가 세상을 떠난 후 아버지는 두 번째 아내와 재혼한다. 기근이 닥치자, 새 아내는 아이들을 숲에 버리라고 남편에게 강요한다. 헨젤은 흰 자갈로 길을 표시하여 집으로 돌아오지만, 두 번째 시도가 실패하고 결국 마녀의 집에 도착하게 된다. 마녀는 그들을 잡아먹으려 하지만, 그레텔은 마녀를 오븐에 밀어 넣어 죽이고, 보물을 가지고 집으로 돌아간다.",
+   "variants": "《헨젤과 그레텔》은 발트 지역에서 특히 인기가 있는 유럽의 동화 그룹에 속한다. 이 이야기는 Aarne-Thompson-Uther (ATU) 327A 유형의 전형적인 사례로, 그레텔이 오븐을 테스트하는 방법을 이해하지 못하는 척하는 장면이 특징적이다. 비슷한 이야기는 Marie-Catherine d'Aulnoy의 《핀네트 샹드롱》에서 찾아볼 수 있으며, 이 이야기도 아이들이 마녀의 손에 떨어지는 내용을 담고 있다.",
+   "culture": "《헨젤과 그레텔》은 여러 매체로 각색되었으며, 그 중 가장 주목할 만한 것은 Engelbert Humperdinck의 오페라 《헨젤과 그레텔》이다. 이 오페라는 그리므의 버전을 바탕으로 하지만, 아이들이 의도적으로 버려지는 장면은 생략되었다. 현대에는 여러 작가들이 이 이야기에 영감을 받아 작품을 발표하였으며, 영화와 애니메이션에서도 다양한 형태로 재구성되었다."
+  },
+  "en": {
+   "origin": "\"Hansel and Gretel\" is a German fairy tale collected by the Brothers Grimm in 1812, published as part of their fairy tale collection \"Grimm's Fairy Tales.\" The story is set in medieval Germany and tells of Hansel and Gretel being abandoned in the woods and falling into the hands of a witch who lives in a house made of bread, cakes, and sugar. It is said that this story was told to them by Wilhelm's friend and future wife, Dortchen Wild, in 1809, and the Brothers Grimm claimed to have collected this tale from various sources.",
+   "legend": "Hansel and Gretel are the young children of a poor woodcutter, and after their mother passes away, their father remarries. When famine strikes, the new wife forces her husband to abandon the children in the woods. Hansel marks the path home with white pebbles, but the second attempt fails, and they eventually arrive at the witch's house. The witch tries to eat them, but Gretel pushes the witch into the oven, killing her, and they return home with treasure.",
+   "variants": "\"Hansel and Gretel\" belongs to a group of European fairy tales that are particularly popular in the Baltic region. This story is a typical example of the Aarne-Thompson-Uther (ATU) type 327A, characterized by the scene where Gretel pretends not to understand how to test the oven. Similar stories can be found in Marie-Catherine d'Aulnoy's \"Finette Cendron,\" which also involves children falling into the hands of a witch.",
+   "culture": "\"Hansel and Gretel\" has been adapted into various media, the most notable being Engelbert Humperdinck's opera \"Hansel and Gretel.\" This opera is based on the Grimm version, but the scene where the children are intentionally abandoned is omitted. In modern times, various authors have been inspired by this story to create works, and it has been reimagined in various forms in films and animations."
+  },
+  "zh": {
+   "origin": "《汉塞尔与格蕾特》是1812年由格林兄弟收集的德国童话，作为他们的童话集《格林童话》的部分出版。这个故事以中世纪德国为背景，讲述了汉塞尔和格蕾特被遗弃在森林中，落入一个住在用面包、蛋糕和糖果建造的房子里的女巫手中的故事。这个故事据说是从威廉（Wilhelm）的朋友和未来妻子多尔琴·维尔德（Dortchen Wild）的家族那里听来的，格林兄弟声称他们从多个来源收集了这个故事。",
+   "legend": "汉塞尔和格蕾特是一个贫穷樵夫的幼小孩子，在他们的母亲去世后，父亲与第二任妻子再婚。饥荒来临时，继妻强迫丈夫把孩子们抛弃在森林里。汉塞尔用白石子标记道路以便回家，但第二次尝试失败，最终到达了女巫的家。女巫想要吃掉他们，但格蕾特把女巫推入烤箱中杀死，并带着宝藏回家。",
+   "variants": "《汉塞尔与格蕾特》属于在波罗的海地区特别受欢迎的欧洲童话群体。这个故事是Aarne-Thompson-Uther (ATU) 327A类型的典型案例，格蕾特假装不理解测试烤箱的方法的场景非常具有特色。类似的故事可以在玛丽-凯瑟琳·德·奥尔诺伊（Marie-Catherine d'Aulnoy）的《芬内特·香德龙》中找到，这个故事也讲述了孩子们落入女巫手中的情节。",
+   "culture": "《汉塞尔与格蕾特》被改编成多种媒介，其中最引人注目的是恩格尔贝特·洪佩尔丁克（Engelbert Humperdinck）的歌剧《汉塞尔与格蕾特》。这部歌剧基于格林的版本，但省略了孩子们被故意遗弃的场景。在现代，许多作家受到这个故事的启发发表了作品，并在电影和动画中以各种形式重新构建。"
+  },
+  "ja": {
+   "origin": "《ヘンゼルとグレーテル》は1812年にグリム兄弟によって収集されたドイツの童話で、彼らの童話集《グリム童話》の一部として出版された。この物語は中世ドイツを背景にしており、ヘンゼルとグレーテルが森で捨てられ、パンやケーキ、砂糖で作られた家に住む魔女の手に落ちる内容を含んでいる。この物語は1809年にヴィルヘルムの友人であり未来の妻であるドルトヒェン・ヴィルトの家族から聞いたと言われており、グリム兄弟はこの物語をいくつかの出所から収集したと主張している。",
+   "legend": "ヘンゼルとグレーテルは貧しい木こりの幼い子供たちで、彼らの母親がこの世を去った後、父親は二番目の妻と再婚する。飢饉が襲うと、新しい妻は子供たちを森に捨てるように夫に強要する。ヘンゼルは白い小石で道を示して家に戻るが、二度目の試みは失敗し、最終的に魔女の家にたどり着く。魔女は彼らを食べようとするが、グレーテルは魔女をオーブンに押し込んで殺し、宝物を持って家に戻る。",
+   "variants": "《ヘンゼルとグレーテル》はバルト地域で特に人気のあるヨーロッパの童話グループに属する。この物語はAarne-Thompson-Uther (ATU) 327A型の典型的な例で、グレーテルがオーブンをテストする方法を理解していないふりをするシーンが特徴的である。似たような物語はマリー＝カトリーヌ・ド・オルノワの《フィネット・シャンドロン》に見られ、この物語も子供たちが魔女の手に落ちる内容を含んでいる。",
+   "culture": "《ヘンゼルとグレーテル》はさまざまなメディアに適応されており、その中で最も注目すべきはエンゲルベルト・フンパーディンクのオペラ《ヘンゼルとグレーテル》である。このオペラはグリムのバージョンに基づいているが、子供たちが意図的に捨てられるシーンは省略されている。現代では多くの作家がこの物語にインスパイアを受けて作品を発表しており、映画やアニメーションでもさまざまな形で再構成されている。"
+  }
+ }
+}

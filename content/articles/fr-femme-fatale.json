@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Femme fatale",
+ "sourceLang": "en",
+ "sourceChars": 15245,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Femme%20fatale",
+ "generatedAt": "2026-12-28T14:44:34.451Z",
+ "locales": {
+  "ko": {
+   "origin": "프랑스어 'femme fatale'에서 유래된 이 용어는 '치명적인 여성' 또는 '치명적인 여자'를 의미한다. 'Femme fatale'은 문학과 예술에서 아키타입으로, 종종 신비롭고 아름다우며 매혹적인 여성으로 묘사된다. 그녀의 매력은 사랑하는 이들을 유혹하여 위험한 함정에 빠뜨리는 것으로, 이러한 능력은 초자연적인 것으로 여겨지기도 했다.",
+   "legend": "Femme fatale은 일반적으로 악당이거나 도덕적으로 모호한 인물로, 남성에 대한 매혹적인 힘을 지닌 존재로 묘사된다. 그녀는 아름다움, 매력, 성적 유혹과 같은 여성적인 매력을 사용하여 숨겨진 목적을 달성하려 하며, 때로는 거짓말이나 강압을 사용하기도 한다. 그녀는 또한 피해자처럼 보이거나 실제로 피해자일 수도 있다.",
+   "variants": "",
+   "culture": "20세기 초 미국 영화에서 femme fatale 캐릭터는 'vamp'라는 용어로 불리며, 이는 1911년부터 사용되었다. 이 캐릭터는 영화 누아르 장르에서 자주 등장하며, 제임스 본드 영화에서도 반복적으로 나타난다. 현대에 들어서도 femme fatale 캐릭터는 다양한 영화와 텔레비전 프로그램에서 계속 등장하고 있으며, 예를 들어 'Twin Peaks'의 오드리 혼, 'Dexter'의 리라 웨스트와 한나 맥케이 등이 있다."
+  },
+  "en": {
+   "origin": "The term, derived from the French 'femme fatale', means 'fatal woman' or 'deadly woman'. 'Femme fatale' is an archetype in literature and art, often depicted as a mysterious, beautiful, and alluring woman. Her charm lures lovers into dangerous traps, and this ability is sometimes considered supernatural.",
+   "legend": "The femme fatale is generally portrayed as a villain or a morally ambiguous figure, possessing an alluring power over men. She uses feminine charms such as beauty, allure, and sexual seduction to achieve hidden agendas, sometimes employing lies or coercion. She may also appear to be a victim or may actually be a victim.",
+   "variants": "",
+   "culture": "In early 20th century American cinema, the femme fatale character was referred to as a 'vamp', a term that has been in use since 1911. This character frequently appears in the film noir genre and is repeatedly seen in James Bond films. Even in modern times, femme fatale characters continue to appear in various movies and television programs, such as Audrey Horne from 'Twin Peaks', Lila West from 'Dexter', and Hannah McKay."
+  },
+  "zh": {
+   "origin": "源自法语 'femme fatale' 的这个术语意为 '致命女性' 或 '致命女孩'。 'Femme fatale' 是文学和艺术中的原型，通常被描绘为神秘、美丽和迷人的女性。她的魅力在于诱惑爱人，使他们陷入危险的陷阱，这种能力有时被认为是超自然的。",
+   "legend": "Femme fatale 通常被描绘为反派或道德模糊的人物，拥有对男性的迷人力量。她利用美丽、魅力和性诱惑等女性魅力来实现隐藏的目的，有时还会使用谎言或强迫。她也可能看起来像受害者，或者实际上是受害者。",
+   "variants": "",
+   "culture": "在20世纪初的美国电影中，femme fatale 角色被称为 'vamp'，自1911年起使用。这个角色在黑色电影类型中经常出现，并在詹姆斯·邦德（James Bond）电影中反复出现。进入现代，femme fatale 角色仍然在各种电影和电视节目中出现，例如 '双峰'（Twin Peaks）中的奥德丽·霍恩（Audrey Horne）、'德克斯特'（Dexter）中的莉拉·韦斯特（Lila West）和汉娜·麦凯（Hannah McKay）等。"
+  },
+  "ja": {
+   "origin": "フランス語 'femme fatale' から派生したこの用語は '致命的な女性' または '致命的な女' を意味する。 'Femme fatale' は文学や芸術におけるアーキタイプで、しばしば神秘的で美しく魅惑的な女性として描かれる。彼女の魅力は愛する者たちを誘惑し、危険な罠に陥れることであり、この能力は超自然的なものと見なされることもあった。",
+   "legend": "Femme fatale は一般的に悪役または道徳的に曖昧な人物として描かれ、男性に対する魅惑的な力を持つ存在である。彼女は美しさ、魅力、性的誘惑といった女性的な魅力を利用して隠された目的を達成しようとし、時には嘘や強圧を使うこともある。彼女はまた、被害者のように見えるか、実際に被害者であることもある。",
+   "variants": "",
+   "culture": "20世紀初頭のアメリカ映画において、femme fatale キャラクターは 'vamp' という用語で呼ばれ、これは1911年から使用されていた。このキャラクターは映画ノワールジャンルで頻繁に登場し、ジェームズ・ボンド映画でも繰り返し現れる。現代においても femme fatale キャラクターは様々な映画やテレビ番組に登場し、例えば 'Twin Peaks' のオードリー・ホーン、'Dexter' のリラ・ウェストとハンナ・マッケイなどがいる。"
+  }
+ }
+}

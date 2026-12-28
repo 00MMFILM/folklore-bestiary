@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Brother Lustig",
+ "sourceLang": "en",
+ "sourceChars": 21581,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Brother%20Lustig",
+ "generatedAt": "2026-12-28T14:43:23.594Z",
+ "locales": {
+  "ko": {
+   "origin": "브라더 루스티그(Bruder Lustig)는 1812년 형제 그리므(Grimm Brothers)에 의해 수집된 독일의 긴 동화로, '어린이와 가정의 동화'(Kinder- und Hausmärchen) 첫 번째 판에 수록되었다. 이 이야기는 Aarne–Thompson 유형 785: 누가 양의 심장을 먹었는가?; 유형 753A: 실패한 소생; 유형 330B: 자루 속의 악마; 유형 330: 속임수로 천국에 들어가기와 같은 여러 요소를 포함하고 있다.",
+   "legend": "브라더 루스티그는 전쟁에서 제대한 후, 성 베드로(St. Peter)와의 만남을 통해 여러 사건을 겪는다. 그는 처음에는 자비로운 인물로 묘사되지만, 점차 자신의 이익을 위해 거짓말을 하고 속임수를 쓰는 인물로 변모한다. 이야기는 그가 성 베드로와 함께 여행하며 양의 심장을 먹은 사실을 숨기려 하다가 결국 천국에 들어가는 과정을 그린다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Bruder Lustig is a long German fairy tale collected by the Brothers Grimm in 1812, included in the first edition of 'Children's and Household Tales' (Kinder- und Hausmärchen). This story contains various elements such as Aarne–Thompson type 785: Who Ate the Heart of the Lamb?; type 753A: The Failed Resurrection; type 330B: The Devil in the Bag; and type 330: Entering Heaven by Deception.",
+   "legend": "Bruder Lustig, after returning from war, experiences several events through his encounter with St. Peter. He is initially portrayed as a benevolent character but gradually transforms into a figure who lies and deceives for his own benefit. The story depicts his journey with St. Peter as he tries to hide the fact that he ate the heart of a lamb, ultimately leading to his entrance into heaven.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "布鲁德·鲁斯蒂格（Bruder Lustig）是1812年由格林兄弟（Grimm Brothers）收集的德国长篇童话，收录在《儿童与家庭童话》（Kinder- und Hausmärchen）第一版中。这个故事包含了多个元素，如Aarne–Thompson类型785：谁吃了羊的心？；类型753A：失败的复活；类型330B：袋子里的恶魔；类型330：通过欺骗进入天堂。",
+   "legend": "布鲁德·鲁斯蒂格在战争退役后，通过与圣彼得（St. Peter）的相遇经历了多个事件。他最初被描绘为一个仁慈的人物，但逐渐变成了一个为了自己的利益而撒谎和使用欺骗的人物。故事描绘了他与圣彼得一起旅行，试图隐瞒自己吃了羊的心的事实，最终进入天堂的过程。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "ブラザー・ルスティグ（Bruder Lustig）は1812年にグリム兄弟（Grimm Brothers）によって収集されたドイツの長い童話で、「子供と家庭の童話」（Kinder- und Hausmärchen）第一版に収録された。この話はAarne–Thompsonタイプ785：誰が羊の心臓を食べたのか？; タイプ753A：失敗した蘇生; タイプ330B：袋の中の悪魔; タイプ330：騙しで天国に入るなどのさまざまな要素を含んでいる。",
+   "legend": "ブラザー・ルスティグは戦争から復員した後、聖ペテロ（St. Peter）との出会いを通じてさまざまな出来事を経験する。彼は最初は慈悲深い人物として描かれるが、次第に自分の利益のために嘘をつき、騙しを使う人物に変わっていく。物語は彼が聖ペテロと共に旅をし、羊の心臓を食べた事実を隠そうとしながら最終的に天国に入る過程を描いている。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

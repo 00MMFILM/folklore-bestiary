@@ -5203,5 +5203,155 @@
     "status": "generated",
     "at": "2026-12-27T11:59:09.614Z",
     "retryAfter": "2026-12-28T11:59:09.614Z"
+  },
+  "ir-nana-bactrian-goddess": {
+    "status": "rejected",
+    "at": "2026-12-28T14:43:03.699Z",
+    "retryAfter": "2027-01-04T14:43:03.699Z"
+  },
+  "in-nakula": {
+    "status": "rejected",
+    "at": "2026-12-28T14:43:06.578Z",
+    "retryAfter": "2027-01-04T14:43:06.578Z"
+  },
+  "iq-palm-tree-king": {
+    "status": "thin",
+    "at": "2026-12-28T14:43:07.309Z",
+    "retryAfter": "2027-01-04T14:43:07.309Z"
+  },
+  "iq-usumgallu": {
+    "status": "thin",
+    "at": "2026-12-28T14:43:08.034Z",
+    "retryAfter": "2027-01-04T14:43:08.034Z"
+  },
+  "it-dianic-wicca": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:12.821Z",
+    "retryAfter": "2026-12-29T14:43:12.821Z"
+  },
+  "in-narasimha": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:14.039Z",
+    "retryAfter": "2026-12-29T14:43:14.039Z"
+  },
+  "iq-bull-of-heaven": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:19.419Z",
+    "retryAfter": "2026-12-29T14:43:19.419Z"
+  },
+  "il-belial": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:20.837Z",
+    "retryAfter": "2026-12-29T14:43:20.837Z"
+  },
+  "de-brother-lustig": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:23.595Z",
+    "retryAfter": "2026-12-29T14:43:23.595Z"
+  },
+  "gb-the-old-witch": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:30.584Z",
+    "retryAfter": "2026-12-29T14:43:30.584Z"
+  },
+  "se-prince-hat-under-the-ground": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:32.823Z",
+    "retryAfter": "2026-12-29T14:43:32.823Z"
+  },
+  "de-hansel-and-gretel": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:36.914Z",
+    "retryAfter": "2026-12-29T14:43:36.914Z"
+  },
+  "sct-sluagh": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:37.150Z",
+    "retryAfter": "2026-12-29T14:43:37.150Z"
+  },
+  "gr-monster": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:42.952Z",
+    "retryAfter": "2026-12-29T14:43:42.952Z"
+  },
+  "gr-cadborosaurus": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:46.608Z",
+    "retryAfter": "2026-12-29T14:43:46.608Z"
+  },
+  "es-the-knights-of-the-fish": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:51.326Z",
+    "retryAfter": "2026-12-29T14:43:51.326Z"
+  },
+  "us-yei-tso": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:56.793Z",
+    "retryAfter": "2026-12-29T14:43:56.793Z"
+  },
+  "ma-aisha-qandicha": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:58.989Z",
+    "retryAfter": "2026-12-29T14:43:58.989Z"
+  },
+  "us-spearfinger": {
+    "status": "generated",
+    "at": "2026-12-28T14:43:59.602Z",
+    "retryAfter": "2026-12-29T14:43:59.602Z"
+  },
+  "in-chedipe": {
+    "status": "generated",
+    "at": "2026-12-28T14:44:10.544Z",
+    "retryAfter": "2026-12-29T14:44:10.544Z"
+  },
+  "us-the-gingerbread-man": {
+    "status": "generated",
+    "at": "2026-12-28T14:44:15.670Z",
+    "retryAfter": "2026-12-29T14:44:15.670Z"
+  },
+  "il-agrat-bat-mahlat": {
+    "status": "generated",
+    "at": "2026-12-28T14:44:20.683Z",
+    "retryAfter": "2026-12-29T14:44:20.683Z"
+  },
+  "sa-aspidochelone": {
+    "status": "generated",
+    "at": "2026-12-28T14:44:21.729Z",
+    "retryAfter": "2026-12-29T14:44:21.729Z"
+  },
+  "ie-hungry-grass": {
+    "status": "thin",
+    "at": "2026-12-28T14:44:22.441Z",
+    "retryAfter": "2027-01-04T14:44:22.441Z"
+  },
+  "il-dictionary-of-deities-and-demons-in-the-bible": {
+    "status": "error",
+    "at": "2026-12-28T14:44:23.915Z",
+    "retryAfter": "2026-12-29T14:44:23.915Z"
+  },
+  "gb-puck-folklore": {
+    "status": "generated",
+    "at": "2026-12-28T14:44:29.308Z",
+    "retryAfter": "2026-12-29T14:44:29.308Z"
+  },
+  "fr-femme-fatale": {
+    "status": "generated",
+    "at": "2026-12-28T14:44:34.451Z",
+    "retryAfter": "2026-12-29T14:44:34.451Z"
+  },
+  "de-the-devil-s-sooty-brother": {
+    "status": "generated",
+    "at": "2026-12-28T14:44:37.488Z",
+    "retryAfter": "2026-12-29T14:44:37.488Z"
+  },
+  "no-brokkr": {
+    "status": "generated",
+    "at": "2026-12-28T14:44:39.282Z",
+    "retryAfter": "2026-12-29T14:44:39.282Z"
+  },
+  "in-vinayakas": {
+    "status": "generated",
+    "at": "2026-12-28T14:45:00.599Z",
+    "retryAfter": "2026-12-29T14:45:00.599Z"
   }
 }

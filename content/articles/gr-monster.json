@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Monster",
+ "sourceLang": "en",
+ "sourceChars": 10450,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Monster",
+ "generatedAt": "2026-12-28T14:43:42.952Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "괴물은 문학, 민속, 신화, 공포, 판타지, 허구 및 종교에서 발견되는 상상의 또는 허구의 생물 유형이다. 괴물은 종종 위험하고 공격적인 존재로 묘사되며, 인간에게 공포와 두려움을 유발하는 이상하거나 기괴한 외모를 가지고 있다. 괴물은 기형적이고 변형된 동물이나 전혀 독특한 생물의 형태를 띠며, 인간 형태를 취할 수도 있다. 괴물은 초자연적인 힘을 가질 수도 있고 그렇지 않을 수도 있지만, 일반적으로 인간 세계의 사회적 또는 도덕적 질서를 위협하며 파괴를 일으킬 수 있는 능력을 지닌다. 괴물은 오해받거나 친근한 존재로 묘사되기도 하며, 때로는 너무 크고 강력하여 의도치 않게 피해를 주기도 한다.",
+   "variants": "",
+   "culture": "괴물은 판타지 소설, 공포 소설 및 공상 과학 소설에서 중요한 요소로 자리 잡고 있다. 영화에서도 괴물은 다양한 형태로 등장하며, 특히 전후 시대에는 거대한 괴물들이 스크린에 다시 등장하였다. 현대 대중문화에서는 친근한 괴물의 개념이 널리 퍼져 있으며, 픽사의 '몬스터 주식회사'와 같은 작품에서 괴물들이 아이들을 놀라게 하거나 즐겁게 하는 존재로 그려진다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Monsters are a type of imaginary or fictional creature found in literature, folklore, mythology, horror, fantasy, fiction, and religion. Monsters are often depicted as dangerous and aggressive beings, possessing strange or grotesque appearances that evoke fear and terror in humans. They may take the form of deformed or mutated animals or entirely unique creatures, and can also assume human forms. Monsters may have supernatural powers or may not, but they generally possess the ability to threaten and disrupt the social or moral order of the human world, causing destruction. Monsters can also be portrayed as misunderstood or friendly beings, and sometimes they are so large and powerful that they inadvertently cause harm.",
+   "variants": "",
+   "culture": "Monsters have become an important element in fantasy novels, horror fiction, and science fiction. In films, monsters appear in various forms, and especially in the post-war era, giant monsters made a resurgence on screen. In modern popular culture, the concept of friendly monsters is widely spread, with works like Pixar's 'Monsters, Inc.' depicting monsters as beings that either scare or entertain children."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "怪物是文学、民俗、神话、恐怖、幻想、虚构和宗教中发现的想象或虚构的生物类型。怪物通常被描绘为危险和攻击性的存在，具有引发人类恐惧和害怕的奇异或怪诞的外貌。怪物可以呈现畸形和变形的动物或完全独特的生物的形态，也可以采取人类的形态。怪物可能具有超自然的力量，也可能没有，但通常威胁人类世界的社会或道德秩序，并具有引发破坏的能力。怪物有时被描绘为被误解或友好的存在，有时则因过于巨大和强大而无意中造成伤害。",
+   "variants": "",
+   "culture": "怪物在幻想小说、恐怖小说和科幻小说中占据了重要地位。在电影中，怪物以各种形式出现，特别是在战后时代，巨大的怪物再次出现在银幕上。在现代大众文化中，友好的怪物概念广泛传播，例如皮克斯的《怪兽公司》（Monsters, Inc.）等作品中，怪物被描绘为让孩子们惊讶或快乐的存在。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "モンスターは文学、民俗、神話、ホラー、ファンタジー、フィクション、宗教に見られる想像上または架空の生物のタイプです。モンスターはしばしば危険で攻撃的な存在として描かれ、人間に恐怖と不安を引き起こす奇妙または異様な外見を持っています。モンスターは奇形で変形した動物や全く独特な生物の形を取り、人間の形をとることもあります。モンスターは超自然的な力を持つこともあれば、そうでないこともありますが、一般的に人間の世界の社会的または道徳的秩序を脅かし、破壊を引き起こす能力を持っています。モンスターは誤解されたり、親しみやすい存在として描かれることもあり、時にはあまりにも大きくて強力であるために意図せずに被害を与えることもあります。",
+   "variants": "",
+   "culture": "モンスターはファンタジー小説、ホラー小説、サイエンスフィクションにおいて重要な要素として位置づけられています。映画でもモンスターはさまざまな形で登場し、特に戦後の時代には巨大なモンスターがスクリーンに再登場しました。現代のポップカルチャーでは親しみやすいモンスターの概念が広まり、ピクサーの『モンスターズ・インク』のような作品では、モンスターが子供たちを驚かせたり楽しませたりする存在として描かれています。"
+  }
+ }
+}
