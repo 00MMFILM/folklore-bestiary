@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Boobrie",
+ "sourceLang": "en",
+ "sourceChars": 8890,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Boobrie",
+ "generatedAt": "2026-12-29T13:51:36.213Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "부브리는 스코틀랜드 서부의 호수에 서식하는 신화적인 변신 존재로, 일반적으로 큰 물새의 형태를 취하며, 코모란이나 큰 북부 잠수새와 유사하다. 또한 물소와 같은 다양한 신화적 생물의 형태로도 나타날 수 있다. 일반적으로 악의적인 존재로 여겨지며, 배를 타고 운송되는 가축을 사냥하는 것을 좋아하고, 수많은 수달을 잡아먹기도 한다. 물말의 형태로 나타날 때는 호수의 표면을 마치 단단한 땅처럼 질주할 수 있다. 여름철에는 큰 곤충으로 나타나 말의 피를 빨아먹는 모습이 드물게 관찰된다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Buburri is a mythical shapeshifting creature that inhabits the lakes of western Scotland, typically taking the form of a large waterbird, resembling a cormorant or a great northern diver. It can also appear in various forms of mythical creatures, such as a water buffalo. Generally considered a malevolent being, it enjoys hunting livestock transported by boat and has been known to consume numerous otters. When it appears in the form of a water horse, it can gallop across the surface of the lake as if it were solid ground. In the summer, it is rarely observed taking the form of a large insect that feeds on the blood of horses.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "布布里（Buburri）是苏格兰西部湖泊中栖息的神话变形生物，通常呈现为大型水鸟的形态，类似于鸬鹚或大北方潜鸟。它也可以以水牛等各种神话生物的形态出现。一般被认为是恶意的存在，喜欢猎杀乘船运输的家畜，并捕食大量水獺。当以水马的形态出现时，可以在湖面上像坚硬的土地一样疾驰。在夏季，偶尔会观察到它以大型昆虫的形态出现，吸食马的血。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ブブリン（Buburin）はスコットランド西部の湖に生息する神話的な変身存在で、一般的に大きな水鳥の形を取り、コモラン（Cormorant）や大北部潜水鳥（Great Northern Diver）に似ている。また、水牛のようなさまざまな神話的生物の形でも現れる。一般的に悪意のある存在と見なされ、船で運ばれる家畜を狩るのが好きで、数多くのカワウソを捕食することもある。水馬の形で現れるときは、湖の表面をまるで固い地面のように疾走することができる。夏の時期には大きな昆虫の姿で現れ、馬の血を吸う様子が稀に観察される。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

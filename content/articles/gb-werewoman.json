@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Werewoman",
+ "sourceLang": "en",
+ "sourceChars": 5494,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Werewoman",
+ "generatedAt": "2026-12-29T13:51:29.457Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "전설에 따르면, 'Werewoman'은 동물의 형태로 변신할 수 있는 능력을 가진 여성으로, 이는 테리안트로피(therianthropy)라는 과정에 의해 이루어진다. 'Were'라는 단어는 변신 능력을 의미하지만, 고대 영어에서 'wer'는 남성을 뜻하므로 문자 그대로 해석하면 '남성-여성'으로 번역된다. Werewoman은 고대와 최근 아프리카 민속에서 보고되며, 이 현상은 종종 마법과 연관되지만, 여성이 어떤 동물로 변신했는지에 대한 구체적인 언급은 드물다. 늑대가 존재하지 않는 지역에서는 표범이나 하이에나와 같은 다른 맹수가 그 자리를 대신하기도 한다. Werewoman은 대부분의 늑대인간 전설이 남성과 관련되어 있는 것과 달리 독특하게 여성과 관련되어 있다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "According to legend, a 'Werewoman' is a woman with the ability to transform into an animal, a process known as therianthropy. The word 'Were' signifies the ability to transform, but in Old English, 'wer' means male, so when interpreted literally, it translates to 'male-female.' Werewomen have been reported in both ancient and recent African folklore, and this phenomenon is often associated with magic, although specific mentions of what animal the woman transforms into are rare. In regions where wolves do not exist, other predators such as leopards or hyenas may take their place. Unlike most werewolf legends that are associated with men, the Werewoman is uniquely related to women.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "传说中，'Werewoman'是指能够变身为动物形态的女性，这一过程被称为兽人变形（therianthropy）。'Were'这个词意味着变身能力，但在古英语中，'wer'是指男性，因此字面翻译为'男性-女性'。Werewoman在古代和现代非洲民俗中都有报道，这一现象通常与魔法相关，但关于女性变身为何种动物的具体提及却很少。在没有狼的地区，豹子或鬣狗等其他猛兽有时会代替它们。与大多数与男性相关的狼人传说不同，Werewoman独特地与女性相关。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "伝説によれば、「Werewoman」は動物の形に変身する能力を持つ女性であり、これはテリアンソロピー（therianthropy）という過程によって行われる。「Were」という言葉は変身能力を意味するが、古英語では「wer」は男性を指すため、文字通り解釈すると「男性-女性」と翻訳される。Werewomanは古代および最近のアフリカの民俗で報告されており、この現象はしばしば魔法と関連付けられるが、女性がどの動物に変身したかについての具体的な言及は稀である。狼が存在しない地域では、ヒョウやハイエナなどの他の猛獣がその役割を果たすこともある。Werewomanはほとんどの狼男伝説が男性に関連しているのに対し、独特に女性に関連している。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Marid",
+ "sourceLang": "en",
+ "sourceChars": 4057,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Marid",
+ "generatedAt": "2026-12-29T13:51:24.851Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "마리드(marid)는 이슬람 전통에서 악마(shayṭān)의 일종으로, 아랍어로 '반항적인'이라는 의미를 지닌 단어에서 유래한다. 마리드는 지하 세계의 악마로, ʿifrīt와 유사한 존재로 묘사된다. 한스 베어의 '현대 아랍어 사전'에서는 마리드를 '악마' 또는 '거인'으로 정의하고 있으며, 꾸란의 수라 아사프파트(37:7)에서는 '반항적인 악마'라는 표현이 등장한다. 마리드는 페르시아어의 '데반(devan)'과도 연관된다.",
+   "variants": "",
+   "culture": "마리드는 이슬람 전통에서 신비로운 존재로 여겨지며, 미래를 예측하기 위해 하늘로 올라가 천사들의 대화를 엿듣는 존재로 묘사된다. 마리드는 '사람의 생존이 신의 악마에 대한 제어에 달려 있다'는 이집트 전통에서도 언급되며, 만약 마리드가 풀려난다면 인류를 멸망시킬 것이라고 전해진다. 마리드와 ʿifrīt는 모두 강력한 악마로 분류되지만, 마리드는 인간의 조작에 더 쉽게 반응하는 것으로 묘사된다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Marid (마리드) is a type of demon (shayṭān) in Islamic tradition, derived from a word in Arabic meaning 'rebellious.' Marids are described as demons of the underworld, similar to ʿifrīt. In Hans Wehr's 'Dictionary of Modern Arabic,' marid is defined as 'demon' or 'giant,' and the expression 'rebellious demon' appears in the Quran's Surah As-Saffat (37:7). Marid is also associated with the Persian word 'devan' (데반).",
+   "variants": "",
+   "culture": "Marids are considered mystical beings in Islamic tradition, depicted as entities that ascend to the heavens to eavesdrop on the conversations of angels in order to predict the future. Marids are mentioned in Egyptian tradition as well, where it is said that 'the survival of humanity depends on the control of God's demons,' and if a marid is released, it is believed to bring about the destruction of humanity. Both marids and ʿifrīt are classified as powerful demons, but marids are described as being more easily influenced by human manipulation."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "马里德(marid)是伊斯兰传统中一种恶魔(shayṭān)，源自阿拉伯语中“反叛”的意思。马里德被描绘为地下世界的恶魔，与ʿifrīt相似。在汉斯·贝尔的《现代阿拉伯语词典》中，马里德被定义为“恶魔”或“巨人”，而在古兰经的苏拉·阿萨夫帕特(37:7)中出现了“反叛的恶魔”这一表达。马里德还与波斯语的“德万(devan)”有关联。",
+   "variants": "",
+   "culture": "马里德在伊斯兰传统中被视为神秘的存在，被描绘为为了预测未来而飞升到天空偷听天使的对话。马里德在埃及传统中也被提到，认为“人类的生存取决于神对恶魔的控制”，如果马里德被释放，将会毁灭人类。马里德和ʿifrīt都被归类为强大的恶魔，但马里德被描绘为更容易对人类的操控做出反应。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "マリード(marid)はイスラム伝統において悪魔(shayṭān)の一種であり、アラビア語で「反抗的な」という意味を持つ言葉に由来する。マリードは地下世界の悪魔であり、ʿifrītに似た存在として描かれる。ハンス・ベアの『現代アラビア語辞典』ではマリードを「悪魔」または「巨人」と定義しており、クルアーンのスーラ・アサフパート(37:7)では「反抗的な悪魔」という表現が登場する。マリードはペルシャ語の「デヴァン(devan)」とも関連している。",
+   "variants": "",
+   "culture": "マリードはイスラム伝統において神秘的な存在と見なされ、未来を予測するために天に昇り天使たちの会話を盗み聞きする存在として描かれる。マリードは「人間の生存は神の悪魔に対する制御にかかっている」というエジプトの伝統でも言及されており、もしマリードが解放されれば人類を滅ぼすだろうと伝えられている。マリードとʿifrītはどちらも強力な悪魔として分類されるが、マリードは人間の操作により反応しやすいと描かれている。"
+  }
+ }
+}

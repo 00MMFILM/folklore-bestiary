@@ -5353,5 +5353,155 @@
     "status": "generated",
     "at": "2026-12-28T14:45:00.599Z",
     "retryAfter": "2026-12-29T14:45:00.599Z"
+  },
+  "gr-parthenope-mythology": {
+    "status": "thin",
+    "at": "2026-12-29T13:50:40.024Z",
+    "retryAfter": "2027-01-05T13:50:40.024Z"
+  },
+  "gh-kwase-benefo": {
+    "status": "rejected",
+    "at": "2026-12-29T13:50:41.246Z",
+    "retryAfter": "2027-01-05T13:50:41.246Z"
+  },
+  "no-baldr": {
+    "status": "generated",
+    "at": "2026-12-29T13:50:47.975Z",
+    "retryAfter": "2026-12-30T13:50:47.975Z"
+  },
+  "gr-perileos": {
+    "status": "generated",
+    "at": "2026-12-29T13:50:49.585Z",
+    "retryAfter": "2026-12-30T13:50:49.585Z"
+  },
+  "fi-finnish-flood-myth": {
+    "status": "generated",
+    "at": "2026-12-29T13:50:50.487Z",
+    "retryAfter": "2026-12-30T13:50:50.487Z"
+  },
+  "it-caca-mythology": {
+    "status": "thin",
+    "at": "2026-12-29T13:50:51.191Z",
+    "retryAfter": "2027-01-05T13:50:51.191Z"
+  },
+  "es-banyoles-monster": {
+    "status": "thin",
+    "at": "2026-12-29T13:50:51.906Z",
+    "retryAfter": "2027-01-05T13:50:51.906Z"
+  },
+  "wls-efnysien": {
+    "status": "generated",
+    "at": "2026-12-29T13:50:53.643Z",
+    "retryAfter": "2026-12-30T13:50:53.643Z"
+  },
+  "wls-cythraul": {
+    "status": "generated",
+    "at": "2026-12-29T13:50:58.643Z",
+    "retryAfter": "2026-12-30T13:50:58.643Z"
+  },
+  "gh-abonsam": {
+    "status": "thin",
+    "at": "2026-12-29T13:50:59.376Z",
+    "retryAfter": "2027-01-05T13:50:59.376Z"
+  },
+  "ht-baron-cimetiere": {
+    "status": "thin",
+    "at": "2026-12-29T13:51:00.087Z",
+    "retryAfter": "2027-01-05T13:51:00.087Z"
+  },
+  "gh-nzambici": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:03.082Z",
+    "retryAfter": "2026-12-30T13:51:03.082Z"
+  },
+  "gr-agenor-son-of-pleuron": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:03.348Z",
+    "retryAfter": "2026-12-30T13:51:03.348Z"
+  },
+  "ng-shango": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:08.283Z",
+    "retryAfter": "2026-12-30T13:51:08.283Z"
+  },
+  "au-nargun": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:13.957Z",
+    "retryAfter": "2026-12-30T13:51:13.957Z"
+  },
+  "ir-siyah-div": {
+    "status": "thin",
+    "at": "2026-12-29T13:51:14.758Z",
+    "retryAfter": "2027-01-05T13:51:14.758Z"
+  },
+  "si-freischutz": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:19.191Z",
+    "retryAfter": "2026-12-30T13:51:19.191Z"
+  },
+  "gl-idlirvirissong": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:20.558Z",
+    "retryAfter": "2026-12-30T13:51:20.558Z"
+  },
+  "gb-morgawr-folklore": {
+    "status": "thin",
+    "at": "2026-12-29T13:51:21.294Z",
+    "retryAfter": "2027-01-05T13:51:21.294Z"
+  },
+  "cn-the-girl-soka-and-her-kind-horse": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:24.632Z",
+    "retryAfter": "2026-12-30T13:51:24.632Z"
+  },
+  "sa-marid": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:24.851Z",
+    "retryAfter": "2026-12-30T13:51:24.851Z"
+  },
+  "sa-al-masih-ad-dajjal": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:27.981Z",
+    "retryAfter": "2026-12-30T13:51:27.981Z"
+  },
+  "gb-werewoman": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:29.457Z",
+    "retryAfter": "2026-12-30T13:51:29.457Z"
+  },
+  "sct-boobrie": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:36.213Z",
+    "retryAfter": "2026-12-30T13:51:36.213Z"
+  },
+  "fr-la-petite-toute-belle": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:37.386Z",
+    "retryAfter": "2026-12-30T13:51:37.386Z"
+  },
+  "gb-the-devil-with-the-three-golden-hairs": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:40.672Z",
+    "retryAfter": "2026-12-30T13:51:40.672Z"
+  },
+  "ee-vanapagan": {
+    "status": "thin",
+    "at": "2026-12-29T13:51:41.406Z",
+    "retryAfter": "2027-01-05T13:51:41.406Z"
+  },
+  "gr-amphisbaena": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:41.931Z",
+    "retryAfter": "2026-12-30T13:51:41.931Z"
+  },
+  "gr-andromeda-mythology": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:43.865Z",
+    "retryAfter": "2026-12-30T13:51:43.865Z"
+  },
+  "al-flocka": {
+    "status": "generated",
+    "at": "2026-12-29T13:51:46.974Z",
+    "retryAfter": "2026-12-30T13:51:46.974Z"
   }
 }

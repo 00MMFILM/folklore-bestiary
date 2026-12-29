@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Finnish flood myth",
+ "sourceLang": "en",
+ "sourceChars": 1676,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Finnish%20flood%20myth",
+ "generatedAt": "2026-12-29T13:50:50.487Z",
+ "locales": {
+  "ko": {
+   "origin": "핀란드 홍수 신화는 칼레발라의 '하바'(상처, 8부)에 기록되어 있다. 이 신화에서 바이남로이넨은 영웅적인 업적을 시도하였고, 그 결과로 발생한 상처에서 나오는 피가 지구 전체를 덮는 대홍수가 발생한다. 이 홍수는 엘리아스 론로트가 편집한 칼레발라 버전에서는 강조되지 않지만, 원래의 변형에서는 홍수의 세계적 성격이 분명히 드러난다.",
+   "legend": "한 변형에서, 1803/04년에 북부 오스트로보니아에서 수집된 이 시가는 다음과 같이 전해진다: '피가 홍수처럼 쏟아져 나오고, 유혈이 강처럼 흘렀다. 높은 언덕이나 산이 없었고, 모두 바이남로이넨의 발가락과 신성한 영웅의 무릎에서 비롯된 홍수였다.' 이 신화는 배를 만드는 것, 상처, 홍수라는 모티프가 세계의 홍수 신화와 유사하다는 점에서 주목받고 있다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "The Finnish flood myth is recorded in the 'Hava' (Wound, Part 8) of the Kalevala. In this myth, Väinämöinen attempts heroic feats, and as a result, a great flood occurs from the blood that flows from the wounds, covering the entire earth. This flood is not emphasized in the version of the Kalevala edited by Elias Lönnrot, but in the original variants, the global nature of the flood is clearly revealed.",
+   "legend": "In one variant, a poem collected in Northern Ostrobothnia in 1803/04 is transmitted as follows: 'Blood poured out like a flood, and the blood flowed like a river. There were no high hills or mountains, and it was all a flood that originated from Väinämöinen's toes and the knees of the divine hero.' This myth is noted for its motifs of boat building, wounds, and floods, which are similar to flood myths around the world.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "芬兰洪水神话记录在《卡勒瓦拉》的“哈瓦”（伤口，第8部）中。在这个神话中，拜南罗伊宁（Väinämöinen）尝试了英雄般的壮举，结果从产生的伤口中流出的血液引发了覆盖整个地球的大洪水。虽然在埃利亚斯·朗罗特（Elias Lönnrot）编辑的《卡勒瓦拉》版本中没有强调这场洪水，但在原始变体中，洪水的全球性质显然得到了体现。",
+   "legend": "在一个变体中，这首诗在1803/04年间在北部奥斯特罗博尼亚（Ostrobothnia）收集，传说如下：'血液像洪水一样倾泻而出，血流成河。没有高丘或山脉，所有的洪水都源自拜南罗伊宁的脚趾和神圣英雄的膝盖。' 这个神话因其造船、伤口和洪水的主题与世界洪水神话的相似性而受到关注。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "フィンランドの洪水神話は、カレワラの「ハバ」（傷、8部）に記録されている。この神話では、ヴァイナモイネンは英雄的な業績を試み、その結果として生じた傷から流れ出る血が地球全体を覆う大洪水を引き起こす。この洪水はエリアス・リョンロートが編集したカレワラ版では強調されていないが、元の変形では洪水の世界的な性格が明らかにされている。",
+   "legend": "ある変形では、1803/04年に北部オストロボニアで収集されたこの詩が次のように伝えられている：『血が洪水のようにあふれ出し、流血が川のように流れた。高い丘や山はなく、すべてはヴァイナモイネンのつま先と神聖な英雄の膝から生じた洪水だった。』この神話は、船を作ること、傷、洪水というモチーフが世界の洪水神話と類似している点で注目されている。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

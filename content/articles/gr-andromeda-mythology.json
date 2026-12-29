@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Andromeda",
+ "sourceLang": "en",
+ "sourceChars": 3860,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Andromeda",
+ "generatedAt": "2026-12-29T13:51:43.865Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "안드로메다는 그리스 신화의 공주로, 그녀의 이야기는 여러 고대 문헌에서 전해진다. 그녀는 에티오피아의 왕녀로, 그녀의 어머니인 카시오페이아가 자신의 아름다움을 과시하며 바다의 신 포세이돈을 모욕했기 때문에 신들의 분노를 사게 된다. 이에 포세이돈은 괴물인 크라켄을 보내 에티오피아를 파괴하겠다고 위협한다. 이를 해결하기 위해 안드로메다는 바위에 묶여 제물로 바쳐지게 된다. 그러나 그녀는 영웅 페르세우스에 의해 구출된다. 페르세우스는 안드로메다를 구한 후 그녀와 결혼하게 된다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Andromeda is a princess from Greek mythology, and her story has been passed down through various ancient texts. She is a princess of Ethiopia, and her mother, Cassiopeia, boasted about her beauty, insulting the sea god Poseidon, which incurred the wrath of the gods. In response, Poseidon threatened to send the monster Kraken to destroy Ethiopia. To resolve this, Andromeda was bound to a rock to be sacrificed. However, she was rescued by the hero Perseus. After saving Andromeda, Perseus marries her.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "安德romeda是希腊神话中的公主，她的故事在多个古代文献中流传。她是埃塞俄比亚的公主，因为她的母亲卡西俄佩亚（Cassiopeia）炫耀自己的美丽并侮辱了海神波塞冬（Poseidon），因此惹怒了众神。为此，波塞冬派出了怪物克拉肯（Kraken）威胁要摧毁埃塞俄比亚。为了解决这个问题，安德romeda被绑在岩石上作为祭品。然而，她被英雄珀尔修斯（Perseus）救出。珀尔修斯救出安德romeda后与她结婚。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "アンドロメダはギリシャ神話の王女であり、彼女の物語は古代の文献に伝えられている。彼女はエチオピアの王女であり、彼女の母であるカシオペイアが自分の美しさを誇示し、海の神ポセイドンを侮辱したため、神々の怒りを買うことになる。それに対してポセイドンは怪物クラーケンを送り、エチオピアを破壊すると脅迫する。これを解決するためにアンドロメダは岩に縛り付けられ、生け贄として捧げられることになる。しかし彼女は英雄ペルセウスによって救出される。ペルセウスはアンドロメダを救った後、彼女と結婚することになる。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

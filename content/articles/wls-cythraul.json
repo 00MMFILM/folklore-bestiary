@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Cythraul",
+ "sourceLang": "en",
+ "sourceChars": 1968,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Cythraul",
+ "generatedAt": "2026-12-29T13:50:58.642Z",
+ "locales": {
+  "ko": {
+   "origin": "Cythraul은 라틴어 'Contrarius'에서 유래한 것으로 보이며, 이는 '반대자, 적'을 의미한다. 'Contr-'는 역사적 음운론에 따라 웨일스어의 'cythr-'로 변형되며, 'cythraul' 형태는 비유사화의 결과이다. 이는 웨일스어와 아일랜드어에서 여러 다른 단어들과 마찬가지로 초기 기독교에서 차용된 것으로 보인다.",
+   "legend": "Cythraul은 웨일스어로 악마 또는 다른 악령의 화신을 의미하는 단어이다. 중세 웨일스 문학과 바드 시가에서 등장하며, 현대 웨일스어와 대중문화에서도 다양한 용도로 사용된다. 현대 드루이드 해석에 따르면, Cythraul은 '혼돈의 영혼'으로도 해석되며, 이는 이올로 모건우그의 '바르다스'에 뿌리를 두고 있다.",
+   "variants": "",
+   "culture": "현대 웨일스어에서 Cythraul y Môr는 '바다의 Cythraul'이라는 의미로 앵글러피시를 지칭하는 단어로 사용된다. 또한, 아일랜드 작가 데릭 랜디의 판타지 소설 '스컬더리 플레전트'에서 Cythraul이라는 생물이 세 명의 종말의 왕 중 하나로 등장한다."
+  },
+  "en": {
+   "origin": "Cythraul seems to be derived from the Latin 'Contrarius', which means 'opponent, adversary'. The 'Contr-' transforms into 'cythr-' in Welsh according to historical phonology, and the form 'cythraul' is a result of de-analogization. This appears to have been borrowed from early Christianity, similar to several other words in Welsh and Irish.",
+   "legend": "Cythraul is a word in Welsh that means a demon or an incarnation of another evil spirit. It appears in medieval Welsh literature and bardic poetry, and is used in various ways in modern Welsh and popular culture. According to modern Druid interpretations, Cythraul is also interpreted as 'the spirit of chaos', which is rooted in Iolo Morganwg's 'Barddas'.",
+   "variants": "",
+   "culture": "In modern Welsh, Cythraul y Môr means 'Cythraul of the Sea' and is used to refer to anglerfish. Additionally, in the fantasy novel 'Skulduggery Pleasant' by Irish author Derek Landy, a creature named Cythraul appears as one of the three kings of the apocalypse."
+  },
+  "zh": {
+   "origin": "Cythraul似乎源于拉丁语'Contrarius'，意为'反对者，敌人'。根据历史音韵学，'Contr-'变形为威尔士语的'cythr-'，而'cythraul'的形式是比喻化的结果。这似乎与威尔士语和爱尔兰语中的其他多个词一样，源于早期基督教的借用。",
+   "legend": "Cythraul是威尔士语中表示恶魔或其他恶灵化身的词汇。它出现在中世纪威尔士文学和吟游诗人诗歌中，并在现代威尔士语和大众文化中被广泛使用。根据现代德鲁伊的解释，Cythraul也被解读为'混沌之灵'，这根植于伊奥洛·摩根乌格的'巴尔达斯'。",
+   "variants": "",
+   "culture": "在现代威尔士语中，Cythraul y Môr意为'海之Cythraul'，用于指代安格尔菲什。此外，爱尔兰作家德里克·兰迪的奇幻小说'斯库尔德里·普雷赞特'中，Cythraul作为三位末日之王之一出现。"
+  },
+  "ja": {
+   "origin": "Cythraulはラテン語の'Contrarius'に由来すると思われ、これは'反対者、敵'を意味する。'Contr-'は歴史的音韻論に従ってウェールズ語の'cythr-'に変形し、'cythraul'の形は比喩化の結果である。これはウェールズ語とアイルランド語の他の多くの単語と同様に、初期キリスト教から借用されたと思われる。",
+   "legend": "Cythraulはウェールズ語で悪魔または他の悪霊の化身を意味する言葉である。中世ウェールズ文学とバード詩に登場し、現代ウェールズ語と大衆文化でもさまざまな用途で使用される。現代ドルイドの解釈によれば、Cythraulは'混沌の魂'とも解釈され、これはイオロ・モルガンウグの'バルダス'に根ざしている。",
+   "variants": "",
+   "culture": "現代ウェールズ語でCythraul y Môrは'海のCythraul'という意味で、アンギルフィッシュを指す言葉として使用される。また、アイルランドの作家デリック・ランディのファンタジー小説'スカルダリー・プレジャント'では、Cythraulという生物が三人の終末の王の一人として登場する。"
+  }
+ }
+}

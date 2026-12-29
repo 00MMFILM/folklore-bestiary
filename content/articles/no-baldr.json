@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Baldr",
+ "sourceLang": "en",
+ "sourceChars": 12370,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Baldr",
+ "generatedAt": "2026-12-29T13:50:47.975Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "발드르(Baldr)는 노르드 신화에서 오딘(Odin)과 프리그(Frigg)의 아들로, 토르(Thor)와 바리(Váli)와 같은 형제들이 있다. 발드르는 그의 죽음으로 인해 아에시르(Æsir)에게 큰 비극을 안기는 인물로, 라그나로크(Ragnarök)의 전조로 여겨진다. 그의 아내는 난나(Nanna)이며, 아들은 포르세티(Forseti)이다. 발드르는 세계에서 가장 큰 배인 링호르니(Hringhorni)를 소유하고 있으며, 그의 전당인 브레이다블리크(Breidablik)는 가장 아름다운 장소로 알려져 있다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Baldr is a figure in Norse mythology, the son of Odin and Frigg, with brothers such as Thor and Váli. Baldr is known for bringing great tragedy to the Æsir due to his death, which is considered a precursor to Ragnarök. His wife is Nanna, and his son is Forseti. Baldr owns Hringhorni, the largest ship in the world, and his hall, Breidablik, is known as the most beautiful place.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "巴尔德尔(Baldr)是北欧神话中奥丁(Odin)和弗丽嘉(Frigg)的儿子，拥有像托尔(Thor)和瓦利(Váli)这样的兄弟。巴尔德尔因他的死亡给阿萨神族(Æsir)带来了巨大的悲剧，被视为诸神黄昏(Ragnarök)的前兆。他的妻子是南娜(Nanna)，儿子是福尔塞提(Forseti)。巴尔德尔拥有世界上最大的船——环霍尔尼(Hringhorni)，他的殿堂布雷达布里克(Breidablik)被认为是最美丽的地方。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "バルドル(Baldr)はノルド神話でオーディン(Odin)とフリッグ(Frigg)の息子であり、トール(Thor)やヴァーリ(Váli)といった兄弟がいます。バルドルは彼の死によってアエシル(Æsir)に大きな悲劇をもたらす人物であり、ラグナロク(Ragnarök)の前兆と見なされています。彼の妻はナンナ(Nanna)であり、息子はフォルセティ(Forseti)です。バルドルは世界で最も大きな船であるリングホルニ(Hringhorni)を所有しており、彼の宮殿であるブレイダブリク(Breidablik)は最も美しい場所として知られています。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}
