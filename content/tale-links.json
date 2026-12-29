@@ -607,6 +607,18 @@
    "n": "Somnus"
   }
  ],
+ "gr-amphisbaena": [
+  {
+   "id": "gr-dragon",
+   "n": "Dragon"
+  }
+ ],
+ "gr-dragon": [
+  {
+   "id": "gr-amphisbaena",
+   "n": "Amphisbaena"
+  }
+ ],
  "gr-broteas": [
   {
    "id": "gr-actaeon",
@@ -2025,6 +2037,18 @@
   {
    "id": "ng-sopona",
    "n": "Sopona"
+  }
+ ],
+ "no-baldr": [
+  {
+   "id": "no-forseti",
+   "n": "Forseti"
+  }
+ ],
+ "no-forseti": [
+  {
+   "id": "no-baldr",
+   "n": "Baldr"
   }
  ],
  "no-brokkr": [
