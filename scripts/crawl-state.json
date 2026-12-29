@@ -1,22 +1,6 @@
 {
-  "lastCategoryIndex": 129,
+  "lastCategoryIndex": 132,
   "processedPageIds": [
-    71523647,
-    6511093,
-    6584188,
-    8275227,
-    6924373,
-    6134177,
-    6322605,
-    5861663,
-    8258414,
-    6561927,
-    5899220,
-    1633178,
-    34221117,
-    56972078,
-    37342513,
-    46924321,
     3356420,
     58003360,
     28985687,
@@ -8000,7 +7984,23 @@
     76352236,
     14086732,
     639285,
-    1596294
+    1596294,
+    4224339,
+    3579334,
+    61446019,
+    4418007,
+    1967468,
+    464479,
+    7108002,
+    41445587,
+    456145,
+    79011,
+    17116093,
+    1363380,
+    1664305,
+    31568815,
+    30806573,
+    35530399
   ],
   "discoveredCategories": [
     {
@@ -26650,10 +26650,18 @@
       "label": "Heroes in the mythologies of the Indigenous peoples of North America",
       "discoveredFrom": "Coyote (Navajo mythology)",
       "discoveredAt": 766
+    },
+    {
+      "lang": "en",
+      "cat": "Category:Mythological Thracian women",
+      "iso": "_MULTI",
+      "label": "Mythological Thracian women",
+      "discoveredFrom": "Asteria (mythology)",
+      "discoveredAt": 767
     }
   ],
-  "totalAdded": 4701,
-  "runs": 767,
-  "lastRun": "2026-12-29T14:16:42.901Z",
-  "lastDiscoveredIndex": 1056
+  "totalAdded": 4706,
+  "runs": 768,
+  "lastRun": "2026-12-29T22:58:01.845Z",
+  "lastDiscoveredIndex": 1059
 }
