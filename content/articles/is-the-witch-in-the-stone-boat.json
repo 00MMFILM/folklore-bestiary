@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "The Witch in the Stone Boat",
+ "sourceLang": "en",
+ "sourceChars": 6851,
+ "sourceUrl": "https://en.wikipedia.org/wiki/The%20Witch%20in%20the%20Stone%20Boat",
+ "generatedAt": "2026-12-30T13:02:31.663Z",
+ "locales": {
+  "ko": {
+   "origin": "이 설화는 아이슬란드의 민속 이야기로, 요한 아르나손(Jón Árnason)에 의해 1864년에 수집되었다. 이후 앤드류 랭(Andrew Lang)의 동화 모음집인 '노란 요정 책(The Yellow Fairy Book)'에 1894년에 영어로 번역되었다.",
+   "legend": "이 이야기의 주인공은 거인 여성(스케사; 다른 곳에서는 트롤 여성으로 불리며, 세 개의 머리를 가진 거인의 자매로 밝혀진다)이다. 그녀는 변신 능력을 가지고 있으며, 진짜 여왕을 감금한 채 여왕의 자리를 차지한다. 이 이야기는 ATU 462 '추방된 여왕들과 오그레스 여왕'의 하위 유형으로 분류된다.",
+   "variants": "이 이야기는 Aarne-Thompson-Uther 유형 462 '추방된 여왕들과 오그레스 여왕'의 버전으로 간주되며, 이탈리아 이야기 '드래곤'(Pentamerone IV. 5)과 유사하다. 또한, 조셉 제이콥스(Joseph Jacobs)가 수집한 인도 동화 '일곱 여왕의 아들'과도 관련이 있다. 이 이야기의 변형은 남아시아와 라틴 아메리카의 민속 전통에서도 확인된다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "This folklore is an Icelandic tale, collected by Jón Árnason in 1864. It was later translated into English in 1894 in Andrew Lang's collection of fairy tales, 'The Yellow Fairy Book.'",
+   "legend": "The protagonist of this story is a giant woman (Skessa; referred to as a troll woman in other places, revealed to be a sister of a giant with three heads). She has the ability to transform and takes the place of the queen while imprisoning the real queen. This story is classified as a subtype of ATU 462 'The Exiled Queens and the Ogre Queen.'",
+   "variants": "This story is considered a version of Aarne-Thompson-Uther type 462 'The Exiled Queens and the Ogre Queen,' and is similar to the Italian tale 'The Dragon' (Pentamerone IV. 5). It is also related to the Indian fairy tale 'The Seven Queens' Sons' collected by Joseph Jacobs. Variants of this story can also be found in the folklore traditions of South Asia and Latin America.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "这个传说是冰岛的民间故事，由约翰·阿尔纳松（Jón Árnason）于1864年收集。随后在1894年被安德鲁·兰（Andrew Lang）翻译成英文，收录在他的童话集《黄色妖精书》（The Yellow Fairy Book）中。",
+   "legend": "这个故事的主角是一个巨人女性（斯凯萨；在其他地方被称为巨魔女性，后来被揭示为拥有三个头的巨人的姐妹）。她拥有变身的能力，囚禁了真正的女王，取而代之。这个故事被归类为ATU 462 '被驱逐的女王与食人魔女王'的子类型。",
+   "variants": "这个故事被视为阿尔内-汤普森-乌瑟类型462 '被驱逐的女王与食人魔女王'的一个版本，与意大利故事《龙》（Pentamerone IV. 5）相似。此外，它还与约瑟夫·雅各布斯（Joseph Jacobs）收集的印度童话《七位女王的儿子》有关。这个故事的变体在南亚和拉丁美洲的民俗传统中也得到了确认。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "この説話はアイスランドの民話で、ヨハン・アルナソン（Jón Árnason）によって1864年に収集されました。その後、アンドリュー・ラング（Andrew Lang）の童話集『黄色い妖精の本（The Yellow Fairy Book）』に1894年に英語に翻訳されました。",
+   "legend": "この物語の主人公は巨人の女性（スケサ；他の場所ではトロールの女性と呼ばれ、三つの頭を持つ巨人の姉妹であることが明らかになります）です。彼女は変身能力を持ち、本物の女王を監禁したまま女王の座を奪います。この物語はATU 462「追放された女王たちとオーグレスの女王」のサブタイプに分類されます。",
+   "variants": "この物語はアーネ・トンプソン・ウーザータイプ462「追放された女王たちとオーグレスの女王」のバージョンと見なされ、イタリアの物語『ドラゴン』（ペンタメローネ IV. 5）に類似しています。また、ジョセフ・ジェイコブス（Joseph Jacobs）が収集したインドの童話『七人の女王の息子』とも関連があります。この物語の変種は南アジアやラテンアメリカの民俗伝統でも確認されています。",
+   "culture": ""
+  }
+ }
+}

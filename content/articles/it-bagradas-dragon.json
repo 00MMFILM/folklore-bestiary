@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Bagradas Dragon",
+ "sourceLang": "en",
+ "sourceChars": 2588,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Bagradas%20Dragon",
+ "generatedAt": "2026-12-30T13:01:57.133Z",
+ "locales": {
+  "ko": {
+   "origin": "Bagradas 드래곤은 기원전 256년경 제1차 포에니 전쟁 동안 여러 고대 저자들에 의해 전해진 전설적인 생물로, 튀니지의 바그라다 강(현재의 메제르다) 유역에서 이야기된다.",
+   "legend": "모든 고대 로마 자료들은 Bagradas 드래곤을 거대한 다리가 없는 뱀으로 묘사하며, 수영과 빠른 이동이 가능하고, 비늘과 단단한 갈비뼈를 이용해 언덕을 오를 수 있다고 전해진다. 거의 모든 고대 저자들에 따르면, 드래곤의 탈피한 피부는 120 로마 피트(약 35미터) 길이였으며, 등은 군인의 방패처럼 맞물린 매우 단단한 비늘로 덮여 있었다. 이 파충류는 물을 길으러 간 병사들을 공격하여 그들을 통째로 삼키거나, 꼬리로 부수거나, 짓밟거나, 전염병 같은 숨결로 기절시키는 것으로 알려져 있다.",
+   "variants": "",
+   "culture": "현대 역사학자와 동물학자들은 고대 지중해에서 35미터 길이의 파충류가 실제로 존재했을 가능성을 배제하고 있으나, 많은 학자들은 이 전설이 실제 사건에서 유래했을 가능성이 있다고 믿고 있다. 가장 유력한 후보는 아프리카 바위 비단뱀으로, 현재 7~9미터에 이르는 큰 물을 좋아하는 뱀이다. 그러나 이 종은 북아프리카가 아닌 사하라 이남 아프리카에 서식한다. 이 이론과 관련된 유일한 논란은 비단뱀이 독이 없다는 점으로, 고대 저자들이 묘사한 '전염병 같은 숨결'은 후대의 문학적 창작일 가능성이 높다. 한편, 이 생물이 악어였을 가능성은 모든 자료가 다리가 없다고 명시하고 있기 때문에 배제된다."
+  },
+  "en": {
+   "origin": "The Bagradas Dragon is a legendary creature mentioned by several ancient authors around 256 BC during the First Punic War, said to inhabit the Bagradas River (present-day Medjerda) region of Tunisia.",
+   "legend": "All ancient Roman sources describe the Bagradas Dragon as a gigantic legless serpent, capable of swimming and moving quickly, and able to climb hills using its scales and sturdy ribs. According to nearly all ancient authors, the dragon's shed skin was said to be 120 Roman feet (about 35 meters) long, and its back was covered with very hard scales that interlocked like a soldier's shield. This reptile was known to attack soldiers who went to fetch water, swallowing them whole, crushing them with its tail, trampling them, or stunning them with a breath like a plague.",
+   "variants": "",
+   "culture": "Modern historians and zoologists dismiss the possibility that a 35-meter-long reptile actually existed in the ancient Mediterranean, but many scholars believe that this legend may have originated from real events. The most likely candidate is the African rock python, a large, water-loving snake that currently reaches lengths of 7 to 9 meters. However, this species inhabits sub-Saharan Africa, not North Africa. The only controversy related to this theory is that pythons are non-venomous, making it likely that the 'plague-like breath' described by ancient authors is a later literary creation. Meanwhile, the possibility that this creature was a crocodile is ruled out because all sources explicitly state that it had no legs."
+  },
+  "zh": {
+   "origin": "Bagradas 龙是公元前256年左右在第一次布匿战争期间由多位古代作者传述的传奇生物，故事发生在突尼斯的巴格拉达河（现今的梅泽尔达）流域。",
+   "legend": "所有古代罗马资料都将 Bagradas 龙描述为一条巨大的无腿蛇，能够游泳和快速移动，并且据说可以利用鳞片和坚硬的肋骨爬上山丘。几乎所有古代作者都认为，龙的脱落皮肤长达120罗马尺（约35米），背部覆盖着像士兵的盾牌一样紧密的非常坚硬的鳞片。这种爬行动物被认为会攻击去取水的士兵，吞下他们，或用尾巴击碎他们，或踩踏他们，或用像瘟疫一样的气息使他们昏迷。",
+   "variants": "",
+   "culture": "现代历史学家和动物学家排除了在古地中海存在35米长的爬行动物的可能性，但许多学者相信这个传说可能源于真实事件。最有可能的候选者是非洲岩蛇，目前是一种喜欢水的大蛇，长度达到7到9米。然而，这种蛇栖息在撒哈拉以南的非洲，而非北非。与这一理论相关的唯一争议是，蛇是无毒的，古代作者所描述的“瘟疫一样的气息”很可能是后代的文学创作。另一方面，由于所有资料都明确指出这种生物没有腿，因此排除了它是鳄鱼的可能性。"
+  },
+  "ja": {
+   "origin": "Bagradas ドラゴンは紀元前256年頃、第1次ポエニ戦争の間にいくつかの古代著者によって伝えられた伝説的な生物で、チュニジアのバグラダ川（現在のメゼルダ）流域で語られています。",
+   "legend": "すべての古代ローマの資料はBagradas ドラゴンを巨大な足のない蛇として描写し、泳ぎや迅速な移動が可能で、うろこや硬い肋骨を使って丘を登ることができると伝えられています。ほぼすべての古代著者によれば、ドラゴンの脱皮した皮は120ローマフィート（約35メートル）の長さであり、背中は兵士の盾のように重なり合った非常に硬いうろこで覆われていました。この爬虫類は水を汲みに行った兵士たちを攻撃し、彼らを丸ごと飲み込んだり、尾で叩き潰したり、踏みつけたり、伝染病のような息で気絶させることで知られています。",
+   "variants": "",
+   "culture": "現代の歴史家や動物学者は、古代地中海で35メートルの爬虫類が実際に存在した可能性を排除していますが、多くの学者はこの伝説が実際の出来事に由来している可能性があると信じています。最も有力な候補はアフリカの岩のボアで、現在7〜9メートルに達する大きな水を好む蛇です。しかし、この種は北アフリカではなくサハラ以南のアフリカに生息しています。この理論に関連する唯一の論争は、ボアが毒を持たないという点であり、古代著者が描写した「伝染病のような息」は後世の文学的創作である可能性が高いです。一方、この生物がワニであった可能性は、すべての資料が足がないと明記しているため排除されます。"
+  }
+ }
+}

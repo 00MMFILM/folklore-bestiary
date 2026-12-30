@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Balarama",
+ "sourceLang": "en",
+ "sourceChars": 16476,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Balarama",
+ "generatedAt": "2026-12-30T13:02:13.193Z",
+ "locales": {
+  "ko": {
+   "origin": "Balarama는 고대 신으로, 인도 역사에서 서사시 시대에 두드러진 존재로 여겨진다. 그의 아이코노그래피는 다수의 농업 도구와 함께 나타나며, 이는 그가 농업 문화에서 유래했음을 나타낸다.",
+   "legend": "Balarama는 Vasudeva의 아들로, 악한 왕 Kamsa의 위협으로부터 태어났다. 그는 Devaki의 자궁에서 Rohini의 자궁으로 옮겨져 태어났으며, 강력한 힘으로 인해 Balarama라는 이름을 얻게 되었다. 그는 Krishna와 함께 성장하며, 여러 악당들과 싸우고, 교육을 받으며 결혼하였다.",
+   "variants": "",
+   "culture": "Balarama는 힌두교 전통에서 농부의 수호신으로 묘사되며, 그의 이미지는 예술 작품에서 고대부터 존재해왔다. 그는 종종 Krishna와 함께 묘사되며, 현대 문화에서도 그와 관련된 다양한 축제와 신앙이 이어지고 있다."
+  },
+  "en": {
+   "origin": "Balarama is an ancient deity, considered a prominent figure in the epic period of Indian history. His iconography appears with various agricultural tools, indicating that he originated from an agricultural culture.",
+   "legend": "Balarama was born as the son of Vasudeva, born to counter the threat of the evil king Kamsa. He was transferred from the womb of Devaki to the womb of Rohini and earned the name Balarama due to his immense strength. He grew up alongside Krishna, fought against various villains, received education, and got married.",
+   "variants": "",
+   "culture": "Balarama is depicted as the guardian deity of farmers in Hindu tradition, and his image has existed in artworks since ancient times. He is often portrayed alongside Krishna, and various festivals and beliefs related to him continue in modern culture."
+  },
+  "zh": {
+   "origin": "Balarama是古代神祇，被认为是印度历史上史诗时代的显著存在。他的图像与多种农业工具一起出现，这表明他起源于农业文化。",
+   "legend": "Balarama是Vasudeva的儿子，因恶王Kamsa的威胁而出生。他从Devaki的子宫转移到Rohini的子宫中出生，由于强大的力量而得名Balarama。他与Krishna一起成长，战斗各种恶棍，接受教育并结婚。",
+   "variants": "",
+   "culture": "Balarama在印度教传统中被描绘为农民的守护神，他的形象自古以来就存在于艺术作品中。他常常与Krishna一起被描绘，现代文化中也延续着与他相关的各种节日和信仰。"
+  },
+  "ja": {
+   "origin": "バララーマ (Balarama) は古代の神であり、インドの歴史において叙事詩の時代に際立った存在と見なされている。彼のアイコノグラフィーは多数の農業道具と共に現れ、彼が農業文化に由来していることを示している。",
+   "legend": "バララーマ (Balarama) はヴァスデーヴァ (Vasudeva) の息子であり、悪王カムサ (Kamsa) の脅威から生まれた。彼はデーヴァキ (Devaki) の子宮からローヒニ (Rohini) の子宮に移されて生まれ、強力な力のためにバララーマという名前を得た。彼はクリシュナ (Krishna) と共に成長し、様々な悪党と戦い、教育を受け、結婚した。",
+   "variants": "",
+   "culture": "バララーマ (Balarama) はヒンドゥー教の伝統で農夫の守護神として描かれ、彼のイメージは古代から芸術作品に存在してきた。彼はしばしばクリシュナ (Krishna) と共に描かれ、現代文化でも彼に関連する様々な祭りや信仰が続いている。"
+  }
+ }
+}

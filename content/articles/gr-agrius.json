@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Agrius",
+ "sourceLang": "en",
+ "sourceChars": 2321,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Agrius",
+ "generatedAt": "2026-12-30T13:02:41.661Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "그리스 신화에서 'Agrius'는 여러 존재를 지칭하는 이름이다. 첫 번째로, 그는 가이아의 아들인 거인 중 하나로, 기가톨로마키(Gigantomachy)에서 올림포스 신들과 싸우다가 모이라이(Moirai)에 의해 청동으로 만든 곤봉으로 처치당했다. 두 번째로, 그는 칼리돈의 왕 포르타온(Porthaon)의 아들이며, 세 번째로는 폴리폰테(Polyphonte)와 곰의 아들로, 쌍둥이 형제인 오레우스(Oreius)와 함께 언급된다. 또한, 그는 헤라클레스와 싸운 켄타우로스 중 하나로도 알려져 있다. 마지막으로, 그는 오디세우스의 아들로, 키르케(Circe)와의 사이에서 태어난 라티누스(Latinus)와 텔레고노스(Telegonus)의 형제이기도 하다.",
+   "variants": "",
+   "culture": "대중문화나 현대적 수용에 대한 언급은 없다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "In Greek mythology, 'Agrius' is a name that refers to several beings. First, he is one of the giants, a son of Gaia, who was defeated by the Moirai with a bronze club while fighting against the Olympian gods during the Gigantomachy. Second, he is the son of Porthaon, the king of Calydon. Third, he is mentioned as the son of Polyphonte and a bear, alongside his twin brother Oreius. Additionally, he is known as one of the centaurs who fought against Heracles. Lastly, he is also the son of Odysseus and the brother of Latinus and Telegonus, born from Circe.",
+   "variants": "",
+   "culture": "There is no mention of popular culture or modern adaptations."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "在希腊神话中，'Agrius'是一个指代多个存在的名字。首先，他是盖亚（Gaia）的儿子之一，是巨人之一，在巨人之战（Gigantomachy）中与奥林匹斯神（Olympian gods）作战，最终被命运女神（Moirai）用青铜制成的棍棒击败。其次，他是卡利顿（Calydon）国王波尔塔翁（Porthaon）的儿子，第三，他是波利丰特（Polyphonte）和熊的儿子，与他的双胞胎兄弟奥雷乌斯（Oreius）一起被提及。此外，他还被认为是与赫拉克勒斯（Heracles）作战的半人马之一。最后，他是奥德修斯（Odysseus）的儿子，拉提努斯（Latin）和特雷戈诺斯（Telegonus）是他与基尔克（Circe）之间的兄弟。",
+   "variants": "",
+   "culture": "没有关于大众文化或现代接受的提及。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "ギリシャ神話において「Agrius」は複数の存在を指す名前である。第一に、彼はガイアの息子である巨人の一人で、ギガントマキ(Gigantomachy)でオリュンポスの神々と戦い、モイライ(Moirai)によって青銅で作られたこん棒で倒された。第二に、彼はカリドンの王ポルタオン(Porthaon)の息子であり、第三に、ポリフォンテ(Polyphonte)とクマの息子で、双子の兄弟オレウス(Oreius)と共に言及される。また、彼はヘラクレスと戦ったケンタウロスの一人としても知られている。最後に、彼はオデュッセウスの息子で、キルケ(Circe)との間に生まれたラティヌス(Latinus)とテレゴノス(Telegonus)の兄弟でもある。",
+   "variants": "",
+   "culture": "大衆文化や現代的受容に関する言及はない。"
+  }
+ }
+}

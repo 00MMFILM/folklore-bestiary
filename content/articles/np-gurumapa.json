@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Gurumapa",
+ "sourceLang": "en",
+ "sourceChars": 2362,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Gurumapa",
+ "generatedAt": "2026-12-30T13:02:27.169Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Gurumāpā는 네팔 만달라의 민속에서 전해지는 신화적 존재로, 불순종하는 아이들을 데려간다고 전해진다. 그는 카트만두의 한 들판으로 추방되었다. Gurumapa의 이야기는 뉴아르 사회에서 가장 잘 알려진 민속 이야기 중 하나로, 그는 무서운 얼굴과 튀어나온 송곳니를 가진 거인으로 묘사된다. \n\n이 이야기는 Kesh Chandra라는 인물로 시작된다. 그는 카트만두 중앙에 위치한 신성한 안뜰인 이툼바하에 살고 있었으며, 도박으로 모든 재산을 잃은 후 여동생과 함께 살게 된다. 그는 점심을 담아준 접시까지 훔쳐 도박을 하자, 여동생은 그에게 교훈을 주기 위해 밥을 바닥에 제공하였다. 상처받은 Kesh Chandra는 음식을 손수건에 싸서 도시 외곽의 숲으로 걸어갔고, 그곳에서 썩은 밥과 구더기를 발견하게 된다.",
+   "variants": "",
+   "culture": "Gurumapa는 지역 주민들에 의해 불순종하는 아이들을 경고하는 존재로 여겨지며, 매년 홀리 축제의 밤에 그를 위해 밥과 물소 고기를 준비하여 들판에 남겨두는 전통이 이어지고 있다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Gurumāpā is a mythical being passed down in the folklore of the Nepal Mandala, said to take away disobedient children. He was banished to a field in Kathmandu. The story of Gurumāpā is one of the best-known folk tales in the Newar society, where he is depicted as a giant with a terrifying face and protruding fangs. \n\nThe story begins with a character named Kesh Chandra. He lived in Itumbaha, a sacred courtyard located in the center of Kathmandu, and after losing all his possessions to gambling, he ended up living with his younger sister. After he even stole the plate that held his lunch to gamble, his sister served rice on the floor to teach him a lesson. Hurt, Kesh Chandra wrapped the food in a handkerchief and walked to the forest on the outskirts of the city, where he discovered rotten rice and maggots.",
+   "variants": "",
+   "culture": "Gurumāpā is regarded by the local people as a warning figure for disobedient children, and there is a tradition of preparing rice and buffalo meat for him and leaving it in the fields on the night of the Holi festival every year."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Gurumāpā是尼泊尔曼达拉民俗中传说的神话存在，传说他会带走不听话的孩子。他被驱逐到加德满都的一片田野。Gurumapa的故事是纽瓦尔社会中最著名的民间故事之一，他被描绘成一个有着可怕面孔和突出的獠牙的巨人。\n\n这个故事始于一个名叫Kesh Chandra的人。他住在加德满都中央的神圣庭院Itumbaha，后来因赌博失去了所有财产，与妹妹一起生活。他甚至偷了用来装午餐的盘子去赌博，妹妹为了给他上课，把饭放在地上。受伤的Kesh Chandra把食物用手帕包好，走到城市郊外的森林里，在那里发现了腐烂的米饭和蛆虫。",
+   "variants": "",
+   "culture": "Gurumapa被当地居民视为警告不听话孩子的存在，每年在胡里节的夜晚，传统上会为他准备米饭和水牛肉，留在田野上。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "グルマーパ（Gurumāpā）はネパールのマンダラの民俗で伝えられる神話的存在で、言うことを聞かない子供たちを連れて行くと言われている。彼はカトマンズのある野原に追放された。グルマーパの物語はニュワール社会で最もよく知られている民話の一つで、彼は恐ろしい顔と突き出た牙を持つ巨人として描かれている。\n\nこの物語はケシュ・チャンドラ（Kesh Chandra）という人物から始まる。彼はカトマンズの中心に位置する神聖な中庭であるイトゥンバハ（Itumbaha）に住んでおり、ギャンブルで全財産を失った後、妹と一緒に暮らすことになる。彼は昼食を入れてくれた皿まで盗んでギャンブルをしたため、妹は彼に教訓を与えるためにご飯を床に提供した。傷ついたケシュ・チャンドラは食べ物をハンカチに包んで街の外れの森へ歩いて行き、そこで腐ったご飯とウジ虫を見つけることになる。",
+   "variants": "",
+   "culture": "グルマーパ（Gurumapa）は地域住民によって言うことを聞かない子供たちを警告する存在と見なされており、毎年ホーリー祭の夜に彼のためにご飯と水牛の肉を準備して野原に残す伝統が続いている。"
+  }
+ }
+}

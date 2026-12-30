@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Assassin's mace",
+ "sourceLang": "en",
+ "sourceChars": 7270,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Assassin's%20mace",
+ "generatedAt": "2026-12-30T13:03:00.729Z",
+ "locales": {
+  "ko": {
+   "origin": "암살자의 메이스(杀手锏; Shāshǒujiǎn)는 전설적인 고대 중국 무기로, 전투에서 적의 칼날을 부수거나 적의 갑옷을 뚫을 수 있는 손 망치의 형태로 사용되었다. 이 용어는 고대 중국의 전설에서 유래되었으며, 영웅이 이 무기를 사용하여 훨씬 더 강력한 적을 물리쳤다는 이야기를 담고 있다.",
+   "legend": "암살자의 메이스는 전설적인 무기로, 강력한 적을 상대할 때 사용되는 비밀 무기로 묘사된다. 이 무기는 적의 무기를 파괴하거나 방어구를 뚫는 데 사용되며, 고대 중국의 전투에서 중요한 역할을 했다.",
+   "variants": "",
+   "culture": "현대 중국에서는 암살자의 메이스라는 용어가 새로운 무기 시스템을 설명하는 데 자주 사용된다. 이 용어는 비대칭 전쟁 및 접근 차단 능력을 나타내는 군사적 맥락에서 사용되며, 중국의 군사 전략가들은 이를 통해 미국과의 군사적 우위를 점하기 위한 기술이나 전략 그룹을 설명하고 있다."
+  },
+  "en": {
+   "origin": "The Assassin's Mace (杀手锏; Shāshǒujiǎn) is a legendary ancient Chinese weapon, used in battle in the form of a hand hammer capable of breaking an enemy's blade or penetrating their armor. This term originates from ancient Chinese legends, which tell stories of heroes using this weapon to defeat much stronger foes.",
+   "legend": "The Assassin's Mace is described as a legendary weapon, a secret weapon used when facing powerful enemies. This weapon is used to destroy enemy weapons or penetrate armor, playing a significant role in ancient Chinese combat.",
+   "variants": "",
+   "culture": "In modern China, the term Assassin's Mace is often used to describe a new weapon system. This term is used in a military context to denote asymmetric warfare and access denial capabilities, with Chinese military strategists using it to describe technologies or strategic groups aimed at gaining military superiority over the United States."
+  },
+  "zh": {
+   "origin": "暗杀者的梅斯(杀手锏; Shāshǒujiǎn)是传说中的古代中国武器，作为一种手锤在战斗中用于击碎敌人的刀刃或穿透敌人的盔甲。这个术语源于古代中国的传说，讲述了一位英雄使用这件武器击败了更强大的敌人的故事。",
+   "legend": "暗杀者的梅斯是一种传奇武器，被描述为在面对强大敌人时使用的秘密武器。这种武器用于摧毁敌人的武器或穿透防具，在古代中国的战斗中发挥了重要作用。",
+   "variants": "",
+   "culture": "在现代中国，暗杀者的梅斯这个术语常用于描述新的武器系统。这个术语在军事背景中用于表示非对称战争和接触阻断能力，中国的军事战略家们通过它来描述与美国争夺军事优势的技术或战略集团。"
+  },
+  "ja": {
+   "origin": "暗殺者のメイス（杀手锏; Shāshǒujiǎn）は伝説的な古代中国の武器で、戦闘で敵の刃を砕いたり、敵の鎧を貫通するための手のハンマーの形で使用されました。この用語は古代中国の伝説に由来し、英雄がこの武器を使ってはるかに強力な敵を打ち負かしたという物語を含んでいます。",
+   "legend": "暗殺者のメイスは伝説的な武器で、強力な敵に対抗する際に使用される秘密の武器として描かれています。この武器は敵の武器を破壊したり、防具を貫通するために使用され、古代中国の戦闘で重要な役割を果たしました。",
+   "variants": "",
+   "culture": "現代中国では暗殺者のメイスという用語が新しい武器システムを説明するために頻繁に使用されます。この用語は非対称戦争およびアクセス阻止能力を示す軍事的文脈で使用され、中国の軍事戦略家たちはこれを通じてアメリカとの軍事的優位を確保するための技術や戦略グループを説明しています。"
+  }
+ }
+}
