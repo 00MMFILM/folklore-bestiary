@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Nguruvilu",
+ "sourceLang": "en",
+ "sourceChars": 7146,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Nguruvilu",
+ "generatedAt": "2026-12-31T13:23:21.380Z",
+ "locales": {
+  "ko": {
+   "origin": "Nguruvilu는 칠레에 거주하는 원주민 마푸체의 종교에서 유래한 전설적인 생물이다.",
+   "legend": "Nguruvilu는 여우 같은 머리와 뱀 같은 몸을 가진 생물로, 사람을 잡아먹거나 피를 빨아먹는 것으로 전해진다. 이 생물은 호수나 강에 살며, 긴 꼬리로 사람을 붙잡아 물속으로 끌고 간다고 한다. 전통적으로 'guruvilu'는 '괴물 같은 크기'를 가진 존재로 여겨져, 원주민들은 이 생물이 출몰하는 호수에서 목욕하는 것을 피했다고 전해진다. 그러나 다른 전승에서는 Nguruvilu가 고양이 같은 머리와 날씬한 몸을 가진 생물로 묘사되기도 했다.",
+   "variants": "Nguruvilu는 여러 형태로 불리며, Mapudungun에서는 Guirivilo, Nirivilo, ñirivilo 등 다양한 변형이 존재한다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Nguruvilu is a legendary creature originating from the religion of the indigenous Mapuche people residing in Chile.",
+   "legend": "Nguruvilu is described as a creature with a fox-like head and a snake-like body, known for eating people or sucking their blood. This creature is said to live in lakes or rivers, using its long tail to grab people and pull them underwater. Traditionally, 'guruvilu' is considered to be a being of 'monster-like size', and it is said that indigenous people avoided bathing in lakes where this creature was known to appear. However, in other traditions, Nguruvilu is also described as a creature with a cat-like head and a slender body.",
+   "variants": "Nguruvilu is referred to by various names, with different variations existing in Mapudungun such as Guirivilo, Nirivilo, and ñirivilo.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "Nguruvilu是源自居住在智利的原住民马普切（Mapuche）宗教的传说生物。",
+   "legend": "Nguruvilu是一种拥有狐狸般头部和蛇般身体的生物，传说中它会捕食人类或吸食血液。这个生物生活在湖泊或河流中，长长的尾巴会抓住人类并将其拖入水中。传统上，'guruvilu'被视为一种'怪物般的大小'的存在，因此原住民们传说中会避免在这个生物出没的湖泊中洗澡。然而，在其他传说中，Nguruvilu被描述为一种拥有猫般头部和纤细身体的生物。",
+   "variants": "Nguruvilu有多种形式的称呼，在马普杜根（Mapudungun）中有Guirivilo、Nirivilo、ñirivilo等多种变体。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "Nguruviluはチリに住む先住民マプチェの宗教に由来する伝説的な生物です。",
+   "legend": "Nguruviluは狐のような頭と蛇のような体を持つ生物で、人を捕まえて食べたり、血を吸ったりすると伝えられています。この生物は湖や川に住み、長い尾で人を捕まえて水中に引きずり込むと言われています。伝統的に「guruvilu」は「怪物のような大きさ」を持つ存在と見なされ、先住民たちはこの生物が出没する湖での入浴を避けたと伝えられています。しかし、他の伝承ではNguruviluが猫のような頭と細い体を持つ生物として描かれることもありました。",
+   "variants": "Nguruviluはさまざまな形で呼ばれ、マプドゥングン語ではGuirivilo、Nirivilo、ñiriviloなどのさまざまな変種が存在します。",
+   "culture": ""
+  }
+ }
+}

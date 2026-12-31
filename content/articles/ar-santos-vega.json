@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Santos Vega",
+ "sourceLang": "en",
+ "sourceChars": 1515,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Santos%20Vega",
+ "generatedAt": "2026-12-31T13:23:05.748Z",
+ "locales": {
+  "ko": {
+   "origin": "Santos Vega는 아르헨티나의 전설적인 가우초이자 무적의 파야도르로, 악마가 변장한 파야도르 후안 신 로파(Clothless John)에게만 패배한 인물로 전해진다. 전설에 따르면 그는 산 클레멘테 델 투유 근처에 묻혀 있다고 한다.",
+   "legend": "Santos Vega는 전설적인 아르헨티나의 가우초로, 노래 대결에서 경쟁하는 일종의 음유시인인 파야도르로 알려져 있다. 그는 악마와의 대결에서 패배한 것으로 전해지며, 그의 전설은 아르헨티나 문학과 문화에 깊은 영향을 미쳤다.",
+   "variants": "아르헨티나의 대통령 바르톨로메 미트레가 이 전설을 바탕으로 첫 번째 시를 작곡하였고, 이후 힐라리오 아스카수비가 'Santos Vega o los Mellizos de la Flor'라는 긴 시를 썼다. 에두아르도 구티에레즈는 'Santos Vega와 그의 친구 카르모나가 정의에 의해 기소된 이야기'라는 연재 소설을 발표하였다. 마지막으로 라파엘 오블리가도 구티에레즈의 작품에서 영감을 받아 그의 최고의 시 'Santos Vega'를 작곡하였다.",
+   "culture": "1936년에는 Santos Vega를 주제로 한 영화가 개봉되었다."
+  },
+  "en": {
+   "origin": "Santos Vega is a legendary gaucho and invincible payador from Argentina, said to have only been defeated by the demon disguised as the payador Juan Sin Ropa (Clothless John). According to legend, he is said to be buried near San Clemente del Tuyú.",
+   "legend": "Santos Vega is known as a legendary gaucho from Argentina, a type of bard who competes in song duels known as payador. He is said to have been defeated in a contest against the devil, and his legend has had a profound impact on Argentine literature and culture.",
+   "variants": "The President of Argentina, Bartolomé Mitre, composed the first poem based on this legend, and later Hilario Ascasubi wrote a long poem titled 'Santos Vega o los Mellizos de la Flor'. Eduardo Gutiérrez published a serialized novel called 'The Story of Santos Vega and His Friend Carmona Accused by Justice'. Finally, Rafael Obliga was inspired by Gutiérrez's work to compose his best poem 'Santos Vega'.",
+   "culture": "In 1936, a film themed around Santos Vega was released."
+  },
+  "zh": {
+   "origin": "Santos Vega是阿根廷的传奇牛仔和无敌的歌手，据说只输给了化身为歌手的恶魔胡安·辛·罗帕（Clothless John）。传说中，他被埋葬在圣克莱门特·德尔·图尤（San Clemente del Tuyú）附近。",
+   "legend": "Santos Vega是传奇的阿根廷牛仔，被称为在歌唱对决中竞争的吟游诗人。他在与恶魔的对决中失败，他的传说对阿根廷文学和文化产生了深远的影响。",
+   "variants": "阿根廷总统巴尔托洛梅·米特雷基于这个传说创作了第一首诗，随后希拉里奥·阿斯卡苏比写了长诗《Santos Vega o los Mellizos de la Flor》。爱德华多·古铁雷斯发表了连载小说《Santos Vega与他的朋友卡尔莫纳被指控的故事》。最后，拉斐尔·奥布利基受到古铁雷斯作品的启发，创作了他的最佳诗作《Santos Vega》。",
+   "culture": "1936年，以Santos Vega为主题的电影上映。"
+  },
+  "ja": {
+   "origin": "サントス・ベガ（Santos Vega）はアルゼンチンの伝説的なガウチョであり、無敵のパヤドールとして知られ、悪魔に変装したパヤドール、フアン・シン・ロファ（Clothless John）にのみ敗北した人物として伝えられています。伝説によれば、彼はサン・クレメンテ・デル・トゥユの近くに埋まっていると言われています。",
+   "legend": "サントス・ベガは伝説的なアルゼンチンのガウチョであり、歌の対決で競い合う一種の吟遊詩人であるパヤドールとして知られています。彼は悪魔との対決で敗北したと伝えられ、彼の伝説はアルゼンチンの文学と文化に深い影響を与えました。",
+   "variants": "アルゼンチンの大統領バルトロメ・ミトレがこの伝説を基に最初の詩を作曲し、その後ヒラリオ・アスカスビが「サントス・ベガまたは花の双子（Santos Vega o los Mellizos de la Flor）」という長詩を書きました。エドゥアルド・グティエレスは「サントス・ベガと彼の友人カルモナが正義によって起訴された物語」という連載小説を発表しました。最後にラファエル・オブリガドはグティエレスの作品からインスピレーションを受けて、彼の最高の詩「サントス・ベガ（Santos Vega）」を作曲しました。",
+   "culture": "1936年にはサントス・ベガをテーマにした映画が公開されました。"
+  }
+ }
+}

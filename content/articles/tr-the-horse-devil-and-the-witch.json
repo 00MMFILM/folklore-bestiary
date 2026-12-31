@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "The Horse-Devil and the Witch",
+ "sourceLang": "en",
+ "sourceChars": 83324,
+ "sourceUrl": "https://en.wikipedia.org/wiki/The%20Horse-Devil%20and%20the%20Witch",
+ "generatedAt": "2026-12-31T13:23:28.728Z",
+ "locales": {
+  "ko": {
+   "origin": "이 이야기는 19세기 후반 헝가리의 터키학자 이그나츠 쿠노스(Ignác Kúnos)에 의해 처음 수집된 터키의 동화이다.",
+   "legend": "이 이야기는 한 공주가 동물의 변장으로 청년과 결혼하고, 그의 신뢰를 깨뜨려 그를 잃은 후 그의 어머니 집에서 그를 찾기 위해 힘든 일을 하게 되는 내용을 담고 있다. 이 이야기는 '동물 남편' 또는 '잃어버린 남편을 찾는 이야기'의 국제적인 주기에 속하며, 여기서 인간 공주가 초자연적인 남편과 결혼하고 그를 잃은 후 그를 찾기 위한 여정을 떠나는 구조를 가지고 있다. 터키와 인근 지역에서는 초자연적인 남편이 말의 형태로 나타날 수 있다.",
+   "variants": "이 이야기는 여러 언어로 번역되었으며, 독일어로는 'Der Ross-Dew und die Hexe', 영어로는 'The Horse and the She-Devil', 스페인어로는 'El Caballo del Genio y el Látigo', 프랑스어로는 'Le Cheval enchanté et la Sorcière'로 알려져 있다. 터키의 민속학자들은 이 이야기를 'TTV 98, Der Pferdemann'으로 분류하며, 여러 변형이 존재한다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "This story is a Turkish fairy tale first collected by the Hungarian Turkologist Ignác Kúnos in the late 19th century.",
+   "legend": "This story tells of a princess who marries a young man in disguise as an animal, and after breaking his trust and losing him, she has to work hard to find him at his mother's house. This story belongs to the international cycle of 'animal husbands' or 'the tale of searching for a lost husband', where a human princess marries a supernatural husband and embarks on a journey to find him after losing him. In Turkey and nearby regions, the supernatural husband may appear in the form of a horse.",
+   "variants": "This story has been translated into several languages, known in German as 'Der Ross-Dew und die Hexe', in English as 'The Horse and the She-Devil', in Spanish as 'El Caballo del Genio y el Látigo', and in French as 'Le Cheval enchanté et la Sorcière'. Turkish folklorists classify this story as 'TTV 98, Der Pferdemann', and there are several variations.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "这个故事是19世纪后半期匈牙利的土耳其学者伊格纳茨·库诺斯（Ignác Kúnos）首次收集的土耳其童话。",
+   "legend": "这个故事讲述了一位公主通过动物的伪装与一位青年结婚，在背叛了他的信任后失去了他，并在他的母亲家中努力寻找他的经历。这个故事属于“动物丈夫”或“寻找失去的丈夫”的国际主题周期，其中人类公主与超自然的丈夫结婚，在失去他后踏上寻找他的旅程。在土耳其及其周边地区，超自然的丈夫可能以马的形态出现。",
+   "variants": "这个故事被翻译成多种语言，德语称为《Der Ross-Dew und die Hexe》，英语称为《The Horse and the She-Devil》，西班牙语称为《El Caballo del Genio y el Látigo》，法语称为《Le Cheval enchanté et la Sorcière》。土耳其的民俗学家将这个故事归类为《TTV 98, Der Pferdemann》，并存在多种变体。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "この話は19世紀後半、ハンガリーのトルコ学者イグナーツ・クーノス(Ignác Kúnos)によって初めて収集されたトルコの童話である。",
+   "legend": "この話は、一人の王女が動物の変装をして青年と結婚し、彼の信頼を裏切って彼を失った後、彼の母の家で彼を探すために苦労する内容を含んでいる。この話は「動物の夫」または「失われた夫を探す話」の国際的なサイクルに属し、ここでは人間の王女が超自然的な夫と結婚し、彼を失った後に彼を探す旅に出る構造を持っている。トルコとその近隣地域では、超自然的な夫が馬の形で現れることがある。",
+   "variants": "この話は多くの言語に翻訳されており、ドイツ語では「Der Ross-Dew und die Hexe」、英語では「The Horse and the She-Devil」、スペイン語では「El Caballo del Genio y el Látigo」、フランス語では「Le Cheval enchanté et la Sorcière」として知られている。トルコの民俗学者たちはこの話を「TTV 98, Der Pferdemann」と分類しており、いくつかの変形が存在する。",
+   "culture": ""
+  }
+ }
+}

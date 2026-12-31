@@ -5653,5 +5653,155 @@
     "status": "generated",
     "at": "2026-12-30T13:03:11.504Z",
     "retryAfter": "2026-12-31T13:03:11.504Z"
+  },
+  "in-mahavatar-babaji": {
+    "status": "generated",
+    "at": "2026-12-31T13:22:48.577Z",
+    "retryAfter": "2027-01-01T13:22:48.577Z"
+  },
+  "us-flatwoods-monster": {
+    "status": "generated",
+    "at": "2026-12-31T13:22:48.675Z",
+    "retryAfter": "2027-01-01T13:22:48.675Z"
+  },
+  "ru-meduza-russian-folklore": {
+    "status": "thin",
+    "at": "2026-12-31T13:22:50.064Z",
+    "retryAfter": "2027-01-07T13:22:50.064Z"
+  },
+  "ca-mussie": {
+    "status": "generated",
+    "at": "2026-12-31T13:22:50.688Z",
+    "retryAfter": "2027-01-01T13:22:50.688Z"
+  },
+  "gh-obayifo": {
+    "status": "generated",
+    "at": "2026-12-31T13:22:52.641Z",
+    "retryAfter": "2027-01-01T13:22:52.641Z"
+  },
+  "in-agrasen": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:04.938Z",
+    "retryAfter": "2027-01-01T13:23:04.938Z"
+  },
+  "ar-santos-vega": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:05.749Z",
+    "retryAfter": "2027-01-01T13:23:05.749Z"
+  },
+  "wls-gwyllgi": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:09.178Z",
+    "retryAfter": "2027-01-01T13:23:09.178Z"
+  },
+  "cl-anchimayen": {
+    "status": "thin",
+    "at": "2026-12-31T13:23:09.867Z",
+    "retryAfter": "2027-01-07T13:23:09.867Z"
+  },
+  "cn-wuzhiqi": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:13.915Z",
+    "retryAfter": "2027-01-01T13:23:13.915Z"
+  },
+  "it-cacus": {
+    "status": "rejected",
+    "at": "2026-12-31T13:23:16.934Z",
+    "retryAfter": "2027-01-07T13:23:16.934Z"
+  },
+  "hu-night-raven": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:18.285Z",
+    "retryAfter": "2027-01-01T13:23:18.285Z"
+  },
+  "cl-nguruvilu": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:21.380Z",
+    "retryAfter": "2027-01-01T13:23:21.380Z"
+  },
+  "tr-the-horse-devil-and-the-witch": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:28.729Z",
+    "retryAfter": "2027-01-01T13:23:28.729Z"
+  },
+  "iq-mushussu": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:29.790Z",
+    "retryAfter": "2027-01-01T13:23:29.790Z"
+  },
+  "il-naamah-demon": {
+    "status": "thin",
+    "at": "2026-12-31T13:23:30.503Z",
+    "retryAfter": "2027-01-07T13:23:30.503Z"
+  },
+  "nl-gnome-king-kyrie": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:33.096Z",
+    "retryAfter": "2027-01-01T13:23:33.096Z"
+  },
+  "ru-cuma": {
+    "status": "thin",
+    "at": "2026-12-31T13:23:33.794Z",
+    "retryAfter": "2027-01-07T13:23:33.794Z"
+  },
+  "es-nuberu": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:41.274Z",
+    "retryAfter": "2027-01-01T13:23:41.274Z"
+  },
+  "in-durga": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:49.461Z",
+    "retryAfter": "2027-01-01T13:23:49.461Z"
+  },
+  "fr-lady-of-the-lake": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:49.665Z",
+    "retryAfter": "2027-01-01T13:23:49.665Z"
+  },
+  "gh-asase-ya-afua": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:58.800Z",
+    "retryAfter": "2027-01-01T13:23:58.800Z"
+  },
+  "se-the-bird-grip": {
+    "status": "generated",
+    "at": "2026-12-31T13:23:59.294Z",
+    "retryAfter": "2027-01-01T13:23:59.294Z"
+  },
+  "cn-오신-중국-신화": {
+    "status": "thin",
+    "at": "2026-12-31T13:23:59.607Z",
+    "retryAfter": "2027-01-07T13:23:59.607Z"
+  },
+  "gh-owuo": {
+    "status": "generated",
+    "at": "2026-12-31T13:24:02.369Z",
+    "retryAfter": "2027-01-01T13:24:02.369Z"
+  },
+  "hr-tintilinic": {
+    "status": "thin",
+    "at": "2026-12-31T13:24:03.121Z",
+    "retryAfter": "2027-01-07T13:24:03.121Z"
+  },
+  "br-boiuna": {
+    "status": "generated",
+    "at": "2026-12-31T13:24:08.936Z",
+    "retryAfter": "2027-01-01T13:24:08.936Z"
+  },
+  "ir-akvan-div": {
+    "status": "generated",
+    "at": "2026-12-31T13:24:12.764Z",
+    "retryAfter": "2027-01-01T13:24:12.764Z"
+  },
+  "us-odziozo": {
+    "status": "generated",
+    "at": "2026-12-31T13:24:20.786Z",
+    "retryAfter": "2027-01-01T13:24:20.786Z"
+  },
+  "is-lagarfljot-worm": {
+    "status": "generated",
+    "at": "2026-12-31T13:24:23.391Z",
+    "retryAfter": "2027-01-01T13:24:23.391Z"
   }
 }
