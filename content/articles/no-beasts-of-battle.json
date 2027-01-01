@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Beasts of battle",
+ "sourceLang": "en",
+ "sourceChars": 3309,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Beasts%20of%20battle",
+ "generatedAt": "2027-01-01T13:53:19.079Z",
+ "locales": {
+  "ko": {
+   "origin": "전투의 짐승이라는 용어는 1955년 Francis Peabody Magoun에 의해 처음 사용되었으며, 세 동물의 조합은 1952년 Maurice Bowra에 의해 주제로 고려되었다.",
+   "legend": "전투의 짐승은 고대 영어 및 고대 노르드 문학에서 시적 수사로 등장하며, 늑대, 까마귀, 독수리가 전사들을 따라 전투에 나서고 죽은 자들의 시체를 먹는 것으로 전해진다. 이들은 전투가 시작되기 전, 전장에 나타나 파괴와 죽음의 전조로 여겨지며, 전투가 시작되기 직전에 고통스럽게 도망치는 모습으로 묘사된다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "The term 'beast of battle' was first used in 1955 by Francis Peabody Magoun, and the combination of the three animals was considered as a theme by Maurice Bowra in 1952.",
+   "legend": "The beast of battle appears as a poetic figure in Old English and Old Norse literature, where wolves, ravens, and eagles are said to follow warriors into battle and feast on the corpses of the dead. They are believed to appear on the battlefield before the battle begins, seen as omens of destruction and death, and are depicted as fleeing painfully just before the battle starts.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "战斗的野兽一词最早由Francis Peabody Magoun于1955年使用，三种动物的组合在1952年由Maurice Bowra作为主题考虑。",
+   "legend": "战斗的野兽在古英语和古诺尔斯文学中以诗意的修辞出现，狼、乌鸦和鹰跟随战士们参加战斗，并被传说为吞食死者的尸体。这些生物在战斗开始之前出现在战场上，被视为毁灭和死亡的预兆，并在战斗即将开始时被描绘为痛苦地逃跑的样子。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "戦闘の獣という用語は1955年にフランシス・ピーボディ・マグーン（Francis Peabody Magoun）によって初めて使用され、三つの動物の組み合わせは1952年にモーリス・ボウラ（Maurice Bowra）によってテーマとして考慮された。",
+   "legend": "戦闘の獣は古英語および古ノルド文学において詩的修辞として登場し、オオカミ、カラス、ワシが戦士たちに従い戦闘に出て、死者の遺体を食べると伝えられている。これらは戦闘が始まる前に戦場に現れ、破壊と死の前兆と見なされ、戦闘が始まる直前に苦しみながら逃げる姿で描かれる。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

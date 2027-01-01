@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Asura",
+ "sourceLang": "en",
+ "sourceChars": 18798,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Asura",
+ "generatedAt": "2027-01-01T13:53:30.097Z",
+ "locales": {
+  "ko": {
+   "origin": "Asura(असुर)는 인도 종교에서 존재하는 존재의 한 종류로, 'sura'(데바)의 적을 나타내는 접두사 'a'가 붙어 있다. 이들은 권력을 추구하는 존재로 묘사되며, 힌두교에서 더 자비로운 데바와 관련이 있다. 불교에서는 '타이탄', '반신', 또는 '안티신'으로 번역된다. 힌두 경전에서는 아수라와 데바가 서로를 두려워하는 관계로 묘사된다.",
+   "legend": "아수라는 인도 문헌에서 강력한 초인적 반신으로 묘사되며, 선한 특성과 악한 특성을 모두 지닌 존재로 언급된다. 초기 베다 문헌에서는 선한 아수라를 아디티야(Aditya)라고 부르며, 바루나(Varuna)가 이들을 이끈다. 반면, 악의적인 아수라는 다나바(Danava)라고 불리며, 브리트라(Vritra)가 이들을 이끈다. 아수라는 힌두교와 불교의 많은 우주론적 이론과 전설에 등장한다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Asura (असुर) is a type of being found in Indian religions, with the prefix 'a' indicating the enemy of 'sura' (deva). They are described as beings that seek power and are associated with the more benevolent deva in Hinduism. In Buddhism, they are translated as 'Titan', 'demigod', or 'anti-god'. Hindu scriptures depict a relationship where asuras and devas fear each other.",
+   "legend": "Asuras are depicted in Indian literature as powerful superhuman demigods, mentioned as beings possessing both good and evil traits. In early Vedic texts, the good asuras are referred to as Aditya (आदित्य), led by Varuna (वरुण). In contrast, the malevolent asuras are called Danava (दानव), led by Vritra (वृत्र). Asuras appear in many cosmological theories and legends of Hinduism and Buddhism.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "阿苏拉(Asura)是印度宗教中存在的一种存在，前缀'a'表示与'sura'(德瓦)的敌对关系。它们被描述为追求权力的存在，与印度教中更仁慈的德瓦相关。在佛教中被翻译为'泰坦'、'半神'或'反神'。在印度经典中，阿苏拉和德瓦被描绘为互相畏惧的关系。",
+   "legend": "阿苏拉在印度文献中被描绘为强大的超自然半神，被提及为同时具有善恶特性的存在。在早期的吠陀文献中，善良的阿苏拉被称为阿迪提亚(Aditya)，由瓦鲁纳(Varuna)引导。相反，邪恶的阿苏拉被称为达那瓦(Danava)，由维特拉(Vritra)引导。阿苏拉出现在印度教和佛教的许多宇宙论理论和传说中。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "アスラ（Asura）はインドの宗教に存在する存在の一種で、'スラ'（デーヴァ）の敵を示す接頭辞'a'が付いています。彼らは権力を追求する存在として描かれ、ヒンドゥー教ではより慈悲深いデーヴァと関連しています。仏教では'タイタン'、'半神'、または'アンティシン'と翻訳されます。ヒンドゥー経典ではアスラとデーヴァが互いに恐れ合う関係として描かれています。",
+   "legend": "アスラはインドの文献で強力な超人的半神として描かれ、善の特性と悪の特性の両方を持つ存在として言及されます。初期のヴェーダ文献では善なるアスラをアディティヤ（Aditya）と呼び、ヴァルナ（Varuna）が彼らを導きます。一方、悪意のあるアスラはダナバ（Danava）と呼ばれ、ヴリトラ（Vritra）が彼らを導きます。アスラはヒンドゥー教と仏教の多くの宇宙論的理論や伝説に登場します。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

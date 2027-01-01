@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Nue",
+ "sourceLang": "en",
+ "sourceChars": 10309,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Nue",
+ "generatedAt": "2027-01-01T13:53:41.299Z",
+ "locales": {
+  "ko": {
+   "origin": "Nue는 일본 신화에서 전해지는 전설적인 요괴 또는 몬노케로, 헤이안 시대 말기에 등장하기 시작한 것으로 여겨진다. 다양한 출처에 따라, 이 존재는 니조 천황, 고노에 천황, 고시라카와 천황, 도바 천황 시대 등 여러 시기에 걸쳐 나타났다고 전해진다. Nue의 시각적 외형은 성격이 다른 여러 동물의 조합으로 이루어져 있으며, 원래는 녹색 꿩과 유사한 새로 묘사되었다. 그러나 그 정확한 정체는 알려져 있지 않다.",
+   "legend": "Nue는 원숭이의 머리, 호랑이의 사지, 일본 너구리의 몸체, 그리고 뱀의 앞부분으로 이루어진 꼬리를 가진 일본의 키메라로 묘사된다. 이 요괴는 '히유 히유'라는 소름끼치는 새소리를 내며, 이는 스칼리 쓰러시의 소리와 유사하다고 전해진다. Nue는 형태를 바꿀 수 있는 능력이 있으며, 종종 검은 구름의 형태로 나타난다고 한다. 대개 야행성이며, 대부분의 목격 사례가 밤에 발생한다.",
+   "variants": "Nue-harai Matsuri(누에 쫓기 축제)는 시즈오카 현 이즈노쿠니의 이즈나가오카 온천에서 매년 1월 28일에 열리는 축제이다. 이 축제에서는 누에 춤과 모치 흩뿌리기 등의 행사가 진행된다. 또한, 오사카 항에서는 누에가 엠블럼 디자인의 모티프로 사용된다.",
+   "culture": "Nue는 제미 모토키요의 노래 'Nue'에서 다루어지며, 이는 헤이케 이야기의 세쓰와를 바탕으로 하고 있다. 이 노래는 노 공연의 정기적인 요소로 등장한다."
+  },
+  "en": {
+   "origin": "Nue is a legendary yokai or mononoke transmitted in Japanese mythology, believed to have begun appearing in the late Heian period. According to various sources, this being is said to have appeared during several periods, including the reigns of Emperor Nijo, Emperor Konoe, Emperor Go-Shirakawa, and Emperor Toba. The visual appearance of Nue is composed of a combination of various animals with different characteristics, and it was originally described as a bird resembling a green pheasant. However, its exact identity is not known.",
+   "legend": "Nue is described as a chimera of Japan, with the head of a monkey, the limbs of a tiger, the body of a Japanese raccoon dog, and a tail that has the front part of a snake. This yokai emits a chilling bird sound known as 'hiyu hiyu', which is said to be similar to the sound of a scaly thrush. Nue has the ability to change its form and is often said to appear in the shape of black clouds. It is usually nocturnal, with most sightings occurring at night.",
+   "variants": "Nue-harai Matsuri (Nue Chasing Festival) is a festival held annually on January 28 at the Izunagaoka Onsen in Izunokuni, Shizuoka Prefecture. This festival features events such as the Nue dance and mochi scattering. Additionally, in Osaka Port, Nue is used as a motif for emblem design.",
+   "culture": "Nue is featured in the song 'Nue' by Jemi Motokiyo, which is based on the setsuwa of the Heike Monogatari. This song appears as a regular element in Noh performances."
+  },
+  "zh": {
+   "origin": "Nue是日本神话中传说的妖怪或物怪，据信在平安时代末期开始出现。根据不同的来源，这个存在在仁条天皇、近卫天皇、后白河天皇、鸟羽天皇等多个时期都有出现。Nue的视觉外形由性格各异的多种动物组合而成，最初被描绘成类似绿色雉鸡的鸟。然而，它的确切身份并不为人所知。",
+   "legend": "Nue被描述为拥有猴子头、老虎四肢、日本浣熊身体和蛇的前半部分作为尾巴的日本奇美拉。这种妖怪发出'ヒユ ヒユ'的毛骨悚然的鸟鸣声，据说与斯卡利·斯拉什的声音相似。Nue具有变形的能力，常常以黑云的形态出现。通常是夜行性的，大多数目击案例发生在夜间。",
+   "variants": "Nue-harai Matsuri（努埃追逐节）是每年1月28日在静冈县伊豆国的伊豆长冈温泉举行的节日。在这个节日中，会进行努埃舞和撒饼等活动。此外，在大阪港，努埃被用作徽章设计的主题。",
+   "culture": "Nue在杰米·本木清的歌曲'Nue'中被提及，该歌曲基于《平家物语》的节奏。这首歌是能乐表演的定期元素。"
+  },
+  "ja": {
+   "origin": "Nue（ヌエ）は日本の神話で伝えられる伝説的な妖怪またはモンノケで、平安時代末期に登場し始めたと考えられている。さまざまな出典によれば、この存在は二条天皇、近衛天皇、後白河天皇、鳥羽天皇の時代など、いくつかの時期にわたって現れたと伝えられている。Nueの視覚的外見は性格の異なるいくつかの動物の組み合わせで構成されており、元々は緑色のキジに似た鳥として描かれていた。しかし、その正確な正体は知られていない。",
+   "legend": "Nueは猿の頭、虎の四肢、日本のアナグマの体、そして蛇の前部を持つ尾を持つ日本のキメラとして描かれる。この妖怪は「ヒユヒユ」という不気味な鳥の声を発し、これはスカリ・ツラシの声に似ていると伝えられている。Nueは形を変える能力を持ち、しばしば黒い雲の形で現れると言われている。通常は夜行性であり、ほとんどの目撃例は夜に発生する。",
+   "variants": "Nue-harai Matsuri（ヌエハライ祭り）は静岡県伊豆の国の伊豆長岡温泉で毎年1月28日に開催される祭りである。この祭りではヌエの舞や餅撒きなどのイベントが行われる。また、大阪港ではヌエがエンブレムデザインのモチーフとして使用されている。",
+   "culture": "Nueはジェミ・モトキヨの歌「Nue」で扱われており、これは平家物語の説話を基にしている。この歌は能の定期的な要素として登場する。"
+  }
+ }
+}

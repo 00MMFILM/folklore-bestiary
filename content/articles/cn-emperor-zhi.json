@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Emperor Zhi",
+ "sourceLang": "en",
+ "sourceChars": 1535,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Emperor%20Zhi",
+ "generatedAt": "2027-01-01T13:53:38.180Z",
+ "locales": {
+  "ko": {
+   "origin": "Emperor Zhi는 기원전 2366년경부터 기원전 2358년경까지 존재했던 고대 중국의 전설적인 군주로 기록되어 있다. 그는 신화적인 시대인 삼황오제와 역사적인 주나라 사이의 반역사적 고대 통치자 중 한 명으로 여겨진다. 그의 칭호인 '제(帝)'는 일반적으로 '황제'로 번역되지만, 이는 가장 초기의 중국 문서에서 '고신(上帝)'과 공유되었다. 후에 사마천과 같은 중국 역사학자들은 제의 생존 기록을 보고했으며, 그는 황제 쿠의 아들로서 약 9년 동안 통치하였다.",
+   "legend": "제는 사마천의 '사기'에 기록된 바에 따르면, 통치가 좋지 않았으며, 그의 동생인 방순이 후계자로서 왕 요가 되어 그의 지혜와 성공적인 통치로 유명해졌다고 전해진다. 또한, 대나무 편년사에 따르면, 신농의 후손인 수기(Shu Qi)가 황제 전욱의 죽음 이후 반란을 시도하였고, 황제 쿠의 후손인 고신이 그를 물리치고 황제 쿠로 즉위하였다. 쿠의 통치 45년째에 그의 아들인 당의 요왕이 후계자로 지명되었으나, 쿠의 63년째에 제가 대신 왕위를 차지하였다. 대나무 편년사 또한 제가 9년 동안 통치하였고, 이후 그의 형 요에 의해 폐위되었다고 기록하고 있다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "Emperor Zhi (제, Zhi) is recorded as a legendary ruler of ancient China who existed from around 2366 BC to around 2358 BC. He is considered one of the prehistorical ancient rulers between the mythical era of the Three Sovereigns and Five Emperors and the historical Zhou Dynasty. His title 'Di (帝)' is generally translated as 'Emperor,' but it was shared with 'Shangdi (上帝)' in the earliest Chinese documents. Later historians like Sima Qian (사마천) reported records of Di's existence, noting that he ruled for about 9 years as the son of Emperor Ku (쿠).",
+   "legend": "According to Sima Qian's 'Records of the Grand Historian (사기)', Di was not a good ruler, and his brother, Bangsun (방순), became the successor as King Yao (왕 요) and became famous for his wisdom and successful governance. Additionally, the Bamboo Annals (대나무 편년사) state that Shu Qi (수기), a descendant of Shennong (신농), attempted a rebellion after the death of Emperor Zhuanxu (황제 전욱), and Goxin (고신), a descendant of Emperor Ku, defeated him and ascended to the throne as Emperor Ku. In the 45th year of Ku's reign, his son, King Yao of Tang (당의 요왕), was designated as the successor, but in the 63rd year of Ku's reign, Di took the throne instead. The Bamboo Annals also record that Di ruled for 9 years and was later deposed by his brother Yao (요).",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "帝喾（Dì Kù）是古代中国传说中的君主，记录于公元前2366年左右至公元前2358年左右。他被认为是神话时代的三皇五帝与历史上的周朝之间的反历史古代统治者之一。他的称号“帝”通常被翻译为“皇帝”，但在最早的中国文献中与“上帝（Shàngdì）”共享。后来，像司马迁（Sīmǎ Qiān）这样的中国历史学家报告了帝的生存记录，他作为皇帝喾的儿子统治了大约9年。",
+   "legend": "据司马迁的《史记》记载，帝的统治并不好，他的弟弟方舜（Fāng Shùn）作为继承者成为了王尧（Wáng Yáo），以其智慧和成功的统治而闻名。此外，根据《竹简编年史》，神农的后裔舒祁（Shu Qi）在皇帝炎帝（Huángdì Yán）去世后试图发动叛乱，而皇帝喾的后裔高辛（Gāo Xīn）击败了他并即位为皇帝喾。在喾的统治第45年，他的儿子唐尧（Táng Yáo）被指定为继承者，但在喾的第63年，帝代替他登上了王位。《竹简编年史》还记录了帝统治了9年，之后被他的兄弟尧（Yáo）废除。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "帝ジ（Emperor Zhi）は紀元前2366年頃から紀元前2358年頃まで存在した古代中国の伝説的な君主として記録されている。彼は神話的な時代である三皇五帝と歴史的な周（Zhou）王朝の間の反歴史的な古代の統治者の一人と見なされている。彼の称号である「帝（てい）」は一般的に「皇帝（こうてい）」と翻訳されるが、これは最も初期の中国文書で「高神（こうしん）」と共有されていた。後に司馬遷（Sima Qian）などの中国の歴史家たちは帝の生存記録を報告し、彼は皇帝ク（Kū）の息子として約9年間統治した。",
+   "legend": "帝は司馬遷の『史記（Shiji）』に記録されているように、統治が良くなく、彼の弟である方舜（Fang Shun）が後継者として王堯（Yao）となり、その知恵と成功した統治で有名になったと伝えられている。また、大竹編年史（Bamboo Annals）によれば、神農（Shennong）の子孫である舜（Shu Qi）が皇帝伝説（Zhen Wu）の死後に反乱を試み、皇帝クの子孫である高神（Gao Xin）が彼を打ち負かし、皇帝クとして即位した。クの統治45年目に彼の息子である唐の堯王（Yao Wang）が後継者に指名されたが、クの63年目に帝が代わって王位を奪った。大竹編年史もまた、帝が9年間統治し、その後彼の兄である堯によって廃位されたと記録している。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

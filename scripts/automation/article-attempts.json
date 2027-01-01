@@ -5803,5 +5803,155 @@
     "status": "generated",
     "at": "2026-12-31T13:24:23.391Z",
     "retryAfter": "2027-01-01T13:24:23.391Z"
+  },
+  "wls-gwrgi-garwlwyd": {
+    "status": "thin",
+    "at": "2027-01-01T13:52:46.141Z",
+    "retryAfter": "2027-01-08T13:52:46.141Z"
+  },
+  "th-pop-ghost": {
+    "status": "rejected",
+    "at": "2027-01-01T13:52:47.464Z",
+    "retryAfter": "2027-01-08T13:52:47.464Z"
+  },
+  "iq-ahhazu": {
+    "status": "generated",
+    "at": "2027-01-01T13:52:56.072Z",
+    "retryAfter": "2027-01-02T13:52:56.072Z"
+  },
+  "iq-musmahhu": {
+    "status": "thin",
+    "at": "2027-01-01T13:52:56.867Z",
+    "retryAfter": "2027-01-08T13:52:56.867Z"
+  },
+  "kr-yurei": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:00.466Z",
+    "retryAfter": "2027-01-02T13:53:00.466Z"
+  },
+  "de-erlking": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:02.363Z",
+    "retryAfter": "2027-01-02T13:53:02.363Z"
+  },
+  "us-bigfoot": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:06.964Z",
+    "retryAfter": "2027-01-02T13:53:06.964Z"
+  },
+  "ir-bushyasta": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:08.298Z",
+    "retryAfter": "2027-01-02T13:53:08.298Z"
+  },
+  "wls-annwn": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:10.138Z",
+    "retryAfter": "2027-01-02T13:53:10.138Z"
+  },
+  "ir-hadhayosh": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:18.405Z",
+    "retryAfter": "2027-01-02T13:53:18.405Z"
+  },
+  "no-beasts-of-battle": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:19.079Z",
+    "retryAfter": "2027-01-02T13:53:19.079Z"
+  },
+  "gb-cunomaglus": {
+    "status": "thin",
+    "at": "2027-01-01T13:53:19.184Z",
+    "retryAfter": "2027-01-08T13:53:19.184Z"
+  },
+  "gr-the-lion-and-the-mouse": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:20.226Z",
+    "retryAfter": "2027-01-02T13:53:20.226Z"
+  },
+  "cn-longma": {
+    "status": "rejected",
+    "at": "2027-01-01T13:53:23.324Z",
+    "retryAfter": "2027-01-08T13:53:23.324Z"
+  },
+  "cn-pixiu": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:24.799Z",
+    "retryAfter": "2027-01-02T13:53:24.799Z"
+  },
+  "ro-zmeoaica": {
+    "status": "thin",
+    "at": "2027-01-01T13:53:25.525Z",
+    "retryAfter": "2027-01-08T13:53:25.525Z"
+  },
+  "cn-fuzhu-mythical-beast": {
+    "status": "thin",
+    "at": "2027-01-01T13:53:26.238Z",
+    "retryAfter": "2027-01-08T13:53:26.238Z"
+  },
+  "in-asura": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:30.097Z",
+    "retryAfter": "2027-01-02T13:53:30.097Z"
+  },
+  "iq-bagdana-judaism": {
+    "status": "thin",
+    "at": "2027-01-01T13:53:30.790Z",
+    "retryAfter": "2027-01-08T13:53:30.790Z"
+  },
+  "tz-mazomba": {
+    "status": "thin",
+    "at": "2027-01-01T13:53:31.511Z",
+    "retryAfter": "2027-01-08T13:53:31.511Z"
+  },
+  "sa-lucifer": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:34.701Z",
+    "retryAfter": "2027-01-02T13:53:34.701Z"
+  },
+  "cn-emperor-zhi": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:38.180Z",
+    "retryAfter": "2027-01-02T13:53:38.180Z"
+  },
+  "jp-nue": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:41.299Z",
+    "retryAfter": "2027-01-02T13:53:41.299Z"
+  },
+  "fr-lou-carcolh": {
+    "status": "thin",
+    "at": "2027-01-01T13:53:42.017Z",
+    "retryAfter": "2027-01-08T13:53:42.017Z"
+  },
+  "cn-hundun": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:47.346Z",
+    "retryAfter": "2027-01-02T13:53:47.346Z"
+  },
+  "nz-tau-mythology": {
+    "status": "rejected",
+    "at": "2027-01-01T13:53:49.413Z",
+    "retryAfter": "2027-01-08T13:53:49.413Z"
+  },
+  "cn-luduan": {
+    "status": "thin",
+    "at": "2027-01-01T13:53:50.119Z",
+    "retryAfter": "2027-01-08T13:53:50.119Z"
+  },
+  "ph-bakunawa": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:53.693Z",
+    "retryAfter": "2027-01-02T13:53:53.693Z"
+  },
+  "sct-loch-ness-monster": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:55.003Z",
+    "retryAfter": "2027-01-02T13:53:55.003Z"
+  },
+  "de-lorelei": {
+    "status": "generated",
+    "at": "2027-01-01T13:53:56.018Z",
+    "retryAfter": "2027-01-02T13:53:56.018Z"
   }
 }

@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Yūrei",
+ "sourceLang": "en",
+ "sourceChars": 12482,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Y%C5%ABrei",
+ "generatedAt": "2027-01-01T13:53:00.466Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Yūrei (幽霊)는 일본 민속에서 서양의 유령 개념과 유사한 존재로 여겨진다. 이 이름은 '희미한' 또는 '어두운'을 의미하는 kanji '幽'(yū)와 '영혼' 또는 '정신'을 의미하는 '霊'(rei)로 구성되어 있다. Yūrei는 평화로운 사후 세계에 들어가지 못한 영혼으로 여겨지며, 전통적으로는 사람의 죽음이 갑작스럽거나 폭력적인 경우, 또는 복수, 사랑, 질투, 증오, 슬픔과 같은 강한 감정에 영향을 받을 때 발생한다고 믿어진다. 이러한 경우, 영혼은 yūrei로 변모하여 물리적 세계와의 연결을 유지하게 된다. Yūrei는 그들이 평화롭게 안식할 수 있도록 필요한 의식이 수행될 때까지 지구에 존재한다.",
+   "variants": "",
+   "culture": "yūrei의 외형은 대체로 통일되어 있으며, 전통적으로 흰색 의상을 입고 긴 검은 머리를 가진 모습으로 묘사된다. 이러한 모습은 에도 시대의 장례 의식에서 유래한 것으로, 흰색은 의식의 순수성을 상징한다. yūrei는 종종 떠다니는 불꽃인 '히토다마'(hitodama)와 함께 묘사되며, 이는 유령의 일부로 여겨진다. 현대 대중문화에서 yūrei는 영화, 문학, 예술 등 다양한 매체에서 자주 등장하며, 일본의 공포 영화와 전통적인 이야기에서 중요한 요소로 자리 잡고 있다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Yūrei (幽霊) is considered a being similar to the Western concept of ghosts in Japanese folklore. The name is composed of the kanji '幽' (yū), meaning 'dim' or 'dark', and '霊' (rei), meaning 'spirit' or 'soul'. Yūrei is believed to be the soul of a person who has not entered a peaceful afterlife, traditionally thought to occur when a person's death is sudden or violent, or when influenced by strong emotions such as revenge, love, jealousy, hatred, or sorrow. In such cases, the soul transforms into a yūrei, maintaining a connection to the physical world. Yūrei exists on Earth until the necessary rituals are performed for them to rest peacefully.",
+   "variants": "",
+   "culture": "The appearance of yūrei is generally uniform, traditionally depicted wearing white clothing and having long black hair. This appearance originates from Edo period funeral rituals, where white symbolizes the purity of the ceremony. Yūrei is often depicted alongside floating flames known as 'hitodama' (人魂), which are considered part of the ghost. In modern popular culture, yūrei frequently appears in various media such as films, literature, and art, becoming an important element in Japanese horror movies and traditional stories."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Yūrei (幽灵)在日本民俗中被认为是一种与西方幽灵概念相似的存在。这个名字由表示“微弱”或“黑暗”的汉字“幽”(yū)和表示“灵魂”或“精神”的“灵”(rei)组成。Yūrei被视为未能进入和平的死后世界的灵魂，传统上认为这种情况发生在人的死亡突然或暴力，或受到复仇、爱情、嫉妒、仇恨、悲伤等强烈情感的影响时。在这些情况下，灵魂会变成yūrei，保持与物理世界的联系。Yūrei在必要的仪式完成之前会存在于地球上，以便他们能够平静地安息。",
+   "variants": "",
+   "culture": "yūrei的外形大致统一，传统上被描绘为穿着白色衣服、留着长黑发的形象。这种形象源于江户时代的葬礼仪式，白色象征着仪式的纯洁性。yūrei常常与漂浮的火焰“人魂”(hitodama)一起描绘，这被视为幽灵的一部分。在现代大众文化中，yūrei在电影、文学、艺术等各种媒体中频繁出现，成为日本恐怖电影和传统故事中的重要元素。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "Yūrei (幽霊)は日本の民俗で西洋の幽霊概念と類似した存在と見なされる。この名前は「かすかな」または「暗い」を意味する漢字「幽」（yū）と「魂」または「精神」を意味する「霊」（rei）で構成されている。Yūreiは平和な死後の世界に入れない魂と見なされ、伝統的には人の死が突然または暴力的な場合、あるいは復讐、愛、嫉妬、憎しみ、悲しみといった強い感情の影響を受けるときに発生すると信じられている。このような場合、魂はyūreiに変貌し、物理的世界とのつながりを維持することになる。Yūreiは彼らが平和に安息できるように必要な儀式が行われるまで地球に存在する。",
+   "variants": "",
+   "culture": "yūreiの外見は大体において統一されており、伝統的に白い衣装を着て長い黒髪を持つ姿で描かれる。この姿は江戸時代の葬儀儀式に由来し、白は儀式の純粋さを象徴する。yūreiはしばしば浮かぶ炎である「ひとだま」（hitodama）と共に描かれ、これは幽霊の一部と見なされる。現代の大衆文化においてyūreiは映画、文学、芸術など様々なメディアで頻繁に登場し、日本のホラー映画や伝統的な物語において重要な要素として位置づけられている。"
+  }
+ }
+}
