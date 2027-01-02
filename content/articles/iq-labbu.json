@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Labbu",
+ "sourceLang": "en",
+ "sourceChars": 6524,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Labbu",
+ "generatedAt": "2027-01-02T12:33:39.328Z",
+ "locales": {
+  "ko": {
+   "origin": "Labbu 신화는 고대 메소포타미아의 창조 서사시로, 아시리아의 아슈르바니팔 도서관에서 발견된 단 하나의 사본이 알려져 있다. 일반적으로 구 바빌로니아 시대에 기원하는 것으로 여겨지지만, 최근 연구에 따르면 더 늦게 작성된 것으로 보인다. 이 신화는 디얄라 지역의 민속 이야기일 가능성이 있으며, 후속 버전에서는 신 티슈팍이 주인공으로 등장하고, 이는 에슈눈나 도시의 신화에서 지하의 뱀 신 니나주를 대체하는 것을 상징하는 알레고리일 수 있다. 초기 버전에서는 이 역할을 네르갈이 맡고 있다. Labbu는 '격노하는 자' 또는 '사자'라는 의미로, 티아마트의 원형이자 가나안 신화에서 바알이 야므와 싸우는 이야기의 전조로 여겨질 수 있다.",
+   "legend": "Labbu 신화는 두 개의 매우 단편적인 사본이 남아 있으며, 구 바빌로니아 버전과 아슈르바니팔 도서관의 후속 아시리아 버전이 있다. 이 신화는 길이가 50 리그 또는 60 리그인 뱀과 같은 괴물 Labbu의 이야기를 담고 있다. 신화의 시작 부분은 '길이 50 리그, 너비 1 리그'와 같은 Labbu의 거대한 크기를 묘사하며, 바빌로니아 창조 서사시에서 반복되는 주제인 신들이 Labbu의 출현에 두려워하며 신들에게 도움을 요청하는 장면이 포함되어 있다. 결국, 신들은 티슈팍에게 Labbu를 처치할 것을 명령하고, 티슈팍은 신의 지시에 따라 Labbu를 물리친다.",
+   "variants": "이 신화의 적대자의 이름 첫 글자(KAL)의 해석에 따라 'Labbu의 죽음' 또는 'Kalbu 신화'로도 불릴 수 있다. 이와 같은 설형문자 해석의 다의성은 성경의 괴물 라합과의 연결 가능성을 시사한다.",
+   "culture": ""
+  },
+  "en": {
+   "origin": "The Labbu myth is an ancient Mesopotamian creation epic, known from a single copy discovered in the Assyrian library of Ashurbanipal. It is generally believed to originate from the Old Babylonian period, but recent studies suggest it may have been written later. This myth may be a folk tale from the Diyala region, and in later versions, the god Tishpak appears as the protagonist, which could symbolize an allegory replacing the underground serpent god Ninazu in the mythology of the city of Eshnunna. In earlier versions, this role is taken by Nergal. Labbu means 'the one who rages' or 'lion', and it can be seen as a precursor to Tiamat and the story in Canaanite mythology where Baal fights Yam.",
+   "legend": "The Labbu myth has two very fragmentary copies remaining, one from the Old Babylonian version and a later Assyrian version from the library of Ashurbanipal. This myth contains the story of the monster Labbu, which is serpent-like and measures 50 leagues or 60 leagues in length. The beginning of the myth describes Labbu's enormous size, stating '50 leagues long, 1 league wide', and includes a scene where the gods, fearing Labbu's emergence, ask for help from the deities, a recurring theme in the Babylonian creation epic. Ultimately, the gods command Tishpak to defeat Labbu, and Tishpak overcomes Labbu according to the god's instructions.",
+   "variants": "Depending on the interpretation of the first letter of the name of the antagonist in this myth (KAL), it can also be referred to as 'The Death of Labbu' or 'Kalbu Myth'. The polysemy of such cuneiform interpretations suggests a possible connection to the biblical monster Rahab.",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "Labbu 神话是古代美索不达米亚的创世史诗，只有在亚述的阿舒尔巴尼帕尔图书馆发现的唯一一份手稿被知晓。一般认为它起源于古巴比伦时代，但最近的研究表明它可能是在更晚的时期写成的。这个神话可能是迪亚拉地区的民间故事，在后续版本中，神蒂舒帕克（Tishpak）作为主角出现，这可能象征着在埃什努那（Eshnunna）城市的神话中替代地下蛇神尼纳朱（Ninazu）的寓言。在早期版本中，这个角色由尼尔伽尔（Nergal）担任。Labbu的意思是“愤怒者”或“狮子”，可以被视为提亚马特（Tiamat）的原型，以及在迦南神话中巴尔（Baal）与亚姆（Yam）战斗故事的前兆。",
+   "legend": "Labbu 神话有两个非常零碎的手稿，分别是古巴比伦版本和阿舒尔巴尼帕尔图书馆的后续亚述版本。这个神话讲述了一个长达50里或60里的蛇状怪物Labbu的故事。神话的开头描述了Labbu的巨大体型，如“长50里，宽1里”，并包含了一个主题，即神灵因Labbu的出现而感到恐惧，向其他神灵请求帮助的场景。最终，神灵命令蒂舒帕克去消灭Labbu，蒂舒帕克按照神的指示击败了Labbu。",
+   "variants": "根据这个神话的对手名字的首字母（KAL）的解释，也可以称为“Labbu的死亡”或“Kalbu神话”。这种楔形文字解释的多义性暗示了与圣经中的怪物拉哈布（Rahab）之间的联系可能性。",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "Labbu神話は古代メソポタミアの創造叙事詩で、アッシリアのアシュルバニパル図書館で発見された唯一の写本が知られています。一般的に古バビロニア時代に起源を持つと考えられていますが、最近の研究によれば、より遅くに書かれた可能性があるとされています。この神話はディヤーラ地域の民俗物語である可能性があり、後のバージョンでは神ティシュパク（Tishpak）が主人公として登場し、これはエシュヌンナ（Eshnunna）都市の神話で地下の蛇神ニナジュ（Ninazu）を置き換えることを象徴するアレゴリーである可能性があります。初期のバージョンではこの役割をネルガル（Nergal）が担っています。Labbuは「激怒する者」または「ライオン」という意味で、ティアマト（Tiamat）の原型であり、カナン神話でバアル（Baal）がヤム（Yam）と戦う物語の前兆と見なされることがあります。",
+   "legend": "Labbu神話は二つの非常に断片的な写本が残っており、古バビロニア版とアシュルバニパル図書館の後のアッシリア版があります。この神話は長さ50リーグまたは60リーグの蛇のような怪物Labbuの物語を含んでいます。神話の冒頭部分は「長さ50リーグ、幅1リーグ」といったLabbuの巨大なサイズを描写しており、バビロニア創造叙事詩で繰り返されるテーマである神々がLabbuの出現に恐れを抱き、神々に助けを求める場面が含まれています。最終的に、神々はティシュパクにLabbuを討つよう命じ、ティシュパクは神の指示に従ってLabbuを打ち負かします。",
+   "variants": "この神話の敵の名前の最初の文字（KAL）の解釈により「Labbuの死」または「Kalbu神話」とも呼ばれることがあります。このような楔形文字の解釈の多義性は、聖書の怪物ラハブ（Rahab）との関連の可能性を示唆しています。",
+   "culture": ""
+  }
+ }
+}

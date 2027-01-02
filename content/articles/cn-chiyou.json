@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Chiyou",
+ "sourceLang": "en",
+ "sourceChars": 11374,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Chiyou",
+ "generatedAt": "2027-01-02T12:32:43.494Z",
+ "locales": {
+  "ko": {
+   "origin": "Chiyou(蚩尤)는 전통 중국 역사서에서 전해지는 전설적인 삼황오제 시대의 구리 부족의 지도자이다. 그는 황제의 적으로 잘 알려져 있으며, 주로 주로 전투에서의 역할로 기억된다. 송나라 역사서인 '루시'(Lushi)에 따르면, Chiyou의 성은 강(姜)이며, 불의 황제의 후손으로 여겨진다.",
+   "legend": "전설에 따르면, Chiyou는 동상 머리와 뚜렷한 금속 이마를 가진 존재로 묘사된다. 그는 네 개의 눈과 여섯 개의 팔을 가지고 있으며, 각 손에는 날카로운 무기를 쥐고 있다. 일부 출처에서는 그의 머리가 두 개의 뿔을 가진 황소의 머리와 같고, 몸은 인간이며, 엉덩이는 곰의 것이라고 전해진다. Chiyou는 별자리와 고대의 기상 주문을 알고 있었으며, 예를 들어 주로 전투 중 안개를 불러와 황제와 그의 군대를 둘러싸는 능력을 지닌 것으로 알려져 있다.",
+   "variants": "Chiyou는 여러 부족과 관련이 있으며, 후대의 여러 출처에서 그를 다양한 부족에 속하는 인물로 기록하고 있다. 예를 들어, '구어유'(Guoyu)에서는 구리 부족이 고대 삼묘 부족과 관련이 있다고 언급된다. 현대 한족 학자 웡 두지안(Weng Dujian)은 구리와 삼묘가 남부 만족과 관련이 있다고 본다.",
+   "culture": "Chiyou는 고대부터 신격화되어 혼돈과 전쟁과 관련된 존재로 여겨지며, 후속 신화 해석에서 악신으로 간주되기도 한다. 그의 이미지는 전투에서 보호를 제공하는 전쟁 신으로 사용되며, 일부 민족에서는 지혜로운 신화적 왕으로 여겨진다. Chiyou는 현대 대중문화에서도 다양한 매체에 등장하며, 비디오 게임, 만화, 음악 등에서 그의 전설이 재구성되고 있다."
+  },
+  "en": {
+   "origin": "Chiyou (蚩尤) is a legendary leader of the copper tribe from the era of the Three Sovereigns and Five Emperors, as conveyed in traditional Chinese historical texts. He is well known as an adversary of the Yellow Emperor and is primarily remembered for his role in battles. According to the Song Dynasty historical text 'Lushi' (鲁史), Chiyou's surname is Jiang (姜), and he is considered a descendant of the Fire Emperor.",
+   "legend": "According to legend, Chiyou is described as a being with a bronze head and a distinct metallic forehead. He has four eyes and six arms, each holding a sharp weapon. Some sources say that his head resembles that of an ox with two horns, his body is human, and his buttocks are like those of a bear. Chiyou is known to have knowledge of constellations and ancient weather spells, and for example, he is said to have the ability to summon fog during battles to surround the Emperor and his army.",
+   "variants": "Chiyou is associated with various tribes, and later sources record him as belonging to different tribes. For instance, 'Guoyu' (国语) mentions that the copper tribe is related to the ancient Sanmiao tribe. Modern Han Chinese scholar Weng Dujian (翁独建) believes that the copper and Sanmiao tribes are related to the southern Manchu.",
+   "culture": "Since ancient times, Chiyou has been deified and regarded as a being associated with chaos and war, and in later mythological interpretations, he is sometimes considered a malevolent deity. His image is used as a war god that provides protection in battles, and in some ethnic groups, he is seen as a wise mythical king. Chiyou also appears in various media in modern popular culture, with his legend being reinterpreted in video games, comics, music, and more."
+  },
+  "zh": {
+   "origin": "Chiyou(蚩尤)是传统中国历史书中传说的三皇五帝时代的铜族首领。他以黄帝的敌人而闻名，主要以战斗中的角色而被记住。宋朝历史书《鲁史》(Lushi)中提到，Chiyou的姓氏是姜(jiang)，被认为是火帝的后裔。",
+   "legend": "传说中，Chiyou被描绘为一个拥有铜像头和明显金属额头的存在。他有四只眼睛和六只手臂，每只手中都握有锋利的武器。一些来源称他的头部像有两只角的牛头，身体是人类，臀部则是熊的。Chiyou了解星座和古代的天气咒语，例如，他在战斗中召唤雾气的能力，使黄帝和他的军队被包围。",
+   "variants": "Chiyou与多个部落相关，后来的多个来源将他记录为不同部落的人物。例如，《国语》(Guoyu)中提到铜族与古代三苗部落有关。现代汉族学者翁独建(Weng Dujian)认为铜族与三苗族与南方的满族有关。",
+   "culture": "Chiyou自古以来就被神化，被视为与混沌和战争相关的存在，在后续的神话解读中有时被视为恶神。他的形象被用作在战斗中提供保护的战争神，在一些民族中被视为智慧的神话王。Chiyou在现代大众文化中也出现在各种媒体中，他的传说在视频游戏、漫画、音乐等中被重新构建。"
+  },
+  "ja": {
+   "origin": "Chiyou(蚩尤)は伝統的な中国の歴史書に伝わる伝説的な三皇五帝時代の銅の部族の指導者である。彼は黄帝の敵としてよく知られており、主に戦闘での役割で記憶されている。宋の歴史書『ルシ』（Lushi）によれば、Chiyouの姓は姜（Jiang）であり、火の皇帝の子孫と見なされている。",
+   "legend": "伝説によれば、Chiyouは銅像の頭と際立った金属の額を持つ存在として描かれている。彼は四つの目と六つの腕を持ち、各手には鋭い武器を握っている。一部の資料では、彼の頭は二つの角を持つ牛の頭に似ており、体は人間で、尻はクマのものであると伝えられている。Chiyouは星座と古代の気象呪文を知っており、例えば主に戦闘中に霧を呼び寄せて黄帝と彼の軍隊を包囲する能力を持っていると知られている。",
+   "variants": "Chiyouは多くの部族と関連があり、後代のさまざまな資料で彼を異なる部族に属する人物として記録している。例えば、『国語』（Guoyu）では銅の部族が古代の三苗部族と関連があると述べられている。現代の漢族学者であるウェン・ドゥージエン（Weng Dujian）は、銅と三苗が南部満族と関連があると見なしている。",
+   "culture": "Chiyouは古代から神格化され、混沌と戦争に関連する存在と見なされており、後の神話解釈では悪神と見なされることもある。彼のイメージは戦闘で保護を提供する戦争神として使用され、一部の民族では賢い神話的な王と見なされている。Chiyouは現代の大衆文化でもさまざまなメディアに登場し、ビデオゲーム、漫画、音楽などで彼の伝説が再構成されている。"
+  }
+ }
+}

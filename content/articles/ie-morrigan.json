@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "The Morrígan",
+ "sourceLang": "en",
+ "sourceChars": 16103,
+ "sourceUrl": "https://en.wikipedia.org/wiki/The%20Morr%C3%ADgan",
+ "generatedAt": "2027-01-02T12:32:38.371Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "모리건(Morrígan)은 아일랜드 신화에서 전쟁과 운명과 관련된 인물로, 특히 전투에서의 재난, 죽음 또는 승리를 예고하는 역할을 한다. 그녀는 종종 까마귀인 배드브(badb)로 나타나며, 전사들을 전투로 자극하고 적에 대한 승리를 가져오는 데 도움을 준다. 모리건은 전사들에게 용감한 행동을 하도록 격려하고, 적에게 두려움을 주며, 죽을 운명에 처한 이들의 피로 얼룩진 옷을 씻는 모습으로 묘사된다. 그녀는 전투와 전쟁의 여신으로 가장 자주 언급되며, 대지와 주권의 여신으로도 여겨진다. 모리건은 '세 명의 모리그나'라는 세 자매로 묘사되며, 이들은 배드브, 마카(Macha), 그리고 모리건으로 구성된다. 이들은 모두 같은 여신을 가리키는 이름으로 여겨진다.",
+   "variants": "",
+   "culture": ""
+  },
+  "en": {
+   "origin": "",
+   "legend": "Morrígan is a figure in Irish mythology associated with war and fate, particularly playing a role in foretelling disaster, death, or victory in battle. She often appears as a crow known as Badb, stimulating warriors into battle and helping them achieve victory over their enemies. Morrígan is depicted as encouraging warriors to act bravely, instilling fear in their foes, and washing the clothes stained with the blood of those destined to die. She is most frequently referred to as the goddess of battle and war, and is also considered a goddess of the earth and sovereignty. Morrígan is described as 'the three Morrígna,' consisting of the sisters Badb, Macha, and Morrígan. These are all considered names referring to the same goddess.",
+   "variants": "",
+   "culture": ""
+  },
+  "zh": {
+   "origin": "",
+   "legend": "莫里甘(Morrígan)是爱尔兰神话中与战争和命运相关的人物，特别是在战斗中预示灾难、死亡或胜利的角色。她常常以乌鸦的形象出现，激励战士们投入战斗，并帮助他们获得对敌人的胜利。莫里甘被描绘为鼓励战士们勇敢行动，给敌人带来恐惧，并洗净那些注定要死去之人的血迹的形象。她最常被提及为战斗和战争的女神，同时也被视为大地和主权的女神。莫里甘被描述为“三位莫里甘”这三姐妹，她们分别是巴德布(Badb)、玛卡(Macha)和莫里甘。她们都被认为是指同一位女神的名字。",
+   "variants": "",
+   "culture": ""
+  },
+  "ja": {
+   "origin": "",
+   "legend": "モリガン（Morrígan）はアイルランド神話において戦争と運命に関連する存在で、特に戦闘における災厄、死、または勝利を予告する役割を果たします。彼女はしばしばカラスのバッドブ（badb）として現れ、戦士たちを戦闘に駆り立て、敵に対する勝利をもたらす手助けをします。モリガンは戦士たちに勇敢な行動を促し、敵に恐怖を与え、死の運命にある者たちの血で染まった衣服を洗う姿で描かれます。彼女は戦闘と戦争の女神として最も頻繁に言及され、大地と主権の女神とも見なされます。モリガンは「三人のモリガン」という三姉妹として描かれ、これらはバッドブ、マカ（Macha）、そしてモリガンで構成されています。彼女たちは皆同じ女神を指す名前と見なされています。",
+   "variants": "",
+   "culture": ""
+  }
+ }
+}

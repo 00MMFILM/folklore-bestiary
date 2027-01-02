@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Wakwak",
+ "sourceLang": "en",
+ "sourceChars": 1882,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Wakwak",
+ "generatedAt": "2027-01-02T12:32:28.154Z",
+ "locales": {
+  "ko": {
+   "origin": "",
+   "legend": "Wakwak은 필리핀 신화에서 등장하는 흡혈귀 같은 새 형태의 생물이다. 이 생물은 밤에 인간을 사냥하는 것으로 전해지며, 필리핀의 농촌 지역에서는 마나낭갈(Manananggal)이나 에케크(Ekek)와 유사한 존재로 여겨진다. 마나낭갈과의 차이점은 Wakwak은 몸통을 분리할 수 없다는 점이다. 일부 사람들은 Wakwak이 일종의 뱀파이어라고 믿고 있으며, 다른 사람들은 Wakwak이 마녀와 관련된 필리핀의 야행성 새라고 주장한다. Wakwak의 소리(야야)는 일반적으로 언글루(Unglu, 뱀파이어) 또는 웅고(Ungo, 유령 또는 괴물)의 존재와 연관되어 있다. 이 생물의 이름은 비행 중 날개를 퍼덕일 때 내는 소리에서 유래되었다고 한다. Wakwak의 소리는 사냥할 때만 들리며, 가까워질수록 소리가 작아진다. Wakwak의 소리가 크면 멀리 있는 것이고, 소리가 희미해지면 가까워져 공격할 준비를 하고 있다는 의미이다.",
+   "variants": "",
+   "culture": "Wakwak의 개념은 시간이 지남에 따라 필리핀 인구 사이에서 점점 희귀해지고 있으며, 이 이야기는 이제 아이들을 겁주기 위한 이야기로만 전해지고 있다."
+  },
+  "en": {
+   "origin": "",
+   "legend": "Wakwak is a bird-like creature resembling a vampire in Philippine mythology. This creature is said to hunt humans at night and is considered similar to the Manananggal or Ekek in rural areas of the Philippines. The difference from the Manananggal is that the Wakwak cannot separate its torso. Some people believe that the Wakwak is a type of vampire, while others claim that the Wakwak is a nocturnal bird associated with witches in the Philippines. The sound of the Wakwak (yaya) is generally associated with the presence of Unglu (vampire) or Ungo (ghost or monster). The name of this creature is said to be derived from the sound it makes when flapping its wings in flight. The Wakwak's sound is only heard when it is hunting, and the sound diminishes as it gets closer. A loud Wakwak sound indicates it is far away, while a fading sound means it is getting closer and preparing to attack.",
+   "variants": "",
+   "culture": "The concept of Wakwak has become increasingly rare among the Philippine population over time, and this story is now only passed down as a tale to scare children."
+  },
+  "zh": {
+   "origin": "",
+   "legend": "Wakwak是菲律宾神话中出现的一种吸血鬼般的鸟类生物。这种生物据说在夜间猎杀人类，在菲律宾的农村地区被视为与马纳南加尔(Manananggal)或埃克克(Ekek)相似的存在。与马纳南加尔的区别在于Wakwak无法分离身体。一些人相信Wakwak是一种吸血鬼，而另一些人则声称Wakwak是与女巫相关的菲律宾夜行鸟。Wakwak的声音（ya-ya）通常与昂格鲁(Unglu，吸血鬼)或翁戈(Ungo，鬼魂或怪物)的存在相关联。这个生物的名字据说源于它在飞行中拍打翅膀时发出的声音。Wakwak的声音仅在猎杀时听到，随着靠近，声音会变得越来越小。Wakwak的声音大时表示它在远处，而声音变得微弱时则意味着它正在靠近并准备攻击。",
+   "variants": "",
+   "culture": "Wakwak的概念随着时间的推移在菲律宾人口中逐渐稀少，这个故事现在仅作为吓唬孩子的故事传承。"
+  },
+  "ja": {
+   "origin": "",
+   "legend": "Wakwak（ワクワク）はフィリピン神話に登場する吸血鬼のような鳥の形をした生物である。この生物は夜に人間を狩ると伝えられており、フィリピンの農村地域ではマナナンガル（Manananggal）やエケク（Ekek）と似た存在と見なされている。マナナンガルとの違いは、Wakwakは胴体を分離できない点である。一部の人々はWakwakが一種のバンパイアであると信じており、他の人々はWakwakが魔女に関連するフィリピンの夜行性の鳥であると主張している。Wakwakの声（ヤヤ）は一般的にウングル（Unglu、バンパイア）またはウンゴ（Ungo、幽霊または怪物）の存在と関連付けられている。この生物の名前は飛行中に翼をばたつかせるときに出す音に由来すると言われている。Wakwakの声は狩りをする時だけ聞こえ、近づくほど音が小さくなる。Wakwakの声が大きいと遠くにいることであり、音がかすかになると近づいて攻撃の準備をしているという意味である。",
+   "variants": "",
+   "culture": "Wakwakの概念は時間が経つにつれてフィリピンの人口の間で徐々に希少になっており、この話は今や子供を脅かすための話としてのみ伝えられている。"
+  }
+ }
+}

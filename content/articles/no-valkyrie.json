@@ -1,0 +1,33 @@
+{
+ "sourceTitle": "Valkyrie",
+ "sourceLang": "en",
+ "sourceChars": 40689,
+ "sourceUrl": "https://en.wikipedia.org/wiki/Valkyrie",
+ "generatedAt": "2027-01-02T12:32:29.236Z",
+ "locales": {
+  "ko": {
+   "origin": "발키리라는 단어는 고대 노르웨이어의 'valkyrja'에서 유래되었으며, 이는 '전사들을 선택하는 자'라는 의미를 가집니다. 이 단어는 '전사'를 의미하는 명사 'valr'과 '선택하다'를 의미하는 동사 'kjósa'의 조합으로 이루어져 있습니다. 고대 노르웨이어의 'valkyrja'는 고대 영어의 'wælcyrge'와 관련이 있습니다. 언어학자 블라디미르 오렐은 이 단어의 원형인 프로토 게르만어 형태 *walakuzjǭ를 재구성하였습니다. 그러나 이 용어는 고대 영어에 노르웨이어의 영향을 통해 도입되었을 가능성도 있습니다.",
+   "legend": "노르웨이 신화에서 발키리는 오딘의 전사들이 죽은 후 그들의 영혼을 발할라로 인도하는 여성 존재들입니다. 발할라에서 고인들은 '아인헤르야르'로 알려진 전사들로 변모하며, 이들은 라그나로크의 대재앙을 대비하는 동안 발키리들로부터 메드를 받습니다. 발키리는 또한 영웅과 다른 인간의 연인으로 등장하며, 때때로 왕족의 딸로 묘사되기도 하고, 종종 까마귀와 함께하거나 백조, 멧돼지, 늑대와 연결되기도 합니다.",
+   "variants": "발키리는 13세기에 편집된 시가 에다, 산문 에다, 하임스크링글라, 그리고 아이슬란드 사가 중 하나인 냐울 사가에서 확인됩니다. 이들 문헌은 모두 13세기에 작성되었거나 편집되었습니다. 발키리는 스칼드의 시 전반에 걸쳐 등장하며, 14세기 마법 주문에서도 언급됩니다. 또한 다양한 룬 문자로 새겨진 비문에서도 발키리의 존재가 확인됩니다.",
+   "culture": "현대 문화에서 발키리는 예술 작품, 음악 작품, 만화책, 비디오 게임 및 시가의 주제가 되어왔습니다."
+  },
+  "en": {
+   "origin": "The word Valkyrie is derived from the Old Norse 'valkyrja', which means 'chooser of the slain'. This word is a combination of the noun 'valr', meaning 'warrior', and the verb 'kjósa', meaning 'to choose'. The Old Norse 'valkyrja' is related to the Old English 'wælcyrge'. Linguist Vladimir Orel has reconstructed the Proto-Germanic form *walakuzjǭ as the root of this word. However, it is also possible that this term was introduced into Old English through Norse influence.",
+   "legend": "In Norse mythology, Valkyries are female beings who guide the souls of warriors to Valhalla after they die. In Valhalla, the deceased transform into warriors known as 'Einherjar', who receive mead from Valkyries while preparing for the great catastrophe of Ragnarok. Valkyries also appear as lovers of heroes and other humans, and are sometimes depicted as daughters of royalty, often associated with ravens, swans, boars, and wolves.",
+   "variants": "Valkyries are found in the Poetic Edda, Prose Edda, Heimskringla, and one of the Icelandic sagas, the Njáls saga, all of which were written or edited in the 13th century. Valkyries appear throughout the poetry of the skalds and are mentioned in 14th-century magical spells. Additionally, the existence of Valkyries is confirmed in various inscriptions carved with runes.",
+   "culture": "In modern culture, Valkyries have become themes in artworks, musical works, comic books, video games, and poetry."
+  },
+  "zh": {
+   "origin": "瓦尔基里（valkyrja）这个词源于古挪威语的'valkyrja'，意为'选择战士者'。这个词由表示'战士'的名词'valr'和表示'选择'的动词'kjósa'组合而成。古挪威语的'valkyrja'与古英语的'wælcyrge'相关。语言学家弗拉基米尔·奥雷尔（Vladimir Orel）重构了这个词的原型原始日耳曼语形式*walakuzjǭ。然而，这个术语也可能是通过古英语受到挪威语的影响而引入的。",
+   "legend": "在挪威神话中，瓦尔基里是奥丁的战士们在死后引导他们的灵魂前往瓦尔哈拉（Valhalla）的女性存在。在瓦尔哈拉中，死者变成被称为'阿因赫里亚尔'（Einherjar）的战士，他们在准备迎接诸神的黄昏（Ragnarök）的大灾难时，会从瓦尔基里那里获得美酒。瓦尔基里还作为英雄和其他人类的爱人出现，有时被描绘为王族的女儿，并且常常与乌鸦、天鹅、野猪和狼等动物联系在一起。",
+   "variants": "瓦尔基里在13世纪编辑的《诗体埃达》（Poetic Edda）、《散文埃达》（Prose Edda）、《海姆斯克林格拉》（Heimskringla）以及冰岛萨迦中的《尼亚尔萨迦》（Njáls saga）中得到了确认。这些文献均在13世纪撰写或编辑。瓦尔基里在斯卡尔德（Skald）的诗歌中普遍出现，并在14世纪的魔法咒语中也有提及。此外，在各种铭文中也确认了瓦尔基里的存在。",
+   "culture": "在现代文化中，瓦尔基里成为了艺术作品、音乐作品、漫画、视频游戏和诗歌的主题。"
+  },
+  "ja": {
+   "origin": "バルキリーという言葉は古代ノルウェー語の「valkyrja」に由来し、これは「戦士を選ぶ者」という意味を持っています。この言葉は「戦士」を意味する名詞「valr」と「選ぶ」を意味する動詞「kjósa」の組み合わせで構成されています。古代ノルウェー語の「valkyrja」は古代英語の「wælcyrge」と関連しています。言語学者ウラジミール・オレルはこの言葉の原型であるプロト・ゲルマン語の形 *walakuzjǭ を再構成しました。しかし、この用語は古代英語にノルウェー語の影響を通じて導入された可能性もあります。",
+   "legend": "ノルウェー神話においてバルキリーは、オーディンの戦士たちが死んだ後、彼らの魂をヴァルハラに導く女性の存在です。ヴァルハラで故人たちは「アインヘリャル」として知られる戦士たちに変わり、彼らはラグナロクの大災害に備える間、バルキリーたちからメードを受け取ります。バルキリーはまた、英雄や他の人間の恋人として登場し、時には王族の娘として描かれ、しばしばカラスや白鳥、イノシシ、オオカミと結びつけられます。",
+   "variants": "バルキリーは13世紀に編集された詩のエダ、散文エダ、ハイムスクリングラ、そしてアイスランドのサガの一つであるニャウルサガに確認されます。これらの文献はすべて13世紀に作成または編集されました。バルキリーはスカルドの詩全般に登場し、14世紀の魔法の呪文でも言及されています。また、さまざまなルーン文字で刻まれた碑文でもバルキリーの存在が確認されています。",
+   "culture": "現代文化においてバルキリーは芸術作品、音楽作品、漫画、ビデオゲームおよび詩のテーマとなっています。"
+  }
+ }
+}
